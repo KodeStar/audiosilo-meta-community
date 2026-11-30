@@ -1397,6 +1397,269 @@
         "work": "gideon-the-ninth"
       }
     },
+    "gilded-ghost": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Francis"
+            ],
+            "description": "The first-person narrator, a gunslinging Shadewalker player who is back at the top of the renown ladder at rank 11 and close to rank 12. He owns seven plots in the Black Oasis and does business under the alias Francis. As the book opens he is uneasy about the merchant kings who lost their water monopoly, the vengeful queen of the water city, and a tree growing fast from Sarissa's stored mana. When panic hits him at the first red cathedral, he coughs up black smoke that forms a laughing skull and flies north.",
+            "id": "ned",
+            "name": "Ned",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Ned's talking axe. He clearly knows a great deal about how the game works but often says he is not allowed to comment. He keeps a running tally of mock 'Frank points' and jokes about smashing enemies. At the red cathedral he claims he arranged House's fall from the roof to give her closure on an old instruction from a past NPC.",
+            "id": "frank",
+            "name": "Frank",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Leader of the guild Ned plays with, and a melee fighter. She arrives at the first red cathedral by dune buggy, wearing new gauntlets taken from a guild member, and joins Ned and House in forming a raid to enter its first wing.",
+            "id": "darling",
+            "name": "Darling",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An AI helper who travels with Ned and keeps a group of cats, among them Bella. She drops from the top of the red cathedral and survives with a sliver of health, her cats landing with her. She had been preoccupied with whether an instruction from an earlier NPC counted as a request.",
+            "id": "house",
+            "name": "House",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Captain of the Black Oasis city guard and an established ally of Ned. He is at the lift with Ned and the newly freed ice mage Sarissa as the book begins.",
+            "id": "arlen",
+            "name": "Arlen",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An ice mage, one of the three tower mages whose triad Ned broke. She has just been freed when the book opens and is with Ned and Arlen at the lift. The tree growing quickly in the Black Oasis is fed by mana she had stored.",
+            "id": "sarissa",
+            "name": "Sarissa",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The figure behind the red cathedrals rising across the world. The black portal inside the first completed cathedral in the Delta appears to lead to his throne room.",
+            "id": "possibility-king",
+            "name": "The Possibility King",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A heavy-armor tank in Darling's guild. Early in the book he is away on break with several other guild members while the guild plans a celebration of its recent victories.",
+            "id": "tun",
+            "name": "Tun",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young associate of Ned's inn. He is already travelling west toward a port, so Ned leaves that direction out of his new caravan network.",
+            "id": "lars",
+            "name": "Lars",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The red mage of the tower triad, now somewhere in the east after the triad was broken. Ned considers trying to bring the three tower mages together and watches for him while running caravans, but does not find him. Frank will not say more about him.",
+            "id": "igor",
+            "name": "Igor",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The ailing wife of a royal taxidermist, known at first only through his log, found in an animalistic rift. Her husband made spectral echoes from memories to comfort her, and her smile came back whenever the ghost dog Rusty greeted her.",
+            "id": "isabel",
+            "name": "Isabel",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The unnamed author of a log Ned finds in a ruined lab-house inside an animalistic rift. He created spectral echoes from memories to ease the suffering of his sick wife Isabel, and his work appears to be tied to the undead creatures that fill the rift and the cathedral's menagerie.",
+            "id": "royal-taxidermist",
+            "name": "The Royal Taxidermist",
+            "reveal": {
+              "chapter": 5
+            }
+          },
+          {
+            "description": "A player who leads a rival cult whose god has died. He keeps calling Ned's trading alias Francis, apparently unaware that Francis and Ned are the same person, and one of his calls is cut off in the middle of a rift fight.",
+            "id": "cult-leader",
+            "name": "The cult leader",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A healer in Darling's guild who fights the Starlit Tyrant alongside the guards and guild healers when it attacks the Black Oasis.",
+            "id": "zoe",
+            "name": "Zoe",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Darling's sister and a member of her guild. Darling had to email their mother to get her out of bed, and she is irritated about it, but she joins the fight and helps kill two players who ambush Ned.",
+            "id": "nina",
+            "name": "Nina",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A quiet, dependable guild member who helps Darling and Nina kill the two players who ambush Ned after the tyrant falls, then punches the fallen mage's body.",
+            "id": "rock",
+            "name": "Rock",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A former merchant king of the Black Oasis whom Ned holds captive and does not trust. His departed fellow kings have gone to Highwater, which is part of why the city guard has gone unpaid.",
+            "id": "captive-merchant-king",
+            "name": "The captive merchant king",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Game creator Klein shows up briefly while Ned digs a mysterious quest stone out of a pearl-lined cave and warns Frank to stop, which Ned and Frank take to mean he does not want them to have it. Frank remarks that Klein is now wearing shoes.",
+            "id": "klein",
+            "name": "Klein",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Leader of a large guild based in a treetop tower that Goon is targeting for siege. She has blue eyes and leopard-like spots and seems uneasy on camera. She calls Francis proposing a defensive pact against Goon, quoting guild numbers that do not add up, and then calls Ned directly, which makes him suspect she is fishing for information.",
+            "id": "treetop-guild-leader",
+            "name": "The treetop guild leader",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An undead hunter tied to Ned. It is the smoke skull he coughed up in panic, and it breaks through the inn door and drops from the ceiling. Darling kills it at once, but its codex entry says it comes back stronger than whoever killed it, sustained by sacrifices from people who would kill its target themselves. It cannot enter instances, and its sender is unknown.",
+            "id": "dread-revenant",
+            "name": "Dread Revenant",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An underworld smuggler Ned summons with a one-time renown perk. She is deadpan, carries a long dagger, and quietly mocks Frank. Ned places her as apprentice to the captive merchant king so she can catch him embezzling, promising her double or triple whatever she recovers.",
+            "id": "sarah",
+            "name": "Sarah",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A powerful noble in the taxidermist's city, seen only through others in the memory rift. The guards who arrest the taxidermist serve him, and the taxidermist accuses him of perverting his work and taking his wife from him.",
+            "id": "huntsman",
+            "name": "The huntsman",
+            "reveal": {
+              "chapter": 21
+            }
+          },
+          {
+            "description": "A member of the Dark Flame tribe whom Igor names as the man who betrayed him. According to Igor, Elias is hiding underground in the tribe's lair, and Igor will not go down after him.",
+            "id": "elias",
+            "name": "Elias",
+            "reveal": {
+              "chapter": 26
+            }
+          },
+          {
+            "description": "An older woman who leads the Dark Flame tribe, a level 22 elite elemental with violet flames and a black sphere where her heart should be. She tells Ned the tribe raised Igor to be imprisoned in a tower and fostered his blame of Elias, his childhood friend, so he would stay sane. She lets Ned try to take Elias and cryptically warns him about the fate of his axe.",
+            "id": "dark-flame-elder",
+            "name": "The Dark Flame elder",
+            "reveal": {
+              "chapter": 28
+            }
+          },
+          {
+            "description": "A staff-wielding tank in Darling's guild who fights with ice. He is first onto the turtle's shell and throws an ice dagger, but his taunt fails against the watery Centurions, and he is swarmed by sharks before the healers save him.",
+            "id": "ice-staff-tank",
+            "name": "The ice-staff tank",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A big, easygoing Goon member who greets Ned by name at the razed Blue Fortress and drives him and House around in a legendary train, touring its dining cars. He says he is a dentist with four practices. He knows Frank's nickname and habits without explaining how, and he seats his guests in a private box at Goon's coliseum.",
+            "id": "sleep",
+            "name": "Sleep",
+            "reveal": {
+              "chapter": 38
+            }
+          },
+          {
+            "description": "The menagerie wing's final raid boss, a level 16 undead with a million health that brings freezing auras, charges and a breath attack. It is the huge blizzard creature Isabel had been calming, and she frees it, saying it is her husband. It breaks into the palace, freezes and shatters the huntsman, then turns on Isabel and the raid.",
+            "id": "frostcaller",
+            "name": "The Frostcaller",
+            "reveal": {
+              "chapter": 47
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A legendary level 19 three-headed buzzard, the beast of the desert wind. The mysterious stone Ned had carried turns out to be its egg. Darling throws it, Ned bats it with Frank, and the creature that hatches attacks Goon's besieging army.",
+            "id": "desert-wind-buzzard",
+            "name": "The desert-wind buzzard",
+            "reveal": {
+              "chapter": 53
+            }
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0B917LZLQ",
+            "type": "community"
+          }
+        ],
+        "work": "gilded-ghost"
+      }
+    },
     "ginger-pye": {
       "characters": {
         "characters": [
