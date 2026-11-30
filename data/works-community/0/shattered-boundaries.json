@@ -1343,6 +1343,264 @@
         "work": "shattered-the-iron-druid-chronicles-book-7"
       }
     },
+    "shattersoul": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Ned Altimer",
+              "Francis"
+            ],
+            "description": "The narrator, a player in the game world who appears in system alerts as Ned the Piratical. At the start of this book he is a level 21, tier 3 Shadewalker who fights with revolvers and illusion tricks such as clone drift. He owns the Black Oasis plots and an auction network, carries the talking axe Frank, and slips into a newly arrived tower ahead of the crowd to claim early access to its Cloudscape zone.",
+            "id": "ned",
+            "name": "Ned",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Ned's talking axe and constant companion. He calls out threats and gives tactical warnings during fights while keeping up a near-endless stream of jokes. He keeps a running tally of so-called Frank points and has long wanted a body of his own.",
+            "id": "frank",
+            "name": "Frank",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An AI helper who travels with Ned, riding a metal cat called 2.0 and accompanied by her cat pets and a turtle named Chip. She builds, crafts and trades on Ned's behalf, and she enters the newly arrived tower with him, showing open interest when the guardian orb talks about repopulating the world.",
+            "id": "house",
+            "name": "House",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ned's close friend and the axe-wielding leader of his guild, Omen. After the feast that follows Goon's siege, she logs back in as she promised and is called to the newly arrived tower so she can join Ned in its Cloudscape zone.",
+            "id": "darling",
+            "name": "Darling",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "House's mechanical cat and mount. It carries her past the mantis guarding the base of the new tower so she and Ned can get inside before the rival guilds arrive. It is one of several animal companions House keeps, along with her cat pets and the turtle Chip.",
+            "id": "two-point-oh",
+            "name": "2.0",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A powerful presence Ned already knows of. The new tower's guardian orb says that using the command crystals held above the towers brings consequences shaped by a certain hand, which Ned takes to mean the Possibility King. When Ned says the name aloud, the orb reacts and flees.",
+            "id": "possibility-king",
+            "name": "Possibility King",
+            "reveal": {
+              "chapter": 1
+            }
+          },
+          {
+            "description": "A friendly cloud-elemental NPC, a level 19 elite, who fishes the Cloudscape and sells bait. He trades Ned a crystal fishing rod in exchange for two cannons and a crafting arrangement with House. He warns that the cloud sea is thin and a storm is coming, and he identifies a distant castle-like island as a sky vault that needs an 80-player raid.",
+            "id": "skyfisher-captain",
+            "name": "Skyfisher captain",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A recurring hunter that has come after Ned before. It is overdue to return, possibly as soon as tonight, and Ned has only a partly formed plan for dealing with it when it does.",
+            "id": "dread-revenant",
+            "name": "Dread Revenant",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A member of Omen whom Darling chooses, along with Rock and Zoe, for a small strike team. Ned wants the team to ambush a large rival raiding guild in the Cloudscape and strip its gear before its players can get ships. Nina calls Darling while the plan is coming together.",
+            "id": "nina",
+            "name": "Nina",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of Omen whom Darling names as one of three players she will bring for a limited kill squad, alongside Nina and Zoe. Ned has proposed using the squad to hit rival raiders in the Cloudscape before they can field boats of their own.",
+            "id": "rock",
+            "name": "Rock",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An Omen member Darling adds to the Cloudscape kill squad with Rock and Nina. The squad is part of Ned's limited plan to ambush a big rival raiding guild that is flooding the zone, taking its set pieces and trinkets to keep Omen competitive in the throne race.",
+            "id": "zoe",
+            "name": "Zoe",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A close friend of Ned's who has been missing since before the recent siege. When House mentions Lars's companion, Ned's worry returns, and he asks Darling to have Sarah set her current task aside until Lars is found.",
+            "id": "lars",
+            "name": "Lars",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of Ned's followers, currently working on a task connected to a king. When it becomes clear that Lars is missing, Ned asks Darling to have Sarah pause that work until Lars is found.",
+            "id": "sarah",
+            "name": "Sarah",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A blue-skinned goblin with pierced ears who belongs to the large rival raiding guild that Ned's group has just ambushed in the Cloudscape. He is ranked fourth on the ladder. He screams at Darling over a video call until she mutes him and hangs up, and shortly afterward a world alert announces that his guild has declared retaliatory war on Omen.",
+            "id": "goblin-rival",
+            "name": "Blue-skinned goblin rival",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The captain of Ned's city guard, found in full armor on the wall after Goon's siege. He and an ice-mage ally have found the next stage of the quest tied to the heart of the desert wind. Ned pays him 100 gold to keep the defenses up for two weeks, and Arlen warns about bleed from the towers, more undead attacking the commerce ward, and a rival-world circus tower spreading its realm outward.",
+            "id": "arlen",
+            "name": "Arlen",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The leader of the Neon Circus, a troupe from a rival-world tower that keeps a zone of permanent night around itself and has been pushing its realm outward. Ned learns her name from the circus codex as he rides in with House to see the place for himself.",
+            "id": "kestrel",
+            "name": "Kestrel",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The head of Goon, the guild that recently besieged Ned's city and celebrated with a feast afterward. Despite having fought Ned in that siege, he is friendly toward him and greets him warmly inside the big tent of the Neon Circus.",
+            "id": "goons-leader",
+            "name": "Goon's leader",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A short, dark-skinned new Omen raider who carries an oversized silver longbow. His Barbed Shot makes targets bleed and take more damage. He joins Ned's six-person Cloudscape strike team, whose stacked burst kills a rival tank within seconds.",
+            "id": "marksman",
+            "name": "The marksman",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A tall, green-skinned orc in blue robes, newly recruited to Omen. Her Woundeater Venom Jet briefly turns any healing on a target into nature damage. She joins Ned's strike team in the Cloudscape, where the team's combined burst brings down a rival tank in seconds.",
+            "id": "orc-venomancer",
+            "name": "The orc Venomancer",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of Omen's two tanks on the Sky Vault raid. He works alongside the guild's ice-staff dodge tank as the main group fights its way through the library route in silence, facing furniture golems, swarms of flying books and a librarian corrupted into a raid boss.",
+            "id": "tun",
+            "name": "Tun",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Omen's other tank in the Sky Vault, an ice-staff fighter who relies on evasion. During the silent library fights he misses one assignment, and Ned has to kite a stray enemy over to him.",
+            "id": "ice-staff-dodge-tank",
+            "name": "The ice-staff dodge tank",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A cult figure Ned deals with through his merchant alias, Francis. He has been spreading Ned's trade network but has recently gone quiet. Ned prefers his wary silence to the open trouble the rival raiding guild keeps causing.",
+            "id": "cult-leader",
+            "name": "The cult leader",
+            "reveal": {
+              "chapter": 24
+            }
+          },
+          {
+            "description": "A tall, courteous archer in a wolf mask who plays for Redacted, the guild that has just beaten Omen in the tournament preliminary. After the match she says Redacted would have held back its consumable plan if it had known Omen was being sabotaged, and she wishes Omen a fair next match. Her words convince Ned that Redacted is not working with the goblin's guild.",
+            "id": "wolf-masked-archer",
+            "name": "Wolf-masked Redacted archer",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An ancient fire mage whom Ned met in the Neverburn and whose likeness Ned carries as an illusion. Ned buys fire-resistance gear for the guild and has everyone coat the stronghold in sea foam. Then he puts on that illusion to call Igor, and the door bursts into flames as the mage arrives.",
+            "id": "igor",
+            "name": "Igor",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A short, dreamy member of Goon whom Goon's leader brings along when Ned needs strangers to fill out a sabotage door. He fights with Runic Camouflage, a Chained Dampening Rune and Runic Detonation. He insists he is an attacker rather than support and behaves oddly, but his guild leader vouches for him.",
+            "id": "goon-rune-user",
+            "name": "Goon's stealth rune-user",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The ruler of Highwater. The cult leader brings her up during a call with Ned's Francis disguise. He says he helped her against what he calls the Ned problem, warns that her coming light show may backfire, and adds that the tunnel to Highwater may hold complications.",
+            "id": "queen-of-highwater",
+            "name": "Queen of Highwater",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A player who fights with two swords and holds the title Worshipper of the Dead. When a golden light appears over Highwater after Igor's great blast, Ned suspects that it is connected both to the queen and to this streamer.",
+            "id": "dual-swordsman-streamer",
+            "name": "Dual-swordsman streamer",
+            "reveal": {
+              "chapter": 41
+            }
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0C4V75J24",
+            "type": "community"
+          }
+        ],
+        "work": "shattersoul"
+      }
+    },
     "she-henry-rider-haggard": {
       "characters": {
         "characters": [
