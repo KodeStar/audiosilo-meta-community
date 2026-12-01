@@ -1003,20 +1003,11 @@
             "aliases": [
               "Johnny"
             ],
-            "description": "Jonathan Cooper is Phoebe's roommate and best friend since freshman year at UCLA, where they bonded over the Grease soundtrack. A film major with an unspecified job, he is Phoebe's closest confidant and emotional counterweight as she pursues her thirty-day goal.",
+            "description": "Jonathan Cooper is Phoebe's roommate and best friend since freshman year at UCLA, where they bonded over the Grease soundtrack. A film major, he is Phoebe's closest confidant and emotional counterweight as she pursues her thirty-day goal.",
             "id": "jonathan-cooper",
             "name": "Jonathan Cooper",
             "reveal": {
               "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Matthew is a Hinge match from the previous year whom Phoebe almost dated on Long Island but bailed on due to panic and vomiting. He is on her virginity checklist as \"Go on a date with Matthew.\"",
-            "id": "matthew",
-            "name": "Matthew",
-            "reveal": {
-              "chapter": 3
             },
             "role": "supporting"
           },
@@ -1069,7 +1060,7 @@
             "role": "supporting"
           },
           {
-            "description": "Jamie is Phoebe's friend who is getting married to Ethan, with engagement photos captioned \"13 days to go.\" She is a catalyst in Phoebe's life.",
+            "description": "Jamie is getting married to Ethan, with engagement photos captioned \"13 days to go.\"",
             "id": "jamie",
             "name": "Jamie",
             "reveal": {
