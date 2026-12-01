@@ -1015,7 +1015,7 @@
             "aliases": [
               "Matthew"
             ],
-            "description": "Matthew Baxter is Phoebe's former junior-year high-school classmate who sat behind her in Mr. Gordon's calculus class. A photographer and longtime Hinge match, he reconnected with Phoebe on Long Island and they have maintained a long-distance word-game friendship. He is the same Matthew Phoebe almost dated the previous year and listed on her virginity checklist.",
+            "description": "Matthew Baxter is Phoebe's former junior-year high-school classmate who sat behind her in Mr. Gordon's calculus class. He is the same Matthew Phoebe almost dated the previous year and listed on her virginity checklist.",
             "id": "matthew-baxter",
             "name": "Matthew Baxter",
             "reveal": {
@@ -1105,7 +1105,7 @@
             "role": "minor"
           },
           {
-            "description": "Noah is Finn's roommate and Meg's partner.",
+            "description": "Noah is Finn's roommate.",
             "id": "noah",
             "name": "Noah",
             "reveal": {
