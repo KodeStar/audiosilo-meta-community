@@ -985,6 +985,180 @@
       }
     },
     "phoebe-bermans-gonna-lose-it": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "PB"
+            ],
+            "description": "Phoebe Berman is a twenty-nine-year-old pre-K teacher at Brentwood Friends Academy. She receives a letter from her eighteen-year-old self demanding she lose her virginity by age thirty and creates a thirty-day checklist to achieve the goal before her birthday. She feels like a personal failure for still being a virgin and is disconnected from her coupled-up college friends.",
+            "id": "phoebe-berman",
+            "name": "Phoebe Berman",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Johnny"
+            ],
+            "description": "Jonathan Cooper is Phoebe's roommate and best friend since freshman year at UCLA, where they bonded over the Grease soundtrack. A film major, he is Phoebe's closest confidant and emotional counterweight as she pursues her thirty-day goal.",
+            "id": "jonathan-cooper",
+            "name": "Jonathan Cooper",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Matthew"
+            ],
+            "description": "Matthew Baxter is Phoebe's former junior-year high-school classmate who sat behind her in Mr. Gordon's calculus class. He is the same Matthew Phoebe almost dated the previous year and listed on her virginity checklist.",
+            "id": "matthew-baxter",
+            "name": "Matthew Baxter",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Finn Evans is the new fourth-grade teacher at Brentwood Friends Academy. He stops by Phoebe's pre-K classroom to borrow colored pencils and compliments her shirt. Phoebe believes he is fate's sign and makes him her primary romantic focus, reworking her checklist around him.",
+            "id": "finn-evans",
+            "name": "Finn Evans",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Meg is Phoebe's college friend and a server, recently broken up with Jake, her ex of one year, after discovering him on a dating-doppelganger Facebook group. She is part of Phoebe's close friend group and attends trivia nights at Jeffery's.",
+            "id": "meg",
+            "name": "Meg",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Alex is Phoebe's college friend and an aspiring actor who connects deeply with Phoebe on romantic struggles. He recently lost a callback for a Netflix slasher-comedy villain role and was rejected by a Grindr match, reinforcing the group's shared frustration with dating.",
+            "id": "alex",
+            "name": "Alex",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Nora is Phoebe's college friend, a server who is perpetually late to trivia and lives farthest away from the group. She is part of Phoebe's close circle of college friends whom Phoebe considers family.",
+            "id": "nora",
+            "name": "Nora",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jamie is getting married to Ethan, with engagement photos captioned \"13 days to go.\"",
+            "id": "jamie",
+            "name": "Jamie",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ethan is Jamie's fiancé. He appears in Jamie and Ethan's engagement photos captioned \"13 days to go.\"",
+            "id": "ethan",
+            "name": "Ethan",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jodi is Phoebe's mother. She took Phoebe's romance novel Beauty and the Beekeeper and lent it to Aunt Gail.",
+            "id": "jodi",
+            "name": "Jodi",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sandy is Phoebe's therapist of four years. She uses sage cleansing and coping strategies like ice cubes and lists, and meets with Phoebe in regular therapy sessions.",
+            "id": "sandy",
+            "name": "Sandy",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Cheryl is Phoebe's pre-K co-teacher at Brentwood Friends Academy. They teach eighteen students together.",
+            "id": "cheryl",
+            "name": "Cheryl",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Noah is Finn's roommate.",
+            "id": "noah",
+            "name": "Noah",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sydney is a coworker of Jonathan's in medical device sales who stayed overnight with him after leaving Jeffery's. A commenter on his Instagram called him Johnny.",
+            "id": "sydney",
+            "name": "Sydney",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jerry is the bartender at Jeffery's, the bar where Phoebe and her friends celebrate trivia night.",
+            "id": "jerry",
+            "name": "Jerry",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Teacher Rob is the school music teacher at Brentwood Friends Academy. He owns a guitar named Durango and a harmonica named Maverick and appears on Phoebe's virginity checklist as a flirting practice target.",
+            "id": "teacher-rob",
+            "name": "Teacher Rob",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Shannon is the assistant principal at Brentwood Friends Academy in her final year before retirement. She hands out the Book Buddies memo and expresses disapproval of Phoebe's tattoo, and Phoebe considers interviewing for her position.",
+            "id": "shannon",
+            "name": "Shannon",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0FQ11QZP7",
+            "type": "community"
+          }
+        ],
+        "work": "phoebe-bermans-gonna-lose-it"
+      },
       "recaps": {
         "ending": "Phoebe turns thirty and openly introduces Matthew Baxter as her boyfriend to her family and friends at a surprise birthday party. They are exclusive crossword partners but Matthew lives in New York while Phoebe remains in Los Angeles, leaving their long-distance setup unresolved. Jonathan has come out as gay to their friends and is romantically involved with Finn Evans, Phoebe's coworker; Finn is not coming out anytime soon and their status remains open. Phoebe and Jonathan reaffirm their platonic soulmate bond. Nora has moved to San Francisco but appears remotely at the party. Phoebe's assistant principal interview stays undecided, and Matthew's past relationship with Anna lingers as background anxiety for Phoebe.",
         "in_short": "Phoebe Berman, a twenty-nine-year-old pre-K teacher, receives a letter from her eighteen-year-old self demanding she lose her virginity by age thirty and builds a thirty-day checklist around the goal. Her romantic pursuit centers first on Finn Evans, a new fourth-grade teacher, then shifts to Matthew Baxter, a photographer and former classmate. Along the way she discovers her roommate Jonathan Cooper is romantically involved with Finn and that Jonathan is gay. Phoebe turns thirty still a virgin, openly dating Matthew as his boyfriend, and has discarded her checklist, deciding nothing is fundamentally wrong with her.",
