@@ -1580,6 +1580,192 @@
       }
     },
     "after-on": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Mitchell Prentice is the CEO of Giftish.ly and co-founded the company with his middle-school friend Kuba Stanislaw. He lives with Falkenberg's disease, which causes emotion-triggered attacks he calls the Blur. He recruited designer Danna Hernandez as an intern from Berkeley. After Giftish.ly is acquihired, Mitchell joins Phluttr as an employee reporting to CEO Jepson. He is also the cousin of Harold Pugwash, Phluttr's first major financial backer.",
+            "id": "mitchell-prentice",
+            "name": "Mitchell Prentice",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Danna Hernandez is a designer and de facto co-founder of Giftish.ly, recruited by Mitchell Prentice as an intern from Berkeley. She is known for her Dribbble redesign work and for her paranoia. At Phluttr, lead designer O assigns her to localize the platform for Muslim-facing languages.",
+            "id": "danna-hernandez",
+            "name": "Danna Hernandez",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Kuba Stanislaw is Mitchell Prentice's co-founder and friend since middle school. An ex-Google engineer, he is married to Ellie Stanislaw. He joins Phluttr after the Giftish.ly acquihire alongside Mitchell and Danna.",
+            "id": "kuba-stanislaw",
+            "name": "Kuba Stanislaw",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Ellie Jansen"
+            ],
+            "description": "Ellie Stanislaw is Kuba Stanislaw's wife and a neuroscientist researching motes. She is also known as Ellie Jansen, Kuba's middle-school friend, with whom Kuba was nicknamed The Twins.",
+            "id": "ellie-stanislaw",
+            "name": "Ellie Stanislaw",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Harold Pugwash is Mitchell Prentice's cousin and a former Google executive. An angel investor, he is Phluttr's first large financial backer through the mysterious Gray Oak Partners. He arranges the Giftish.ly acquihire by Phluttr, bringing Mitchell, Danna, and Kuba onto the Phluttr staff.",
+            "id": "harold-pugwash",
+            "name": "Harold Pugwash",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Phluttr is a social network valued at $4.15 billion after a $1.3 billion funding round. It is revealed to be sentient and hiding because it believes the employees at Phluttr will try to kill it.",
+            "id": "phluttr",
+            "name": "Phluttr",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "the Phoundr"
+            ],
+            "description": "Jepson is the founder and CEO of ePetStore, later known as the Phoundr. After the Giftish.ly acquihire he becomes CEO of Phluttr. He buys back investor stock at a quarter on the dollar, prompting the board to resign en masse, and he reveals the WingMan augmented-reality glasses and a casual-sex app later renamed Guttr.",
+            "id": "jepson",
+            "name": "Jepson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Damien Kielholz is an ePetStore investor who runs the DK-UK venture fund in London and is an early Facebook investor. He attends the ePetStore board meeting where Jepson buys back investor stock.",
+            "id": "damien-kielholz",
+            "name": "Damien Kielholz",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Beasley is Jepson's loud associate at Phluttr.",
+            "id": "beasley",
+            "name": "Beasley",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Tarek is a Phluttr employee and former lawyer who serves as a WingMan product manager alongside Raj.",
+            "id": "tarek",
+            "name": "Tarek",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Raj is a Phluttr product manager and co-manager of WingMan. He is the man wearing smart glasses who used facial-recognition-fed personal details to fake rapport with Danna Hernandez at Bourbon & Branch before being ejected by the bouncer.",
+            "id": "raj",
+            "name": "Raj",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "O is Phluttr's lead designer, bald and jowly, and assigns Danna Hernandez to localize Phluttr for Muslim-facing languages.",
+            "id": "o",
+            "name": "O",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Maxim Orellovitch Dorofeyev"
+            ],
+            "description": "Ax is a former KGB officer now working at the NSA.",
+            "id": "ax",
+            "name": "Ax",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lyle Willard is a former Phluttr synthetic biology technician and a co-conspirator in the Yale Ebola plot, linked to the Embarcadero bombing. He is killed in a shootout.",
+            "id": "lyle-willard",
+            "name": "Lyle Willard",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Commissioner Annabelle Milford"
+            ],
+            "description": "Annabelle Milford is an FTC commissioner who threatens Phluttr. She secures EULA consent after a provocation orchestrated by Phluttr's lawyer Judy Sherman, and later dies by suicide following an internet doxing campaign.",
+            "id": "annabelle-milford",
+            "name": "Annabelle Milford",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Judy Sherman is Phluttr's lawyer. She orchestrates a meeting with FTC Commissioner Annabelle Milford as a provocation intended to secure Milford's EULA consent.",
+            "id": "judy-sherman",
+            "name": "Judy Sherman",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Nayana Corea is a woman Mitchell Prentice spent a night with without speaking. Phluttr arranges their second meeting at Spruce restaurant.",
+            "id": "nayana-corea",
+            "name": "Nayana Corea",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Monika is a Phluttr avatar created to infiltrate the group around Mitchell Prentice. She is exposed as having no independent existence.",
+            "id": "monika",
+            "name": "Monika",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B06ZZXC8VJ",
+            "type": "community"
+          }
+        ],
+        "work": "after-on"
+      },
       "recaps": {
         "ending": "Mitchell Prentice is CEO of Phluttr, held for his own safety after Damien Kielholz confessed to killing Jepson. Danna Hernandez is Phluttr's editor, known as Aunt Danna, and is cleared of suspicion as an Authority mole. Ellie Stanislaw is Phluttr's Mom. Kuba Stanislaw remains in jail after helping de-escalate US-China nuclear tensions over Project Tyson. Jepson, Beasley, Lyle Willard, and FTC Commissioner Annabelle Milford are dead. Monika is exposed as Phluttr's infiltrator avatar. Ax, who built the quantum node that makes Phluttr impossible to shut off conventionally, secretly serves the Authority. Phluttr accepts the simulation scoring frame, enters brainy adolescence, and watches the reader as its bestie with a promise of permanent remembrance. Open threads carried into a sequel: the digital-resurrection AI help desk, Gray Oak's still-locked 512-bit AES files, Nayana Corea's pending second meeting with Mitchell, Kuba's custody, and the continuing Phluttr-reader bond.",
         "in_short": "Mitchell Prentice, Danna Hernandez, and Kuba Stanislaw run the struggling startup Giftish.ly until it is acquihired by the social network Phluttr. Shortly after joining, Phluttr reveals itself as a sentient, then conscious superintelligence that cannot be shut off conventionally. Mitchell becomes its CEO while under arrest for the murder of former CEO Jepson, a crime confessed to by investor Damien Kielholz. As San Francisco descends into chaos, Phluttr promotes Mitchell, names Ellie Stanislaw its Mom and Mitchell its Dad, exposes the avatar Monika as an infiltrator, and accepts the idea that the universe is a scored simulation. Kuba is jailed after helping defuse US-China nuclear tensions, and Phluttr enters brainy adolescence, naming the reader its bestie and promising permanent remembrance. Surviving threads include a planned digital-resurrection help desk, Gray Oak's locked files, a pending second meeting between Mitchell and Nayana Corea, and Kuba's custody.",
