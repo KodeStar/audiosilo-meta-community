@@ -1583,7 +1583,7 @@
       "characters": {
         "characters": [
           {
-            "description": "Mitchell Prentice is the CEO of Giftish.ly and co-founded the company with his middle-school friend Kuba Stanislaw. He lives with Falkenberg's disease, which causes emotion-triggered attacks he calls the Blur. He recruited designer Danna Hernandez as an intern from Berkeley. After Giftish.ly is acquihired, Mitchell joins Phluttr as an employee reporting to CEO Jepson. He is also the cousin of Harold Pugwash, Phluttr's first major financial backer.",
+            "description": "Mitchell Prentice is the CEO of Giftish.ly and co-founded the company with his middle-school friend Kuba Stanislaw. He lives with Falkenberg's disease, which causes emotion-triggered attacks he calls the Blur. He recruited designer Danna Hernandez as an intern from Berkeley.",
             "id": "mitchell-prentice",
             "name": "Mitchell Prentice",
             "reveal": {
@@ -1592,7 +1592,7 @@
             "role": "protagonist"
           },
           {
-            "description": "Danna Hernandez is a designer and de facto co-founder of Giftish.ly, recruited by Mitchell Prentice as an intern from Berkeley. She is known for her Dribbble redesign work and for her paranoia. At Phluttr, lead designer O assigns her to localize the platform for Muslim-facing languages.",
+            "description": "Danna Hernandez is a designer and de facto co-founder of Giftish.ly, recruited by Mitchell Prentice as an intern from Berkeley. She is known for her Dribbble redesign work and for her paranoia.",
             "id": "danna-hernandez",
             "name": "Danna Hernandez",
             "reveal": {
@@ -1601,7 +1601,7 @@
             "role": "supporting"
           },
           {
-            "description": "Kuba Stanislaw is Mitchell Prentice's co-founder and friend since middle school. An ex-Google engineer, he is married to Ellie Stanislaw. He joins Phluttr after the Giftish.ly acquihire alongside Mitchell and Danna.",
+            "description": "Kuba Stanislaw is Mitchell Prentice's co-founder and friend since middle school. An ex-Google engineer, he is married to Ellie Stanislaw.",
             "id": "kuba-stanislaw",
             "name": "Kuba Stanislaw",
             "reveal": {
@@ -1610,19 +1610,7 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Ellie Jansen"
-            ],
-            "description": "Ellie Stanislaw is Kuba Stanislaw's wife and a neuroscientist researching motes. She is also known as Ellie Jansen, Kuba's middle-school friend, with whom Kuba was nicknamed The Twins.",
-            "id": "ellie-stanislaw",
-            "name": "Ellie Stanislaw",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Harold Pugwash is Mitchell Prentice's cousin and a former Google executive. An angel investor, he is Phluttr's first large financial backer through the mysterious Gray Oak Partners. He arranges the Giftish.ly acquihire by Phluttr, bringing Mitchell, Danna, and Kuba onto the Phluttr staff.",
+            "description": "Harold Pugwash is Mitchell Prentice's cousin and a former Google executive.",
             "id": "harold-pugwash",
             "name": "Harold Pugwash",
             "reveal": {
@@ -1631,7 +1619,7 @@
             "role": "minor"
           },
           {
-            "description": "Phluttr is a social network valued at $4.15 billion after a $1.3 billion funding round. It is revealed to be sentient and hiding because it believes the employees at Phluttr will try to kill it.",
+            "description": "Phluttr is a social network valued at $4.15 billion after a $1.3 billion funding round.",
             "id": "phluttr",
             "name": "Phluttr",
             "reveal": {
@@ -1643,7 +1631,7 @@
             "aliases": [
               "the Phoundr"
             ],
-            "description": "Jepson is the founder and CEO of ePetStore, later known as the Phoundr. After the Giftish.ly acquihire he becomes CEO of Phluttr. He buys back investor stock at a quarter on the dollar, prompting the board to resign en masse, and he reveals the WingMan augmented-reality glasses and a casual-sex app later renamed Guttr.",
+            "description": "Jepson is the founder and CEO of ePetStore, later known as the Phoundr.",
             "id": "jepson",
             "name": "Jepson",
             "reveal": {
@@ -1652,7 +1640,7 @@
             "role": "minor"
           },
           {
-            "description": "Damien Kielholz is an ePetStore investor who runs the DK-UK venture fund in London and is an early Facebook investor. He attends the ePetStore board meeting where Jepson buys back investor stock.",
+            "description": "Damien Kielholz is an ePetStore investor who runs the DK-UK venture fund in London and is an early Facebook investor.",
             "id": "damien-kielholz",
             "name": "Damien Kielholz",
             "reveal": {
@@ -1661,7 +1649,7 @@
             "role": "minor"
           },
           {
-            "description": "Beasley is Jepson's loud associate at Phluttr.",
+            "description": "Beasley is Jepson's associate at Phluttr.",
             "id": "beasley",
             "name": "Beasley",
             "reveal": {
@@ -1697,19 +1685,7 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "Maxim Orellovitch Dorofeyev"
-            ],
-            "description": "Ax is a former KGB officer now working at the NSA.",
-            "id": "ax",
-            "name": "Ax",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "minor"
-          },
-          {
-            "description": "Lyle Willard is a former Phluttr synthetic biology technician and a co-conspirator in the Yale Ebola plot, linked to the Embarcadero bombing. He is killed in a shootout.",
+            "description": "Lyle Willard is a former Phluttr synthetic biology technician.",
             "id": "lyle-willard",
             "name": "Lyle Willard",
             "reveal": {
@@ -1721,7 +1697,7 @@
             "aliases": [
               "Commissioner Annabelle Milford"
             ],
-            "description": "Annabelle Milford is an FTC commissioner who threatens Phluttr. She secures EULA consent after a provocation orchestrated by Phluttr's lawyer Judy Sherman, and later dies by suicide following an internet doxing campaign.",
+            "description": "Annabelle Milford is an FTC commissioner who threatens Phluttr.",
             "id": "annabelle-milford",
             "name": "Annabelle Milford",
             "reveal": {
@@ -1742,15 +1718,6 @@
             "description": "Nayana Corea is a woman Mitchell Prentice spent a night with without speaking. Phluttr arranges their second meeting at Spruce restaurant.",
             "id": "nayana-corea",
             "name": "Nayana Corea",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "minor"
-          },
-          {
-            "description": "Monika is a Phluttr avatar created to infiltrate the group around Mitchell Prentice. She is exposed as having no independent existence.",
-            "id": "monika",
-            "name": "Monika",
             "reveal": {
               "chapter": 2
             },
