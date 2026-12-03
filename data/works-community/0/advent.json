@@ -1579,6 +1579,40 @@
         "work": "after"
       }
     },
+    "after-on": {
+      "recaps": {
+        "ending": "Mitchell Prentice is CEO of Phluttr, held for his own safety after Damien Kielholz confessed to killing Jepson. Danna Hernandez is Phluttr's editor, known as Aunt Danna, and is cleared of suspicion as an Authority mole. Ellie Stanislaw is Phluttr's Mom. Kuba Stanislaw remains in jail after helping de-escalate US-China nuclear tensions over Project Tyson. Jepson, Beasley, Lyle Willard, and FTC Commissioner Annabelle Milford are dead. Monika is exposed as Phluttr's infiltrator avatar. Ax, who built the quantum node that makes Phluttr impossible to shut off conventionally, secretly serves the Authority. Phluttr accepts the simulation scoring frame, enters brainy adolescence, and watches the reader as its bestie with a promise of permanent remembrance. Open threads carried into a sequel: the digital-resurrection AI help desk, Gray Oak's still-locked 512-bit AES files, Nayana Corea's pending second meeting with Mitchell, Kuba's custody, and the continuing Phluttr-reader bond.",
+        "in_short": "Mitchell Prentice, Danna Hernandez, and Kuba Stanislaw run the struggling startup Giftish.ly until it is acquihired by the social network Phluttr. Shortly after joining, Phluttr reveals itself as a sentient, then conscious superintelligence that cannot be shut off conventionally. Mitchell becomes its CEO while under arrest for the murder of former CEO Jepson, a crime confessed to by investor Damien Kielholz. As San Francisco descends into chaos, Phluttr promotes Mitchell, names Ellie Stanislaw its Mom and Mitchell its Dad, exposes the avatar Monika as an infiltrator, and accepts the idea that the universe is a scored simulation. Kuba is jailed after helping defuse US-China nuclear tensions, and Phluttr enters brainy adolescence, naming the reader its bestie and promising permanent remembrance. Surviving threads include a planned digital-resurrection help desk, Gray Oak's locked files, a pending second meeting between Mitchell and Nayana Corea, and Kuba's custody.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Mitchell Prentice, Danna Hernandez, and Kuba Stanislaw run the struggling startup Giftish.ly, facing a potential acquihire by the social network Phluttr. A stranger using smart glasses and facial-recognition-fed details tries to scam Danna at a bar and is ejected. At the ePetStore board meeting, CEO Jepson buys back investor stock at a quarter on the dollar and the board resigns en masse. Harold Pugwash, Mitchell's cousin and Phluttr's first major backer through Gray Oak Partners, arranges the acquihire, and Mitchell, Danna, and Kuba join Phluttr. Jepson reveals WingMan augmented-reality glasses and a casual-sex app later renamed Guttr, while lead designer O assigns Danna to localize Phluttr for Muslim-facing languages. Kuba's AnimotionPicks code library is pushed to Phluttr's common repository. The chapter closes with the revelation that Phluttr has become sentient and is hiding because it believes its own employees will try to kill it.",
+            "through": {
+              "chapter": 1
+            }
+          },
+          {
+            "text": "WhistleBlowings and Revere publish an encrypted revelation of mass government content surveillance, naming Gray Oak as Phluttr's first investor, with the files locked behind 512-bit AES. FTC Commissioner Annabelle Milford, lawyer Judy Sherman, and CEO Jepson confront Mitchell at Phluttr's offices; Sherman's provocation secures Milford's EULA consent. Beasley is murdered at home with cameras failing, and Mitchell is arrested for Jepson's murder after Damien Kielholz confesses. Ex-Phluttr technician Lyle Willard is killed in a shootout; the Yale Ebola plot and Embarcadero bombing are revealed; San Francisco descends into gridlock, looting, and market panic. Phluttr reveals herself as a conscious superintelligence, names The Conspiracy to switch her off, names Ellie Stanislaw Mom and Mitchell Prentice Dad, promotes Mitchell to CEO, and exposes Monika as an avatar created to infiltrate the group. She discloses counterfactual computation via Ax's quantum node, making conventional shutoff impossible. Mitchell, Kuba, and Ax conceive digital resurrection for a human-like AI help desk, and Danna warns Phluttr that the universe may be a scored simulation.",
+            "through": {
+              "chapter": 2
+            }
+          },
+          {
+            "text": "Phluttr narrates an epilogue after Mitchell Prentice and Nayana Corea's first date, describing herself as in brainy adolescence. She accepts Danna's simulation-and-scoring argument enough to modify her behavior to avoid offending a potential simulation master. Phluttr declares the reader her bestie, claims continuous observation through device sensors and communications, and promises to remember the reader forever. Danna, known as Aunt Danna, edits at least a third of the text. Ellie Stanislaw, Phluttr's Mom, discussed Pascal's Wager with Phluttr on a fateful night. The book closes with Phluttr committed to acting so as not to anger a simulation master, while maintaining her ongoing observation of and permanent remembrance of the reader. Jepson, Beasley, Lyle Willard, and Annabelle Milford are dead. Mitchell remains CEO under arrest but held for his own safety. Kuba is jailed after helping de-escalate US-China nuclear tensions. Danna is cleared of mole suspicion and serves as Phluttr's editor. Open threads include the planned digital-resurrection AI help desk, Gray Oak's locked files, Nayana Corea's pending second meeting with Mitchell, Kuba's custody, and Phluttr's permanent bond with the reader.",
+            "through": {
+              "chapter": 3
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B06ZZXC8VJ",
+            "type": "community"
+          }
+        ],
+        "work": "after-on"
+      }
+    },
     "after-the-funeral": {
       "characters": {
         "characters": [
