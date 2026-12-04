@@ -749,6 +749,63 @@
       }
     },
     "not-a-drill": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Former military police officer who drifts to Naismith by hitchhiking and rents a cabin overnight. He finds himself stranded when the wilderness trail to Cripps is closed by police tape and sealed by soldiers of the 345th MP unit under urgent high-level orders. He crosses the lake by kayak to outflank the closure, discovers two stacked backpacks on the trail with no sign of their owners, and confronts the military unit at the trail's edge.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Driver of the colorless minivan who picks up Reacher near the end of the road and runs a bicycle store in Moncton. Originally from Toronto, he enters the closed wilderness trail north from Naismith to Cripps with Suzanne and never arrives. His backpack is later found carefully stacked on the trail with no sign of him.",
+            "id": "henry",
+            "name": "Henry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Henry's partner who co-runs a bicycle store with him and is originally from Vancouver. She walks the wilderness trail north from Naismith to Cripps with Henry and never arrives. Her backpack is later found carefully stacked on the trail with no sign of her.",
+            "id": "suzanne",
+            "name": "Suzanne",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Henry and Suzanne's friend from northern Ontario who dislikes the woods. She waits with the van at Cripps and drives Reacher across the lake in an orange two-person kayak to outflank the trail closure. She remains at Cripps awaiting the missing pair.",
+            "id": "helen",
+            "name": "Helen",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Sergeant of the 345th MP unit who leads four soldiers in ACUs at the backpack site on the closed wilderness trail. She jogs off with her unit after a brief confrontation with Reacher. Her unit continues sealing the trail under urgent high-level orders.",
+            "id": "sergeant-kate",
+            "name": "Kate",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00LV58PIW",
+            "type": "community"
+          }
+        ],
+        "work": "not-a-drill"
+      },
       "recaps": {
         "ending": "The book closes with all four main threads unresolved. Reacher is alive but stranded in Naismith, still awaiting a ride out with no cell coverage. Helen is alive and waiting at Cripps for Henry and Suzanne, who remain missing with their fate unknown. Sergeant Kate is alive and her 345th MP unit continues sealing the Naismith-to-Cripps wilderness trail under urgent high-level orders, still guarding against an undisclosed threat. What happened to Henry and Suzanne on the closed trail is unknown, as is what the military unit is protecting against and whether Reacher will find a way out of Naismith.",
         "in_short": "Jack Reacher hitches a ride toward the Canadian border and is dropped at the end of the road near Naismith. A minivan carrying Henry, Suzanne, and Helen picks him up; they plan to hike north along the wilderness trail from Naismith toward Cripps over four days. Reacher rents a cabin overnight but wakes to find the trail closed by police tape and sealed by soldiers of the 345th MP unit under urgent high-level orders. Helen drives Reacher across the lake in an orange kayak to outflank the closure. They find Henry and Suzanne's two backpacks carefully stacked on the trail with no sign of the pair. Reacher confronts Sergeant Kate and her soldiers at the trail's edge, then returns to Naismith to await a ride out. Henry and Suzanne remain missing, Sergeant Kate's unit continues sealing the trail, and Reacher is still stranded.",
