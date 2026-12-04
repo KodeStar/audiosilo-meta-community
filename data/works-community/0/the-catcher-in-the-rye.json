@@ -1227,6 +1227,74 @@
         "work": "the-christmas-pig"
       }
     },
+    "the-christmas-scorpion": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A retired United States military police officer formerly of the 110th MP, Jack Reacher travels south for the winter with no fixed destination. Stranded by a Christmas Eve snowstorm near Barstow, California, he takes shelter in a roadhouse and uses a NATO transceiver to arrange a Blackhawk helicopter extraction for the stranded travelers.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A British Royal Military Police close protection officer, Anne is separated from her principal, the UK Minister of Defence. She approaches Reacher at the roadhouse and explains that the Minister is believed trapped en route to Fort Irwin under a threat called the Christmas Scorpion.",
+            "id": "anne",
+            "name": "Anne",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Anne's close protection partner in the British Royal Military Police. Tall and unsmiling, he is initially wary of Reacher and presents as a fellow officer working to protect the Minister.",
+            "id": "tony-jackson",
+            "name": "Tony Jackson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An older woman in the stranded roadhouse party who is evacuated by the Blackhawk. She wears a Christmas wreath and scorpion throat tattoo that draws suspicion as the helicopter arrives.",
+            "id": "older-lady",
+            "name": "older lady",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The UK Minister of Defence, separated from his close protection detail and believed trapped near Fort Irwin as the snowstorm hits. He is the subject of internet chatter naming him a target of the Christmas Scorpion, and is traveling to a secret meeting with the US Secretary of Defence.",
+            "id": "uk-minister-of-defence",
+            "name": "UK Minister of Defence",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Unnamed occupants of the Minister's snow-covered Chevy Impala near Fort Irwin, including a young specialist from Fort Irwin. Low on air and unable to walk, they are rescued and airlifted to the helicopter.",
+            "id": "ministers-aide-and-driver",
+            "name": "Minister's aide and driver",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07FSR973C",
+            "type": "community"
+          }
+        ],
+        "work": "the-christmas-scorpion"
+      }
+    },
     "the-chrysalids": {
       "characters": {
         "characters": [
