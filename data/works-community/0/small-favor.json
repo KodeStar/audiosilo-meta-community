@@ -446,6 +446,69 @@
       }
     },
     "small-wars": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Reacher"
+            ],
+            "description": "An MP investigator at Fort Benning who runs a new investigative command. He asks for Sergeant Frances Neagley to be transferred from Fort Bragg to assist him, and leads the investigation into the murder of Lieutenant Colonel Caroline Crawford. During the case he realizes his brother Joe killed Crawford to contain a suspected treason leak, and Joe confirms it to him. The case is then withdrawn to a secret Pentagon unit outside his control, and he and Neagley are reposted as David Noble takes command.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A colonel commanding a counterintelligence unit and Reacher's brother. He meets Caroline Crawford on a forest road near Fort Smith, where his tape reads Reacher and he identifies himself as Joe Reacher. He kills Crawford in her Porsche on an isolated forest road near Fort Smith to contain a suspected treason leak, inflicting fatal gunshot wounds to her chest and head. He later confirms this to Reacher.",
+            "id": "joe-reacher",
+            "name": "Joe Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A lieutenant colonel in War Plans, recently promoted and posted to Fort Smith. She drives a new silver Porsche and stops to help a colonel whose green sedan blocks a forest road; his tape reads Reacher and he identifies himself as Joe Reacher. She is found shot to death in her Porsche on an isolated forest road near Fort Smith, suffering fatal gunshot wounds to the chest and head. Her parents gave her only 35 dollars for West Point and she had no family money.",
+            "id": "caroline-crawford",
+            "name": "Caroline Crawford",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Neagley"
+            ],
+            "description": "A sergeant transferred from Fort Bragg to Fort Benning at Reacher's request to assist in the Crawford investigation. She does not like physical contact and disarms a state trooper who shoves her. She works with Reacher on the case and is reposted alongside him when David Noble takes command.",
+            "id": "frances-neagley",
+            "name": "Frances Neagley",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A mayor recovering from an automobile accident who takes command of the Crawford case. When he takes over, Reacher and Neagley are reposted and the case is withdrawn to a secret Pentagon unit outside their control.",
+            "id": "david-noble",
+            "name": "David Noble",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B013GX3JH8",
+            "type": "community"
+          }
+        ],
+        "work": "small-wars"
+      },
       "recaps": {
         "ending": "Jack Reacher is alive, reposted under David Noble's command, and knows his brother Joe killed Caroline Crawford but lacks admissible proof. Frances Neagley is alive and reposted alongside him. Joe Reacher is alive, reposted, and the confirmed killer. David Noble is alive and now in command. Caroline Crawford is dead. The suspected treason leak behind the killing remains open, and Reacher and Neagley are cut off from the case under the new command, leaving threads open for the next book.",
         "in_short": "MP investigator Jack Reacher looks into the murder of Lieutenant Colonel Caroline Crawford, found shot to death in her Porsche on an isolated forest road near Fort Smith. His investigation leads to his brother Joe Reacher, a counterintelligence colonel, who confirms he killed Crawford to contain a suspected treason leak. The case is withdrawn to a secret Pentagon unit, Reacher and Frances Neagley are reposted as David Noble takes command, and the treason leak remains unresolved.",
