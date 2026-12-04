@@ -1293,6 +1293,41 @@
           }
         ],
         "work": "the-christmas-scorpion"
+      },
+      "recaps": {
+        "ending": "The threat is neutralized: Tony Jackson is subdued and taken into custody, and his wife is also in custody as an FBI counterterrorism agent. The UK Minister of Defence is rescued alive from the snow-covered Impala and airlifted to the helicopter. Reacher, Anne, the Minister, and the Minister's aide and driver all survive. Everyone receives a medal except Reacher, who declines it in favor of Christmas dinner in the officer's mess. The Minister's secret meeting with the US Secretary of Defence remains unresolved, and Reacher moves on.",
+        "in_short": "Stranded by a Christmas Eve snowstorm near Barstow, California, Jack Reacher shelters in a roadhouse with British Royal Military Police close protection officers Anne and Tony Jackson, who are separated from their principal, the UK Minister of Defence. Reacher arranges a Blackhawk extraction, and the aircraft locates the Minister's snow-covered Chevy Impala near Fort Irwin. Reacher carries the Minister, low on air and unable to walk, to the helicopter. The older lady in the stranded party reveals herself as the Christmas Scorpion and holds the Minister at gunpoint, but she and Jackson are FBI counterterrorism agents running a sting; Jackson, the actual Scorpion bearing the chest tattoo, tries to flee and is subdued. All receive medals except Reacher, who takes Christmas dinner in the officer's mess. The Minister's secret meeting with the US Secretary of Defence remains unresolved.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Jack Reacher, a retired United States military police officer formerly of the 110th MP, is traveling south for the winter with no fixed destination when a Christmas Eve snowstorm strands him near Barstow, California.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "On Christmas Eve, Jack Reacher is stranded by a freak snowstorm near Barstow, California, that knocks out power, phones, and cell towers. He takes shelter in a roadhouse with two other stranded couples, including British Royal Military Police close protection officers Anne and Tony Jackson. Anne explains that she and Jackson are separated from their principal, the UK Minister of Defence, who is believed trapped along the route to Fort Irwin ahead of a secret meeting with the US Secretary of Defence. Internet chatter names the Minister a target of the Christmas Scorpion, described as a male threat actor. Reacher arranges a NATO-transceiver Blackhawk extraction, also covering an older couple to avoid scandal. As the helicopter hovers, rotor wash lifts the older lady's scarf, exposing a Christmas wreath and scorpion throat tattoo that points suspicion at her.",
+            "through": {
+              "chapter": 1
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The Blackhawk locates the Minister's snow-covered Chevy Impala near Fort Irwin, and Reacher carries the Minister, low on air and unable to walk, to the helicopter. The older lady blocks Jackson from reboarding, points a Sig Sauer P226 at the Minister's head, and reveals herself as the Christmas Scorpion. Her throat tattoo is a printed plastic replica decoy, while Jackson's torn shirt exposes an identical chest tattoo identifying him as the actual Scorpion. Both are FBI counterterrorism agents running a husband-and-wife sting on the Minister, not a genuine assassination threat. Jackson attempts to flee in the snow and is subdued and taken into custody. The threat is neutralized; everyone receives a medal except Reacher, who declines it in favor of Christmas dinner in the officer's mess. The Minister's secret meeting with the US Secretary of Defence remains unresolved.",
+            "through": {
+              "chapter": 2
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07FSR973C",
+            "type": "community"
+          }
+        ],
+        "work": "the-christmas-scorpion"
       }
     },
     "the-chrysalids": {
