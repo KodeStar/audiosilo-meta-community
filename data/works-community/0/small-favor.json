@@ -445,6 +445,36 @@
         "work": "small-things-like-these"
       }
     },
+    "small-wars": {
+      "recaps": {
+        "ending": "Jack Reacher is alive, reposted under David Noble's command, and knows his brother Joe killed Caroline Crawford but lacks admissible proof. Frances Neagley is alive and reposted alongside him. Joe Reacher is alive, reposted, and the confirmed killer. David Noble is alive and now in command. Caroline Crawford is dead. The suspected treason leak behind the killing remains open, and Reacher and Neagley are cut off from the case under the new command, leaving threads open for the next book.",
+        "in_short": "MP investigator Jack Reacher looks into the murder of Lieutenant Colonel Caroline Crawford, found shot to death in her Porsche on an isolated forest road near Fort Smith. His investigation leads to his brother Joe Reacher, a counterintelligence colonel, who confirms he killed Crawford to contain a suspected treason leak. The case is withdrawn to a secret Pentagon unit, Reacher and Frances Neagley are reposted as David Noble takes command, and the treason leak remains unresolved.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Jack Reacher is a returning series character, an MP investigator who now runs a new investigative command at Fort Benning.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Jack Reacher investigates the murder of Lieutenant Colonel Caroline Crawford, found shot to death in her Porsche on an isolated forest road near Fort Smith. His brother Joe Reacher, a counterintelligence colonel, confirms he killed Crawford to contain a suspected treason leak. The state police suspect is released without charge, the case is withdrawn to a secret Pentagon unit, and Reacher and Frances Neagley are reposted as David Noble takes command. The treason leak remains unresolved.",
+            "through": {
+              "chapter": 1
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B013GX3JH8",
+            "type": "community"
+          }
+        ],
+        "work": "small-wars"
+      }
+    },
     "smartpass-audio-education-study-guide-to-hamlet-dramatised": {
       "characters": {
         "characters": [
