@@ -3714,19 +3714,10 @@
             "role": "protagonist"
           },
           {
-            "description": "A woman with a slight limp who carries a matte black pistol. She shoots the stranger at a border compound.",
-            "id": "the-woman-with-the-limp",
-            "name": "the woman with the limp",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "minor"
-          },
-          {
             "aliases": [
               "the veteran"
             ],
-            "description": "Michaela, the twin sister of a brother killed by the proprietor.",
+            "description": "Michaela, the twin sister of a brother.",
             "id": "michaela",
             "name": "Michaela",
             "reveal": {
@@ -3735,7 +3726,7 @@
             "role": "supporting"
           },
           {
-            "description": "The twin brother of a woman with a limp. He was taken for interrogation by the proprietor and has been killed.",
+            "description": "The twin brother of a woman with a limp. He was taken for interrogation by the proprietor.",
             "id": "the-brother",
             "name": "the brother",
             "reveal": {
