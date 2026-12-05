@@ -3724,10 +3724,9 @@
           },
           {
             "aliases": [
-              "the woman with the limp",
               "the veteran"
             ],
-            "description": "Michaela, the twin sister of a brother killed by the proprietor. She teams with him to confront the proprietor.",
+            "description": "Michaela, the twin sister of a brother killed by the proprietor.",
             "id": "michaela",
             "name": "Michaela",
             "reveal": {
@@ -3778,7 +3777,7 @@
             "role": "supporting"
           },
           {
-            "description": "A 350-pound bald attacker who serves as the proprietor's chief enforcer. He fights Reacher in the morgue and is killed when Reacher slams him into an extended refrigerator rack and strikes him with an elbow. Reacher ties up three unconscious men and loads them into the large guard's Lincoln Town Car.",
+            "description": "A 350-pound bald attacker who serves as the proprietor's chief enforcer.",
             "id": "the-large-guard",
             "name": "the large guard",
             "reveal": {
