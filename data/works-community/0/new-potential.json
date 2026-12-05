@@ -2907,6 +2907,83 @@
           }
         ],
         "work": "no-plan-b"
+      },
+      "recaps": {
+        "ending": "Reacher is alive, on leave in Seattle, with his leave rescinded and an order to report to an FBI office in downtown Chicago the following morning. Hannah Hampton is alive, traveling to Colorado with Jed Starmer to stay at Sam's house. Anton Begovich is alive but catatonic, staying at a lodge with Hannah. The journalist is alive and preparing an expose. The local police chief is alive, disarmed, and has confessed. Anita Sanson and Jennifer Sanson are alive and at large after pushing a hospital patient out a window. Bruno Hicks, Damon Brockman, and Carpenter remain hanging at Hicks's house with their fates pending. Warden Riverdale's fate is unresolved. Open threads include the Sanson sisters at large, a missing tenth name on a death list, Reacher's FBI summons, and Riverdale's fate.",
+        "in_short": "Jack Reacher, an itinerant former military police investigator, witnesses a woman pushed under a bus in Jarrodsville, Colorado. Her purse holds an envelope about Anton Begovich, a wrongly convicted man due for release at a Mississippi prison. Reacher investigates with Hannah Hampton, the widow of the prison guard who was Angela's mentor, uncovering a Minerva conspiracy involving a fake release, prison organ harvesting, and a fire-for-hire operative seeking revenge for his son's death. Reacher rescues the real Begovich, confronts the conspirators at Hicks's house, and sees the local police chief disarmed and recorded confessing. Hannah and a teenager seeking his father travel to Colorado, while Reacher remains behind and receives orders to report to an FBI office in Chicago the next morning.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Jack Reacher is an itinerant former military police investigator who travels without a driver's license or steady employment. He drifts into towns and becomes involved in local trouble. Standing 6 feet 5 inches and weighing 250 pounds, he has no fixed plans and no employment history. This is the standing state of the drifter who arrives in Jarrodsville, Colorado.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher witnesses a woman pushed under a bus at an intersection in Jarrodsville, Colorado by a man in a gray hoodie. The attacker steals her purse containing an envelope addressed to Danny Peel in a Mississippi prison town. Reacher identifies the woman as Angela St. Vrain, a Minerva Correctional Facility employee with a young daughter. The envelope concerns Anton Begovich, a wrongly convicted man scheduled for release at 10 a.m. on Friday. Minerva executives hold a covert meeting about a stranger who may have seen the envelope and order round-the-clock surveillance through Saturday instead of lethal action.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Police rule Angela's death a suicide, but Reacher finds physical evidence indicating murder, including a tan purse with blood spatter and no shell casings in the alley. A detective gives Reacher the address of Hannah Hampton's ex-husband, who died of a heart attack. Reacher plans to investigate the connection between the ex-husband and Angela.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Hannah joins Reacher and drives him to Mississippi in Sam's truck. Reacher neutralizes several Minerva field teams along the route. Emerson, a fire-for-hire operator running a legitimate fire safety business in Chicago as cover, travels toward Mississippi with his associate seeking revenge for his son Kyle's death. Jed Starmer, a 15-year-old foster child from Los Angeles, travels toward Jackson, Mississippi to find his father after learning his birth mother has terminal cancer.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher and Hannah enter Mississippi. Minerva knows Reacher's name, description, and photograph, and deploys teams to intercept him before he reaches the prison town. Reacher neutralizes Minerva operatives at a truck stop and a construction zone, disabling their vehicles and confining them. The Friday release ceremony for Anton Begovich is confirmed as the convergence point, and Minerva sponsored his appeal after a deathbed confession cleared him. Hannah decides to remain with Reacher despite the elevated risk.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher and Hannah reach the Mississippi prison town and scope the prison for the next day's release ceremony. Meanwhile, Jed Starmer reaches the area by bicycle, exhausted and pursued by plainclothes officers. Reacher controls the single road approach into town, delaying Minerva's pursuit as the ceremony nears.",
+            "through": {
+              "chapter": 31
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At the release ceremony, Hicks introduces Anton Begovich to the crowd, but the released man still has both ears while the real Begovich is missing part of one. The released man is an impostor, Carpenter, a middleman between Minerva and outside clients who once sold a man out in Paraguay. Brockman helps the impostor onto the stage and into a vehicle. Reacher stops Jed from approaching him and explains the man is not his father. The real Begovich remains incarcerated and in danger. Emerson recognizes the impostor as Carpenter while watching the ceremony on television.",
+            "through": {
+              "chapter": 41
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher infiltrates Hicks's house and learns the real Begovich will be killed within the hour. He drives to the prison, enters the control center using stolen credentials, and opens the segregation unit doors. He finds two men preparing to harvest organs from a prisoner, with bodies destined for a vessel off the Jersey coast. Reacher locates the real Anton Begovich, catatonic in cell W-8, then escapes the segregation unit using an improvised electromagnet. He confronts Warden Riverdale, who offers him money to kill Begovich, which Reacher refuses.",
+            "through": {
+              "chapter": 45
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher rescues the real Anton Begovich from the prison segregation unit after an impostor, Carpenter, is released in Begovich's place at the ceremony. At Hicks's house, Emerson holds Hicks, Brockman, and Carpenter hanging by their wrists from a lighting gantry. Reacher shoots Emerson and his associate, leaving the three Minerva men hanging as bait. The local police chief attempts to execute Hicks but is disarmed by Reacher, and his confession is recorded by a journalist. Hannah and Jed travel to Colorado to stay at Sam's house; Begovich stays at a lodge with Hannah. Reacher remains behind. In closing events, two women posing as medics push a hospital patient out a window to his death, and Reacher's leave is rescinded, directing him to report to an FBI office in Chicago the following morning.",
+            "through": {
+              "chapter": 48
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B09Q3H86LH",
+            "type": "community"
+          }
+        ],
+        "work": "no-plan-b"
       }
     },
     "no-talking": {
