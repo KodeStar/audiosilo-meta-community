@@ -3697,6 +3697,71 @@
         "work": "bernice-bobs-her-hair"
       }
     },
+    "better-off-dead": {
+      "recaps": {
+        "ending": "Reacher is alive and continuing alone toward the ocean, having declined Michaela's invitation to stay. Michaela is alive. Dr. Julia is alive and treating patients. Jefferson Walwork is alive and off-screen after arranging helicopter transport. Jade Lane is alive at TDAC after confirming the transponder threat. The school operator is alive, released by Reacher after confessing to framing Nader Khalil and teaching the Beirut barracks bombers; he crashes his Cadillac at the gate and his whereabouts after the crash are unknown. Michaela's brother is alive, recovering at the hospital under Michaela's care. Renee is missing, with her whereabouts unknown. Deceased: the large guard, killed by Reacher. Open threads: the third smoke bomb's location is unknown, a code book hidden in a soccer goal at the school has not been retrieved, Michaela and the brother's future remains open, and Reacher's journey continues.",
+        "in_short": "Jack Reacher, an ex-military-police drifter with no permanent home, meets Michaela in a border town. Her twin brother was taken by a corrupt catering proprietor who smuggles bombs in sealed containers on passenger flights and is believed dead. Reacher stages his own death to infiltrate the operation and rescues Michaela from the proprietor, also called the school operator. The transponder on a smoke bomb is meant to trigger a truck bomb at a federal arsenal, which Reacher intercepts. The school operator confesses to framing a Beirut terrorist and teaching the barracks bombers, then is released. Michaela's brother is found injured and recovering at the hospital under her care. Reacher declines to stay and continues alone toward the ocean.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Reacher, an ex-military-police drifter, crossed paths with Michaela, a woman searching for her twin brother taken by a corrupt catering proprietor who smuggles bombs in sealed containers on passenger flights.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Reacher arrives in a border town and meets Michaela, a woman searching for her twin brother, who was killed by a corrupt catering proprietor. The proprietor runs Pie in the Sky Inc through shell corporations and smuggles goods in sealed containers on passenger flights. Michaela's brother was making bombs for the operation. Reacher and Michaela form a partnership to capture the proprietor.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Michaela's associate at the Border Inn reveals Operation Clarion, a Veterans Day smoke-bomb protest about chemical weapons in Iraq using adapted M-110 shells. Her brother plans to detonate shells at a ceremony using the proprietor's equipment and materials. He is missing with his fate unknown, along with a woman named Renee.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Reacher infiltrates the school building where the proprietor holds Michaela captive. The proprietor, also called the school operator, captures Reacher by threatening Michaela at knifepoint. He offers Reacher a proposition: drive a device for three days in exchange for Michaela's release.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Reacher drives a U-Haul truck carrying a sealed aluminum container toward a rendezvous point. An FBI contact named WallWork meets him at a hotel, takes the device and truck key, and arranges helicopter transport. Reacher must deliver the school operator alive, and the truck cannot move until morning because Michaela's life depends on it.",
+            "through": {
+              "chapter": 45
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Reacher steals the city destroyer truck parked at TDAC to prevent a transponder-coded smoke bomb from destroying Redstone Arsenal. The transponder was designed to trigger the truck bomb, not the smoke bomb itself. Reacher's deduction prevents thousands of casualties. He is then taken to Conference One for questioning.",
+            "through": {
+              "chapter": 54
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The ending: The school operator confesses to framing Nader Khalil and to teaching the Beirut barracks bombers. Reacher releases him, and he drives away, crashing his Cadillac at the gate. Michaela's brother is alive and recovering at the hospital under Michaela's care. The artillery shells are confirmed coated with VX nerve agent. The third smoke bomb's location remains unknown, and a code book hidden in a soccer goal at the school has not yet been retrieved. Reacher declines Michaela's invitation to stay and continues alone toward the ocean.",
+            "through": {
+              "chapter": 57
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:uk:1473588243",
+            "type": "community"
+          }
+        ],
+        "work": "better-off-dead"
+      }
+    },
     "between-shades-of-gray": {
       "characters": {
         "characters": [
