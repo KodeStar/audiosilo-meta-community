@@ -1758,15 +1758,6 @@
             "role": "supporting"
           },
           {
-            "description": "Mayor is an Army major who runs Fort Knox's loan-sharking network. A leg-breaker who threatens borrowers' wives and children, he frequents the Burke King, a double-wide restaurant where he meets the base colonel and passes her cash and a small hard object, apparently a USB drive.",
-            "id": "mayor",
-            "name": "Mayor",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "antagonist"
-          },
-          {
             "description": "Harper is the full-bird colonel and base commander at Fort Knox. She meets the Army major at the Burke King, a double-wide restaurant, and accepts from him a thick wad of cash and a small hard object, apparently a USB drive.",
             "id": "harper",
             "name": "Harper",
@@ -1776,7 +1767,7 @@
             "role": "supporting"
           },
           {
-            "description": "Philip Michael Dean is a corrupt deputy from Margrave in 1997. Will Trent is building a DNA case against Reacher for Dean's shooting death, using evidence recovered from a library book that entered state custody on April 16, 1997, the day Dean was shot. Reacher's biometrics are not in CODIS, so no Georgia judge would sign a DNA warrant.",
+            "description": "Philip Michael Dean is a deputy from Margrave in 1997.",
             "id": "philip-michael-dean",
             "name": "Philip Michael Dean",
             "reveal": {
