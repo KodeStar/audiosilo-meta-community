@@ -3698,6 +3698,152 @@
       }
     },
     "better-off-dead": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "the stranger",
+              "John Smith"
+            ],
+            "description": "An ex-military-police drifter traveling near-broke with no permanent home. He uses the false name John Smith and a false address in the Bronx. A passport identifies him as Jack Reacher, born in Berlin, West Germany.",
+            "id": "jack-reacher",
+            "name": "Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A woman with a slight limp who carries a matte black pistol. She shoots the stranger at a border compound.",
+            "id": "the-woman-with-the-limp",
+            "name": "the woman with the limp",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "the woman with the limp",
+              "the veteran"
+            ],
+            "description": "Michaela, the twin sister of a brother killed by the proprietor. She teams with him to confront the proprietor.",
+            "id": "michaela",
+            "name": "Michaela",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The twin brother of a woman with a limp. He was taken for interrogation by the proprietor and has been killed.",
+            "id": "the-brother",
+            "name": "the brother",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A corrupt catering proprietor and smuggler. Paranoid and violent, he personally inspects the bodies of those he kills and blackmails the medical examiner into cooperation.",
+            "id": "the-proprietor",
+            "name": "the proprietor",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Dr. Hulier"
+            ],
+            "description": "Dr. Julia Hulier, the local medical examiner. She performs autopsies at the morgue and cooperates with the proprietor under duress.",
+            "id": "julia",
+            "name": "Julia",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "WallWork"
+            ],
+            "description": "An FBI agent who has worked with Reacher before. He agrees to help investigate TDAC and Pie in the Sky Inc, providing addresses.",
+            "id": "jefferson-walwork",
+            "name": "Jefferson Walwork",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A 350-pound bald attacker who serves as the proprietor's chief enforcer. He fights Reacher in the morgue and is killed when Reacher slams him into an extended refrigerator rack and strikes him with an elbow. Reacher ties up three unconscious men and loads them into the large guard's Lincoln Town Car.",
+            "id": "the-large-guard",
+            "name": "the large guard",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Beirut terrorist. A fingerprint on a transponder is identified as his, triggering a worldwide manhunt.",
+            "id": "nader-khalil",
+            "name": "Nader Khalil",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Supervisory Special Agent in her early 40s who leads TDAC's response team at Redstone Arsenal. She interviews Reacher about the school operator's bombs and the fingerprint on a transponder.",
+            "id": "jade-lane",
+            "name": "Jade Lane",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A woman who worked at the proprietor's catering business and knew Michaela's brother was in town on a special project. She fled her hotel room, leaving her clothes and toiletries behind, and her whereabouts remain unknown.",
+            "id": "renee",
+            "name": "Renee",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "the woman in the yellow sundress"
+            ],
+            "description": "A woman in a yellow sundress who meets Reacher at the Red Roan bar and arranges a meeting at Room 212 of the Border Inn. She passes Reacher a note about a missing man.",
+            "id": "the-woman-from-germany",
+            "name": "the woman from Germany",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A hotel employee who drives a small red Mini and helps Reacher reach the target house.",
+            "id": "the-hotel-worker",
+            "name": "the hotel worker",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:1473588243",
+            "type": "community"
+          }
+        ],
+        "work": "better-off-dead"
+      },
       "recaps": {
         "ending": "Reacher is alive and continuing alone toward the ocean, having declined Michaela's invitation to stay. Michaela is alive. Dr. Julia is alive and treating patients. Jefferson Walwork is alive and off-screen after arranging helicopter transport. Jade Lane is alive at TDAC after confirming the transponder threat. The school operator is alive, released by Reacher after confessing to framing Nader Khalil and teaching the Beirut barracks bombers; he crashes his Cadillac at the gate and his whereabouts after the crash are unknown. Michaela's brother is alive, recovering at the hospital under Michaela's care. Renee is missing, with her whereabouts unknown. Deceased: the large guard, killed by Reacher. Open threads: the third smoke bomb's location is unknown, a code book hidden in a soccer goal at the school has not been retrieved, Michaela and the brother's future remains open, and Reacher's journey continues.",
         "in_short": "Jack Reacher, an ex-military-police drifter with no permanent home, meets Michaela in a border town. Her twin brother was taken by a corrupt catering proprietor who smuggles bombs in sealed containers on passenger flights and is believed dead. Reacher stages his own death to infiltrate the operation and rescues Michaela from the proprietor, also called the school operator. The transponder on a smoke bomb is meant to trigger a truck bomb at a federal arsenal, which Reacher intercepts. The school operator confesses to framing a Beirut terrorist and teaching the barracks bombers, then is released. Michaela's brother is found injured and recovering at the hospital under her care. Reacher declines to stay and continues alone toward the ocean.",
