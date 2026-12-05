@@ -1728,6 +1728,117 @@
       }
     },
     "cleaning-the-gold": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Reacher is a former military police officer who drifts from place to place with almost no money or possessions. He decodes an unexplained bank deposit as a summons from Frances L. Neagley and travels to the Pentagon, where he is recruited for a covert job at Fort Knox. His task is to shadow an Army major tied to the base's loan-sharking network. He toured the base as a child in 1974 and is unusually good with numbers.",
+            "id": "reacher",
+            "name": "Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Frances L. Neagley is Reacher's closest friend and a former army colleague who runs a security agency in Chicago. She sends him an ATM message that spells out her name and tells him someone wants to talk to him, which leads to his recruitment at the Pentagon. Reacher regards her as the best soldier he ever met.",
+            "id": "frances-l-neagley",
+            "name": "Frances L. Neagley",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Will Trent is a thirty-year-old investigator from the Atlanta area working for a shadowy agency. He briefs Reacher at the Pentagon and recruits him for an undercover job at Fort Knox tied to a loan-sharking ring. After being confronted in a blind alley, he gives his real name; he had been tailing the base's corrupt major under a false name.",
+            "id": "will-trent",
+            "name": "Will Trent",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Mayor is an Army major who runs Fort Knox's loan-sharking network. A leg-breaker who threatens borrowers' wives and children, he frequents the Burke King, a double-wide restaurant where he meets the base colonel and passes her cash and a small hard object, apparently a USB drive.",
+            "id": "mayor",
+            "name": "Mayor",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Harper is the full-bird colonel and base commander at Fort Knox. She meets the Army major at the Burke King, a double-wide restaurant, and accepts from him a thick wad of cash and a small hard object, apparently a USB drive.",
+            "id": "harper",
+            "name": "Harper",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Philip Michael Dean is a corrupt deputy from Margrave in 1997. Will Trent is building a DNA case against Reacher for Dean's shooting death, using evidence recovered from a library book that entered state custody on April 16, 1997, the day Dean was shot. Reacher's biometrics are not in CODIS, so no Georgia judge would sign a DNA warrant.",
+            "id": "philip-michael-dean",
+            "name": "Philip Michael Dean",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A pale-skinned Russian is a buyer who meets the colonel and the major at a remote roadside building to receive a USB drive in exchange for cash. He is taken into custody with two associates after Reacher and Will storm the exchange.",
+            "id": "pale-skinned-russian",
+            "name": "A pale-skinned Russian",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reacher's brother was an ex-soldier who resembled Reacher. In 1997 he tried to help Beatrice Collins after she was raped and beaten by Deputy Philip Michael Dean, and Dean shot him at the Margrave library on April 16, 1997.",
+            "id": "reachers-brother",
+            "name": "Reacher's brother",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Beatrice Collins is a woman from Margrave who was raped and beaten twice by Deputy Philip Michael Dean. She sought help through Reacher's brother, and her shooting statement was later coerced by a corrupt sheriff.",
+            "id": "beatrice-collins",
+            "name": "Beatrice Collins",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The major's wife works in HR command at Fort Knox and downloads the service numbers of dead soldiers. These identities feed a benefits fraud covering pensions, disability, VA loans, GI Bill, and TRICARE, affecting at least two thousand people.",
+            "id": "majors-wife",
+            "name": "The major's wife",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An obscure congressman from Will Trent's home state arranged for Reacher and Will to be recruited to Fort Knox so someone would know the nation's gold is effectively depleted, hidden by moving it from vault to vault. Only one of them was meant to survive.",
+            "id": "obscure-congressman",
+            "name": "An obscure congressman",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:0008358958",
+            "type": "community"
+          }
+        ],
+        "work": "cleaning-the-gold"
+      },
       "recaps": {
         "ending": "Reacher survives and remains in Georgia, exposed to a capital murder charge for Dean's 1997 death. Will Trent is alive but conflicted with Reacher over his brother's death, and he reported the USB drive to CID through USA CIDC. Frances L. Neagley is alive and off-stage in Chicago. Harper is alive, free, and knows the gold-depletion secret. Mayor is alive with unknown whereabouts. The major's wife and the obscure congressman are alive, with their roles unresolved. The pale-skinned Russian and his associates are in custody. Open threads: the gold secret known only to Reacher, Will, and Harper; the dead-soldier benefits fraud; the congressman's role in the recruitment; the condition that only one of Reacher or Will was meant to survive; and Reacher's Georgia capital case. Reacher moves on with Will as an unresolved partnership.",
         "in_short": "Reacher, drifting near-broke, is summoned by Frances L. Neagley to the Pentagon and recruited for a covert job at Fort Knox shadowing Army officer Mayor, who runs the base's loan-sharking network and threatens borrowers' families. Will Trent, a thirty-year-old investigator from Atlanta who had been tailing Mayor under a false name, joins him; Will is secretly a GBI agent building a DNA case against Reacher for the 1997 murder of Deputy Philip Michael Dean. Reacher and Will storm a roadside exchange, seizing a USB drive and two million dollars from the colonel and a Russian buyer. Reacher learns the USB holds dead soldiers' service numbers for a benefits fraud run by Mayor's wife, and that Fort Knox's gold reserves are depleted and concealed by inter-vault transfers arranged by an obscure congressman who recruited them so only one would survive. Reacher also reveals Dean raped and beat Beatrice Collins and shot his brother in 1997, leaving Reacher exposed to a Georgia death-penalty charge.",
