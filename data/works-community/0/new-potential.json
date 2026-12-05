@@ -2724,6 +2724,191 @@
         "work": "no-one-writes-to-the-colonel-and-other-stories"
       }
     },
+    "no-plan-b": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A former military police investigator who stands 6 feet 5 inches and weighs 250 pounds. He travels without a driver's license or steady employment and arrives in Jarrodsville, Colorado for a museum visit.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The ex-wife of a deceased man, living next door to his apartment and employed by a charity that assists ex-cons.",
+            "id": "hannah-hampton",
+            "name": "Hannah Hampton",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Minerva Corporation's chief executive and joint founder. He attends a covert meeting at the prison about a stranger who may have seen an envelope, and orders round-the-clock surveillance through Saturday instead of lethal action.",
+            "id": "bruno-hicks",
+            "name": "Bruno Hicks",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Minerva Corporation's chief operating officer and joint founder. He attends the covert prison meeting alongside Bruno Hicks and helps direct the security operation to intercept the stranger before the Friday event.",
+            "id": "damon-brockman",
+            "name": "Damon Brockman",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The prison's warden and an attendee at the covert Minerva meeting about the stranger and the Friday event. He manages prison operations and maintains a classified prisoner categorization system.",
+            "id": "curtis-riverdale",
+            "name": "Curtis Riverdale",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The local police department chief who attends the covert Minerva meeting at the prison and is later directed to assist the security operation unofficially.",
+            "id": "local-police-chief",
+            "name": "the local police chief",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A fire-for-hire operator who runs a legitimate fire safety business in Chicago as cover. His son Kyle has died, and he travels to find those responsible, setting fires as part of his work.",
+            "id": "lev-emerson",
+            "name": "Lev Emerson",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A wrongly convicted man scheduled for release at 10 a.m. on Friday. He spent seven years in solitary before Minerva took over the prison, and the prison company sponsored his appeal after a deathbed confession cleared him.",
+            "id": "anton-begovich",
+            "name": "Anton Begovich",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A middleman between Minerva and outside clients who once sold a man out in Paraguay. He is released from prison under a false identity as Anton Begovich at the Friday release ceremony.",
+            "id": "carpenter",
+            "name": "Carpenter",
+            "reveal": {
+              "chapter": 41
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A 15-year-old foster child from Los Angeles who travels alone to Jackson, Mississippi to find his father after learning his birth mother has terminal cancer.",
+            "id": "jed-starmer",
+            "name": "Jed Starmer",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman pushed under a bus at an intersection in Jarrodsville by a man in a gray hoodie. Reacher witnesses the murder, and her purse containing an envelope is taken by the attacker.",
+            "id": "angela-st-vrain",
+            "name": "Angela St. Vrain",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "He was Angela St. Vrain's boss and mentor at the prison.",
+            "id": "sam",
+            "name": "Sam",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Jarrodsville police detective who takes Reacher's statement about the bus murder and the alley confrontation.",
+            "id": "detective-harewood",
+            "name": "Detective Harewood",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A 6-foot-6, 300-pound enforcer transferred from Atlanta's prison system, formerly a silver medalist in America's Strongest Man. He leads a Minerva assault team at the Riverside Lodge.",
+            "id": "harold-keen",
+            "name": "Harold Keen",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lev Emerson's right-hand man and driver, present at the Talmadge Memorial Bridge when Emerson watches a storage unit burn. He assists Emerson's personal mission of revenge for his son Kyle's death.",
+            "id": "emersons-associate",
+            "name": "Emerson's associate",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A journalist who questions Bruno Hicks about high death rates at Minerva facilities at a press briefing.",
+            "id": "a-journalist",
+            "name": "a journalist",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of two sisters who pose as medics to gain access to a hospital patient. She pushes Keith Bridgman out of an open window to his death.",
+            "id": "anita-sanson",
+            "name": "Anita Sanson",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Anita Sanson's sister, who also poses as a medic. She uses a finger-clip to falsify Keith Bridgman's heart monitor during their visit.",
+            "id": "jennifer-sanson",
+            "name": "Jennifer Sanson",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A 62-year-old heart-attack patient in the hospital for a month. He is one of eight names on a list held by two women posing as medics, and is pushed out of a hospital window to his death.",
+            "id": "keith-bridgman",
+            "name": "Keith Bridgman",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B09Q3H86LH",
+            "type": "community"
+          }
+        ],
+        "work": "no-plan-b"
+      }
+    },
     "no-talking": {
       "characters": {
         "characters": [
