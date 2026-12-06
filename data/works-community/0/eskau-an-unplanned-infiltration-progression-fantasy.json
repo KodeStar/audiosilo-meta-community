@@ -4526,6 +4526,62 @@
           }
         ],
         "work": "exit-strategy-lee-child"
+      },
+      "recaps": {
+        "ending": "Reacher leaves Baltimore alone on a Greyhound bus to Salt Lake City, leaving Strickland's go bag containing half a million dollars with Gilmour. Gilmour is alive and holds the cash, considering an exit strategy possibly involving a bar or cab company. Kasselwood is alive, having helped expose and defeat Strickland's scheme. Violeta Vardanyan is alive, rescued from the mine's cots room, and refuses to cooperate with Strickland or make a false video for Hewson. Sabrina Patten is alive and confirmed Kasselwood's double identity as Kathryn Kennedy. Arlon James is alive and cooperated with Reacher and Gilmour at Seagirt Terminal. Deceased are Dr Alyssa Martin, Zachary Weaver, Jacklin, Morgan Strickland, Mark Hewson, Harvey Jones, one unnamed attacker, and one Strickland Security operative. Both principals of the Armenia invasion scam are dead and the contract remains unsigned.",
+        "in_short": "Jack Reacher, a retired Army Military Police officer, arrives in Baltimore and is drawn into a crisis when port employee Nathan Gilmour is blackmailed into supplying shipping information for a covert smuggling operation. Reacher traces the threat to Morgan Strickland, a disabled Iraq veteran running a private military contractor from an underground limestone cavern, who is fabricating an Armenia invasion pretext to collect one million dollars per contractor killed in action. With help from Gilmour, therapist patient Kathryn Kasselwood, her lookalike double Ellie Taylor, HR officer Sabrina Patten, and security guard Arlon James, Reacher exposes the scheme. Kasselwood smuggled Violeta Vardanyan into the country and worked against Strickland from within. Reacher kills Strickland in the mine's training area, then kills Pentagon contact Mark Hewson in the storeroom. Vardanyan is rescued from captivity. Reacher departs Baltimore alone on a Greyhound to Salt Lake City, leaving Strickland's half-million-dollar go bag with Gilmour.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Jack Reacher is a retired Army Military Police officer who served thirteen years. He travels with no fixed home, moving between towns by bus and hitchhiking, carrying only what he needs.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: Reacher arrives in Baltimore by Greyhound bus and receives a note demanding he meet someone at a warehouse at midnight. The note writer is Nathan Gilmour, a port employee who believes his coworker's container death was not an accident and that he himself was the intended target. Gilmour is being blackmailed into supplying shipping information for a smuggling operation. Strickland, owner of Strickland Security Solutions, runs a private military contractor from an underground limestone cavern near Baltimore and is preparing recruits for final assessments tied to an Armenia deployment.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher decides to stay in Baltimore for two days to help Gilmour. Gilmour reveals his gambling addiction and debt, which was paid off by a fixer who then recruited him to work at the port. Gilmour used his coworker's login to search shipment details, and an hour later the coworker was killed. Gilmour believes he caused the death by telling a woman where his coworker would be; the woman had an ID badge but did not exist in the security system. The coworker's death, along with the container drop, ties into a smuggling operation.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Dr Alyssa Martin is found dead in her office, shot to death. Reacher, Gilmour, and Patten search her office and learn she counseled both Gilmour and Patten, knowing the specifics of Gilmour's debts; Gilmour believes she sold information to his debt-payer. Patten confirms the blackmailer told her to hire Gilmour and then to hire security guard Arlon James at Seagirt Terminal. Gilmour's coworker was killed when a shipping container was dropped on him after Gilmour searched shipment details using a coworker's login. The smuggling operation uses coded bill-of-lading entries that tell port handlers not to inspect certain containers, and the debt-payer is looking to rip off a CIA or contractor shipment.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Dr Martin's patient Kathryn Kasselwood, a VA veteran who moved to the city six months ago and deleted her own address book entry, is identified as Martin's killer. Kasselwood sent false shipment-delay messages using Weaver's stolen phone, delaying the shipment to Thursday at ten. She then stole what she believed was a decoy crate from a container at Seagirt Terminal and escaped in a pickup truck. Kasselwood is working against Strickland: she smuggled Violeta Vardanyan into the country as part of a decoy operation and says every word Vardanyan has said on camera is a lie. Strickland has taken Vardanyan captive. Reacher, Gilmour, Kasselwood, and Kasselwood's lookalike double Ellie Taylor, used as a decoy driver and found tied up at the terminal gate, agree to work together. Limestone fragments on boots suggest Strickland's operation is at a quarry or mine.",
+            "through": {
+              "chapter": 34
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher kills Morgan Strickland in the mine's training area after smashing his kneecaps and dropping him from a gantry rail. Strickland confirms Mark Hewson sold him the Basic Training dropout list before dying. Hewson arrives at the mine expecting to sign an Armenia contract and meet Vardanyan. Hewson admits selling Strickland the dropout list and sending thugs to scare Kasselwood, but claims he never intended her to be hurt. Reacher kills Hewson by punching him in the chest. Both principals of the scheme are dead and the contract remains unsigned. Strickland's scheme profited one million dollars per contractor killed in action from a fabricated Armenia invasion. Vardanyan is rescued and refuses to cooperate with Strickland or make a false video. Reacher departs Baltimore alone on a Greyhound bus to Salt Lake City, leaving Strickland's go bag containing half a million dollars with Gilmour.",
+            "through": {
+              "chapter": 43
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:uk:B0DPXK6Y7B",
+            "type": "community"
+          }
+        ],
+        "work": "exit-strategy-lee-child"
       }
     },
     "exit-west": {
