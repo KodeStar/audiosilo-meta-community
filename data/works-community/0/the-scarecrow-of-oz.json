@@ -2931,13 +2931,13 @@
         "work": "the-secret"
       },
       "recaps": {
-        "ending": "The Sanson vendetta ends with both sisters and the Secretary of Defense dead in an industrial building. The Secretary of Defense is confirmed as the eighth man on Owen Beck's list, unaware of Typhon. The Secretary of Defense's wife is exposed as the person who stole the Typhon gas formula and built AmeriChem on it; she is arrested and shot in the foot but not convicted. David Sullivan, who arranged the agency liaison's murder, remains at large and is being pursued by Smith. Reacher is reassigned to Joliet, Illinois, to investigate irregularities at the Joliet Army Ammunition Plant. Surviving major players: Reacher alive and reassigned; Smith alive and pursuing Sullivan; the journalist alive and staying at the RV park; John Esley alive as Acting Secretary of Defense; the Secretary of Defense's wife alive, arrested, and under FBI scrutiny; Sullivan alive and at large.",
-        "in_short": "MP investigator Jack Reacher hunts two sisters who are systematically killing members of a 1969 Mason Chemical India project team to avenge their father, a saboteur who caused a gas leak. The trail leads to Project Typhon, an offensive bioweapons program, and to the Secretary of Defense's wife, who founded AmeriChem on stolen Typhon technology. The sisters kill the last surviving scientist and the Secretary of Defense before Reacher stops them; the Secretary of Defense's wife is arrested but David Sullivan remains free.",
+        "ending": "The Sanson vendetta ends with both sisters and the Secretary of Defense dead in an industrial building. The Secretary of Defense is confirmed as the eighth man on Owen Beck's list, unaware of Typhon. The Secretary of Defense's wife is exposed as the person who stole the Typhon gas formula and built AmeriChem on it; she is arrested and shot in the foot but not convicted. David Sullivan, who arranged the agency liaison's murder, remains at large and is being pursued by Smith. Reacher is reassigned to Joliet, Illinois, to investigate irregularities at the Joliet Army Ammunition Plant.",
+        "in_short": "MP investigator Jack Reacher hunts two sisters who are systematically killing members of a 1969 Mason Chemical India project team to avenge their father, a saboteur who caused a gas leak. The trail leads to Project Typhon, an offensive bioweapons program, and to the Secretary of Defense's wife, who founded AmeriChem on stolen Typhon technology. The sisters kill the Secretary of Defense before Reacher stops them; the Secretary of Defense's wife is arrested but David Sullivan remains free.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
             "scope": "series",
-            "text": "Previously: Jack Reacher, a former MP major demoted to captain, works as an MP investigator. Owen Beck authored a list of eight names tied to a 1969 project. Three members of that project team are dead and one has vanished. The survivors are being eliminated one by one as the list is worked through.",
+            "text": "Previously: Jack Reacher, a former MP major demoted to captain, works as an MP investigator.",
             "through": {
               "chapter": 0
             }
@@ -2947,13 +2947,6 @@
             "text": "Two sisters posing as medics murder a heart-attack patient at a Chicago hospital and work through a list of eight names tied to a 1969 Mason Chemical India project. They kill three team members. MP investigator Jack Reacher, investigating tampered rifles at Rock Island Arsenal, joins a multi-agency task force in Washington. The sisters drown one scientist on his Colorado boat. The task force learns Project 192 was nerve-agent work in India.",
             "through": {
               "chapter": 9
-            }
-          },
-          {
-            "scope": "book",
-            "text": "The sisters push the last surviving scientist off a California cliff. The last surviving scientist has vanished.",
-            "through": {
-              "chapter": 12
             }
           },
           {
@@ -2979,7 +2972,7 @@
           },
           {
             "scope": "book",
-            "text": "The Secretary of Defense's wife confirms the Secretary of Defense was the eighth man and knew nothing of Typhon. She is exposed as having stolen the Typhon gas formula that became the basis for AmeriChem's disinfectant. She names David Sullivan as the person who arranged the agency liaison's murder and the missing scientist as her money-laundering partner. The Secretary of Defense's wife is arrested and shot in the foot but not convicted. Sullivan remains at large and is being pursued by Smith. The Washington case closes. Reacher is ordered back to Illinois to investigate irregularities at the Joliet Army Ammunition Plant.",
+            "text": "The Secretary of Defense's wife confirms the Secretary of Defense was the eighth man and knew nothing of Typhon. She is exposed as having stolen the Typhon gas formula that became the basis for AmeriChem's disinfectant. She names David Sullivan as the person who arranged the agency liaison's murder. The Secretary of Defense's wife is arrested and shot in the foot but not convicted. Sullivan remains at large and is being pursued by Smith. The Washington case closes. Reacher is ordered back to Illinois to investigate irregularities at the Joliet Army Ammunition Plant.",
             "through": {
               "chapter": 29
             }
