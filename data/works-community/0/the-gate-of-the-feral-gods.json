@@ -1631,7 +1631,7 @@
             "role": "minor"
           },
           {
-            "description": "The chief executive of Ocean Safe, an environmental charity with a website that looks designed in the nineteen-nineties. He was killed in West Hollywood the same way as Steven Chase, with rebar coiled around his throat. Chase emailed him shortly before dying.",
+            "description": "The chief executive of Ocean Safe, an environmental charity. He was killed in West Hollywood the same way as Steven Chase, with rebar coiled around his throat. Chase emailed him shortly before dying.",
             "id": "bryan-hayden",
             "name": "Bryan Hayden",
             "reveal": {
@@ -1701,19 +1701,6 @@
               "chapter": 22
             },
             "role": "minor"
-          },
-          {
-            "aliases": [
-              "Carlos",
-              "Chuy"
-            ],
-            "description": "Jake's mentor Chuy and the team's driver Carlos are the same person: Angel Morales. He knew Teagan Frost's identity without revealing it to Jake, and he planned to incapacitate her.",
-            "id": "angel-morales",
-            "name": "Angel Morales",
-            "reveal": {
-              "chapter": 47
-            },
-            "role": "supporting"
           }
         ],
         "license": "CC-BY-SA-4.0",
