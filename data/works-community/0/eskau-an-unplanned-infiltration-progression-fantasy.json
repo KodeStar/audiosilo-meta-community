@@ -4334,6 +4334,209 @@
         "work": "exit-strategy"
       }
     },
+    "exit-strategy-lee-child": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Former Army Military Police officer who served thirteen years before retiring. Six foot five and two hundred fifty pounds, he arrives in Baltimore by Greyhound bus with no coat for the late-October weather. He finds a note slipped into his pocket demanding he come to a warehouse at midnight and is deciding whether to act on it.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A Port Administration employee in Baltimore who believes his coworker's container death was not an accident and that he himself was the intended target. He has left a note for someone at a warehouse, fearing for his life, and is considering running if he thinks he has been abandoned.",
+            "id": "nathan-gilmour",
+            "name": "Nathan Gilmour",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A six-foot-seven, three-hundred-pound aspiring actor who works part-time as an enforcer for a local businessman. He collapses on a Baltimore sidewalk before a noon meeting, with a heart attack suspected.",
+            "id": "harvey-jones",
+            "name": "Harvey Jones",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Owner of Strickland Security Solutions, a private military contractor operating from a hundred-acre underground limestone cavern near Baltimore. Missing his left eye and left arm from an Iraq IED in 2003, he is preparing recruits for final assessments and an Armenia-related arrival.",
+            "id": "morgan-strickland",
+            "name": "Morgan Strickland",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Strickland's operations director, tall and closely shorn. He reports on recruitment quality for upcoming final assessments and presents failed recruit assessment videos to Strickland.",
+            "id": "steve-mcclaren",
+            "name": "Steve McClaren",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Strickland's VP of procurement, of compact build with gray hair and a straggly beard. He reports that body armor and Humvee kits are partially missing from deliveries to a base near the Armenian border.",
+            "id": "david-moyes",
+            "name": "David Moyes",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Pentagon contact who favors caution. He agrees by phone to sign a contract for Armenia and wants to meet the Armenian eyewitness from a video, later arranging to meet the eyewitness on Thursday.",
+            "id": "mark-hewson",
+            "name": "Mark Hewson",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A guard at Strickland's facility, posted outside the storage room with Jacklin, where perishable cargo is guarded twenty-four hours a day.",
+            "id": "walker",
+            "name": "Walker",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Gilmour's neighbor in apartment 3B, a woman in her mid-thirties with orange hair escaping a scarf. She witnesses two men in black suits visit Gilmour's door and threatens to call the police, causing them to leave.",
+            "id": "gretchen",
+            "name": "Gretchen",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An HR officer at the port who handled Gilmour's entire hiring process alone, from application to offer email. She confirms that Dr Alyssa Martin knew about her situation with a blackmailer.",
+            "id": "sabrina-patten",
+            "name": "Sabrina Patten",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A therapist who owns Holistic Wellbeing Solutions. She counseled both Gilmour and Patten and knew the specifics of Gilmour's gambling debts, leading Gilmour to believe she sold information to his debt-payer.",
+            "id": "alyssa-martin",
+            "name": "Dr Alyssa Martin",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A security guard at Seagirt Terminal who works part-time nights. Patten hired him on the blackmailer's instruction, and he may be the inside man for a shipment heist at the terminal.",
+            "id": "arlon-james",
+            "name": "Arlon James",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A VA veteran and patient of Dr Alyssa Martin who moved to the city six months ago. She deleted her own address book entry from Martin's records and is identified as Martin's killer.",
+            "id": "kathryn-kasselwood",
+            "name": "Kathryn Kasselwood",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Dr Martin's patient, found dead in her study, shot in the temple at close range. He has a barbed-wire tattoo on his wrist suggesting prison history and lived at Dr Martin's address.",
+            "id": "zachary-weaver",
+            "name": "Zachary Weaver",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Gilmour's early contact who speaks with Gilmour by phone about whether Gilmour should run if he thinks he has been abandoned.",
+            "id": "zack-weaver",
+            "name": "Zack Weaver",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Irish mafioso type who runs his operation out of the Butcher's Dog bar in Harbor East. He seeks to have someone make an example of Reacher and hires specialists to immobilize and strap down a subject, then work with a drill.",
+            "id": "dominic-kelleher",
+            "name": "Dominic Kelleher",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Owner of Rides-R-Us cab company, in his mid-fifties, six feet tall with a shaved head and jet-black goatee. He put drivers on alert for Reacher and demands Kelleher deal with Reacher or the cab owners will deal with both.",
+            "id": "fyodor-gorbolevski",
+            "name": "Fyodor Gorbolevski",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Kasselwood's lookalike double who was used as a decoy driver at Seagirt Terminal. She is found tied up in a Toyota at the terminal gate and agrees to work with Reacher, Gilmour, and Kasselwood.",
+            "id": "ellie-taylor",
+            "name": "Ellie Taylor",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A barista at the coffee shop with a gap in his name tag. He is manipulated into sending Reacher out back to two men with a drill and toolbox, but Reacher defeats them and warns Kevin that the coffee shop is owed a new fence.",
+            "id": "kevin",
+            "name": "Kevin",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A guard at Strickland's facility who is fascinated by the storeroom. He is posted outside it with Walker when Strickland inspects the new perishable-cargo room, then gets locked inside by Strickland.",
+            "id": "jacklin",
+            "name": "Jacklin",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Strickland's star witness who was smuggled into the country by Kasselwood. She is brought to Strickland's office by van, sits silently and expressionless, and refuses to cooperate with Strickland or make a video for Mark Hewson.",
+            "id": "violeta-vardanyan",
+            "name": "Violeta Vardanyan",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0DPXK6Y7B",
+            "type": "community"
+          }
+        ],
+        "work": "exit-strategy-lee-child"
+      }
+    },
     "exit-west": {
       "characters": {
         "characters": [
