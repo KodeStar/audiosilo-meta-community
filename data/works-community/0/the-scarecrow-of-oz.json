@@ -2958,7 +2958,7 @@
           },
           {
             "scope": "book",
-            "text": "A task force liaison identifies the Secretary of Defense by name as the official behind Typhon, then disappears.",
+            "text": "A task force liaison disappears.",
             "through": {
               "chapter": 18
             }
