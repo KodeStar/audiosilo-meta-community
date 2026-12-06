@@ -2701,6 +2701,236 @@
         "work": "the-second-form-at-st-clares"
       }
     },
+    "the-secret": {
+      "characters": {
+        "characters": [
+          {
+            "description": "One of two women posing as medics who enter a heart-attack patient's room at United Medical Chicago. She disables the patient's heart monitor using a finger clip and helps push him out the open twelfth-floor window to his death. She identifies herself as the daughter of Morgan Sanson.",
+            "id": "roberta-sanson",
+            "name": "Roberta Sanson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The second woman posing as a medic at United Medical Chicago. She tampers with the heart-attack patient's heart monitor and helps push him out the twelfth-floor window to his death. She identifies herself as the daughter of Morgan Sanson.",
+            "id": "robertas-sister",
+            "name": "Roberta's sister",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A 62-year-old heart-attack patient who naps in his twelfth-floor room at United Medical Chicago. Two women posing as medics question him about a missing name on a list, then push him out the open window to his death.",
+            "id": "the-heart-attack-patient",
+            "name": "the heart-attack patient",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A man named by a dying patient as a member of a list of eight names connected to a 1969 project. He died of cancer approximately one month before the events of the book.",
+            "id": "owen-beck",
+            "name": "Owen Beck",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The father of two sisters who pose as medics and murder a heart-attack patient at United Medical Chicago. His name is an echo from the patient's past and is spoken by the sisters as they identify themselves.",
+            "id": "morgan-sanson",
+            "name": "Morgan Sanson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An MP investigator demoted from major to captain, sent to Rock Island Arsenal in Illinois to investigate allegedly tampered M-16 rifles. He finds the rifles have civilian lower receivers that prevent full-auto fire. He visits a sergeant's home but finds her absent and waits in his borrowed car.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An arsenal inspection team member at Rock Island Arsenal who signed off on crates containing M-16 rifles with civilian lower receivers. An investigator visits her home but finds her absent and waits in his borrowed car. The investigator suspects her of involvement in the weapon tampering but has not confronted her.",
+            "id": "sergeant-lisa-hall",
+            "name": "Sergeant Lisa Hall",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of the 1969 Mason Chemical India project team placed under covert surveillance by the Secretary of Defense.",
+            "id": "jeff-brown",
+            "name": "Jeff Brown",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Secretary of Defense's number two on the 1969 Mason Chemical India project team. He is placed in protective custody by the Secretary of Defense but disappears before custody takes effect. His whereabouts are unknown.",
+            "id": "the-missing-scientist",
+            "name": "the missing scientist",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Secretary of Defense who receives a ghost-circuit report about a hospital death. He maintains a personal death-watch list and was part of the 1969 Mason Chemical India project team as the eighth member alongside seven scientists.",
+            "id": "the-secretary-of-defense",
+            "name": "the Secretary of Defense",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Secretary of Defense's wife, who discusses the 1969 Mason Chemical India project with him. He tells her about the seven scientists and himself as the eighth member of the project team.",
+            "id": "the-secretary-of-defenses-wife",
+            "name": "the Secretary of Defense's wife",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of the 1969 Mason Chemical India project team placed under covert surveillance by the Secretary of Defense. He lives in northern Colorado.",
+            "id": "michael-reimer",
+            "name": "Michael Reimer",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A member of the 1969 Mason Chemical India project team placed under covert surveillance by the Secretary of Defense. He lives in California.",
+            "id": "charlie-adam",
+            "name": "Charlie Adam",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A truck driver at Rock Island Arsenal who attacks the sergeant in a truck incident and is subdued by the investigator. He is placed in custody after attacking the sergeant.",
+            "id": "chapellier",
+            "name": "Chapellier",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An FBI agent in Chicago who meets the investigator at the Chicago FBI field office and takes him shopping for civilian clothes for an undercover operation.",
+            "id": "ottaway",
+            "name": "Ottaway",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Defense Department official who runs the multi-agency task force investigating the murdered scientists. He briefs the investigator on Project 192, the 1969 Mason Chemical nerve-agent project in India.",
+            "id": "baglan",
+            "name": "Baglan",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of the multi-agency task force who drinks heavily and argues for trust among the team. He participates in the investigation of the murdered scientists and suggests revenge as the killer's motive.",
+            "id": "the-heavy-drinking-task-force-member",
+            "name": "the heavy-drinking task force member",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An FBI representative on the multi-agency task force investigating the murders of scientists from the 1969 Mason Chemical project. She knocks on the investigator's door at 5:10 p.m. and begins collaborating with him.",
+            "id": "amber-smith",
+            "name": "Amber Smith",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The investigator's brother, who works at Treasury. The investigator calls him about a task force member under investigation and asks him to look into the matter.",
+            "id": "joe",
+            "name": "Joe",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A KGB colonel who defected in 1974 and runs the Tsar's Tea Room in Washington under the title Prince Sarb of Windsor. He has US government protection.",
+            "id": "sarbotsky",
+            "name": "Sarbotsky",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A journalist who has proof of Project Typhon, including photographs. A KGB defector provides his address to the task force.",
+            "id": "the-journalist",
+            "name": "the journalist",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A task force financial agent who begins tracing wealth.",
+            "id": "the-financial-agent",
+            "name": "the financial agent",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Vice President of Client Satisfaction at Total Security Solutions. He is named as the person who arranged the agency liaison's murder.",
+            "id": "david-sullivan",
+            "name": "David Sullivan",
+            "reveal": {
+              "chapter": 28
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The Acting Secretary of Defense who thanks the investigator and hints at a promotion, which the investigator dismisses as a politician's empty promise. He attends the conclusion of the Washington case.",
+            "id": "john-esley",
+            "name": "John Esley",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0BJKTMM8N",
+            "type": "community"
+          }
+        ],
+        "work": "the-secret"
+      }
+    },
     "the-secret-adversary": {
       "characters": {
         "characters": [
