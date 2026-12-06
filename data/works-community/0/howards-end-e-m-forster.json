@@ -5303,6 +5303,62 @@
           }
         ],
         "work": "in-too-deep"
+      },
+      "recaps": {
+        "ending": "Reacher is alive and parts ways with Knight in New Orleans after the FBI replaces his passport as part of an official operation. Knight, alive and based in New Orleans, insists Kate stand trial and gives Reacher a book code and her phone number for future contact. Kate is alive but critically injured, in FBI custody headed to a hospital with a head injury; he may not survive surgery and may cut a deal and leak Cone Dynamics information. Devine, an FBI agent, remains alive and maintains the secrecy of Cone Dynamics, having arranged Kate's custody and Reacher's passport replacement. Andrew McCloud, the pilot, is alive but awaits arrest by the FBI. Ronnie Walwork, the FBI contact, remains alive. Open threads include Kate's potential trial or deal and the risk of information leaking from his custody, and Knight's contact line to Reacher in New Orleans.",
+        "in_short": "Jack Reacher, a former Army major, wakes bound to a steel table after a crash with no memory of how he arrived. He escapes and becomes entangled with a crew whose bodyguard, Kate, is revealed to be a man and the killer of detective Jenny Knight's father. Reacher and Knight ally against the crew and a rogue FBI agent who murdered undercover agent Gibson and assumed his identity in a scheme involving a stolen safe and a classified Cone Dynamics report. After a crew member dies in captivity, Reacher kills the rogue agent at a Fort Lauderdale hangar holding 720 gold bars and destroys the report. They follow Kate to the Bahamas, where Reacher defeats him and destroys his second memory stick. Kate is taken into FBI custody headed for a hospital, Devine replaces Reacher's passport, and Knight parts ways with him in New Orleans after insisting Kate stand trial.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Jack Reacher is a former Army military police major who served thirteen years before leaving the service. He now travels the country as a drifter with no fixed home, no car, and only what he can carry. He moves from town to town, often arriving with nothing and becoming drawn into the troubles of strangers.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher wakes bound to a steel table after a car crash with no memory of how he arrived. He escapes captivity and falls in with a heavyset man who claims to have pulled him from the wreck. That man reveals the crash driver, Gibson, was an undercover agent whom he killed by causing the crash, and describes a crew of former artists turned forgers and a safe holding over two million dollars. He proposes a deal to Reacher involving the safe and the crew. Reacher is treated for a broken wrist and concussion by a medic, then confined to a motel room while his new acquaintance arranges the next move.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher pressures a motel clerk into revealing the booking ledger for rooms used by a corporate front. The heavyset man and a woman meet at a cave where a large bodyguard named Kate waits; the crew leader orders a level-two emergency, a raid on three Russian-owned properties, then the burning of his own house as a Viking funeral for Gibson. Four reinforcements supplied by Kate are due at a highway motel. Reacher meets Jenny Knight, a suspended Phoenix detective whose father was killed by Kate. Kate is revealed to be a man who serves as the bodyguard and supplied four reinforcements. Knight and Reacher agree to work together against Kate and the crew.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher and Knight move against the crew, incapacitating the crew leader, Kate, and the heavyset man at a raid, though the accomplice remains at large. Knight then goes missing, possibly captured in the accomplice's place by the blackmail targets' enforcers. Kate, the heavyset man, a missing crew member, and Knight are seized and transported in a van by men working for the blackmailer. The missing crew member dies in the van after revealing the accomplice and the heavyset man under torture and offering a stolen report. The accomplice and Reacher run a bluff operation, sending an email and making a timed call to the blackmailer demanding the release of three captives within three hours.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher and Knight are held by the FBI at a hotel while Devine interviews Reacher and warns him about the classified Cone Dynamics case. The heavyset man is at large with spare identification. The FBI tracks him to a park where he leaves a backpack containing a memory stick before fleeing, but the Bureau loses him. The heavyset man, Kate, and the accomplice have booked one-way flights to Anchorage and are to be intercepted at Midway Airport. Reacher learns that three gold shipments have been traced to an aircraft hangar in Fort Lauderdale, Florida. Reacher and Knight visit the park and then decide to call Devine.",
+            "through": {
+              "chapter": 31
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reacher and Knight fly to Fort Lauderdale to intercept the heavyset man before he sells the Cone Dynamics report. At the executive airport hangar, Reacher kills the heavyset man, confirmed as the rogue FBI agent who murdered Gibson and assumed his identity, along with an accomplice. The hangar holds 720 gold bars. Reacher destroys the report. Reacher and Knight then compel a pilot to fly them to the Bahamas, where Kate holds a second memory stick for an unnamed organization. At a pier house, Reacher kills four men and defeats Kate by breaking a deck plank and striking him. Knight stops Reacher from killing Kate and insists he stand trial. Reacher destroys Kate's memory stick. In Fort Lauderdale, Devine arranges Kate's arrest and transport to a hospital with a head injury, and replaces Reacher's passport as part of an official FBI operation. Kate may not survive surgery and may cut a deal and leak information. Knight insists Kate stand trial, gives Reacher a book code and her phone number, and parts ways with him in New Orleans, where she is based. The heavyset man, a missing crew member, Gibson, and O'Donnell are dead.",
+            "through": {
+              "chapter": 38
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0CLGCXHQT",
+            "type": "community"
+          }
+        ],
+        "work": "in-too-deep"
       }
     },
     "inaras-grace": {
