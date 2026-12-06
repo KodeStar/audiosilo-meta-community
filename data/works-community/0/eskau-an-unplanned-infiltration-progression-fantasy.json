@@ -4464,15 +4464,6 @@
             "role": "minor"
           },
           {
-            "description": "Gilmour's early contact who speaks with Gilmour by phone about whether Gilmour should run if he thinks he has been abandoned.",
-            "id": "zack-weaver",
-            "name": "Zack Weaver",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "minor"
-          },
-          {
             "description": "An Irish mafioso type who runs his operation out of the Butcher's Dog bar in Harbor East. He seeks to have someone make an example of Reacher and hires specialists to immobilize and strap down a subject, then work with a drill.",
             "id": "dominic-kelleher",
             "name": "Dominic Kelleher",
@@ -4500,7 +4491,7 @@
             "role": "supporting"
           },
           {
-            "description": "A barista at the coffee shop with a gap in his name tag. He is manipulated into sending Reacher out back to two men with a drill and toolbox, but Reacher defeats them and warns Kevin that the coffee shop is owed a new fence.",
+            "description": "A barista at the coffee shop with a gap in his name tag. He is manipulated into sending Reacher out back to two men with a drill and toolbox.",
             "id": "kevin",
             "name": "Kevin",
             "reveal": {
