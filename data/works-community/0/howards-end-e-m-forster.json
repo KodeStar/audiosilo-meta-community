@@ -5147,6 +5147,164 @@
         "work": "in-the-woods"
       }
     },
+    "in-too-deep": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A heavyset bald man with an angular head who watches a crash scene and searches a dead man's pockets before accomplices arrive.",
+            "id": "vittich",
+            "name": "the heavyset man",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The taller, slimmer accomplice who drives a Ford pickup. He helps load a dead body and an unconscious man onto a truck bed at a crash scene.",
+            "id": "fletcher",
+            "name": "the crew leader",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The dead driver of a crashed Lincoln Navigator, found with a broken neck. His death is initially believed to be an accident.",
+            "id": "gibson",
+            "name": "Gibson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A deceased crew member whose death marked the beginning of the group's paranoia. He is referenced only after his death as the point at which the group's fear began.",
+            "id": "o-donnell",
+            "name": "O'Donnell",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman who makes an urgent call after a death and discusses a missing associate and a report that could expose the group.",
+            "id": "paris",
+            "name": "the accomplice",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A missing crew member whose disappearance worsened the group's paranoia. He is referenced by an associate as someone who has vanished.",
+            "id": "bowery",
+            "name": "the missing crew member",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A man who regains consciousness bound hand and foot to a steel table in a dark cold room with no memory of how he arrived, his left wrist broken.",
+            "id": "jack-reacher",
+            "name": "Jack Reacher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A large figure who serves as a bodyguard and right-hand associate for the crew, encountered inside a cave.",
+            "id": "kate",
+            "name": "Kate",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A retired Navy medic who runs a discreet cash-patient practice. He is summoned to a motel to treat an injured man with a broken wrist.",
+            "id": "buck-holmes",
+            "name": "Buck Holmes",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An FBI agent and Reacher's occasional contact. Reacher calls him from a motel to report that an undercover agent was killed in a car wreck in the Ozarks.",
+            "id": "ronnie-walwork",
+            "name": "Ronnie Walwork",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A motel clerk about twenty-five years old with scarlet-dyed hair. Reacher pressures her into revealing the booking ledger for rooms used by a corporate front.",
+            "id": "mary",
+            "name": "Mary",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A retired cop working gallery security in Tempe, killed by Kate. He identified Kate as the shooter before dying. His daughter Jenny Knight is hunting his killer.",
+            "id": "dennis-knight",
+            "name": "Dennis Knight",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A suspended Phoenix detective hunting the man who killed her father, a retired cop working gallery security. Armed and determined, she allies with Reacher after learning they share a common target.",
+            "id": "jenny-knight",
+            "name": "Jenny Knight",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An FBI supervisory special agent who takes Jenny Knight for questioning at the gang's house, now an FBI office, while Reacher waits alone nearby.",
+            "id": "deconnolly",
+            "name": "DeConnolly",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An FBI agent who interviews Reacher about Gibson's identification and holds him at a hotel for a couple of days. She warns him about the Cone Dynamics case.",
+            "id": "devine",
+            "name": "Devine",
+            "reveal": {
+              "chapter": 28
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A pilot compelled at gunpoint to fly Reacher and Knight to Andros Island in the Bahamas after they track a phone to a pier house.",
+            "id": "andrew-mccloud",
+            "name": "Andrew McCloud",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0CLGCXHQT",
+            "type": "community"
+          }
+        ],
+        "work": "in-too-deep"
+      }
+    },
     "inaras-grace": {
       "characters": {
         "characters": [
