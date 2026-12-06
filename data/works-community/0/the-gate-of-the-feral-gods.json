@@ -1564,6 +1564,168 @@
         "work": "the-girl-on-the-train"
       }
     },
+    "the-girl-who-could-move-sh-t-with-her-mind": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A psychokinetic field operative who can move inorganic matter but cannot move organic tissue such as human bodies. She works operations wearing a security-guard disguise with a clip-on tie.",
+            "id": "teagan-frost",
+            "name": "Teagan Frost",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Teagan's teammate on the Edmonds Building operation. She wears a matching security-guard disguise and screams during the eighty-second-floor fall.",
+            "id": "annie-cruz",
+            "name": "Annie Cruz",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The team's comms and logistics handler, speaking radio protocol over an earpiece during operations.",
+            "id": "paul",
+            "name": "Paul",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The team's driver, originally from Tecoman, Mexico. He fears deportation to the Zetas cartel if the team disbands and keeps beef jerky in the glove box of the van. He participates in the Edmonds Building job and drives the team afterward.",
+            "id": "carlos",
+            "name": "Carlos",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The team's coordinator, running a multiscreen system called the Rig from her home in Venice Beach. A former Apache helicopter pilot, she is an incomplete quadriplegic who uses a wheelchair and retrained as a programmer and hacker. She leads the post-mission debriefing.",
+            "id": "reggie-mccormick",
+            "name": "Reggie McCormick",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A high-level government spook who runs the team through a moving-company cover called China Shop Movers. She protects Teagan from government scientists who want to dissect her and sets the deadlines and missions the team carries out.",
+            "id": "moira-tanner",
+            "name": "Moira Tanner",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A clothing tycoon who runs Ultra sportswear stores and funnels embezzled money to people in Ukraine and Saudi Arabia. He is the target of the team's operation to attach a data coupler to his fibre cable in the Edmonds Building server room.",
+            "id": "steven-chase",
+            "name": "Steven Chase",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The chief executive of Ocean Safe, an environmental charity with a website that looks designed in the nineteen-nineties. He was killed in West Hollywood the same way as Steven Chase, with rebar coiled around his throat. Chase emailed him shortly before dying.",
+            "id": "bryan-hayden",
+            "name": "Bryan Hayden",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A bald man with a bullet-shaped head who lives in Burbank and serves as chief of the Coastal Cities district health office, overseeing several Los Angeles County jurisdictions. The group identifies him through the LA County public health staff directory.",
+            "id": "javier-salinas",
+            "name": "Javier Salinas",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A tall, lanky young man with shoulder-length blond hair who rides a motorcycle through late-night Los Angeles. He has a psychokinetic Gift and spent fifteen years in foster care after losing his personal history. A contact named Chuy promised him details about his past in exchange for completing three tasks.",
+            "id": "jake",
+            "name": "Jake",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Teagan's friend, at least six-foot-four with a shaved head and a silver band on his left index finger. He drives back from Vegas and waits on Teagan's doorstep late at night. They met at a bar in Little Tokyo and bonded over food.",
+            "id": "nic-delacourt",
+            "name": "Nic Delacourt",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A government tactical-team operative who participates in the raid on Teagan's apartment. He strangles Teagan with organic spider cord that her psychokinesis cannot manipulate and wears a metal wedding ring on his left hand.",
+            "id": "burr",
+            "name": "Burr",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman held captive in a house pantry along with her young daughter. She is forced to phone a man named Javier under duress while a shard of glass is held near her child.",
+            "id": "sandy",
+            "name": "Sandy",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sandy's young daughter, held captive with her mother in the pantry of a house in Burbank. She is referred to as the Bean, and Jake uses her to pressure her mother into cooperation.",
+            "id": "kelly",
+            "name": "Kelly",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A former Circle City Pirus member on the East Side whose mother works in accounts at the Medical Examiner's office. Annie identifies him as a possible source of information about Steven Chase's body, and the group drives through Watts and surrounding areas looking for him.",
+            "id": "mo-mo-saunders",
+            "name": "Mo-Mo Saunders",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Carlos",
+              "Chuy"
+            ],
+            "description": "Jake's mentor Chuy and the team's driver Carlos are the same person: Angel Morales. He knew Teagan Frost's identity without revealing it to Jake, and he planned to incapacitate her.",
+            "id": "angel-morales",
+            "name": "Angel Morales",
+            "reveal": {
+              "chapter": 47
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:1549148974",
+            "type": "community"
+          }
+        ],
+        "work": "the-girl-who-could-move-sh-t-with-her-mind"
+      }
+    },
     "the-girl-who-kicked-the-hornets-nest": {
       "characters": {
         "characters": [
