@@ -2929,6 +2929,62 @@
           }
         ],
         "work": "the-secret"
+      },
+      "recaps": {
+        "ending": "The Sanson vendetta ends with both sisters and the Secretary of Defense dead in an industrial building. The Secretary of Defense is confirmed as the eighth man on Owen Beck's list, unaware of Typhon. The Secretary of Defense's wife is exposed as the person who stole the Typhon gas formula and built AmeriChem on it; she is arrested and shot in the foot but not convicted. David Sullivan, who arranged the agency liaison's murder, remains at large and is being pursued by Smith. Reacher is reassigned to Joliet, Illinois, to investigate irregularities at the Joliet Army Ammunition Plant.",
+        "in_short": "MP investigator Jack Reacher hunts two sisters who are systematically killing members of a 1969 Mason Chemical India project team to avenge their father, a saboteur who caused a gas leak. The trail leads to Project Typhon, an offensive bioweapons program, and to the Secretary of Defense's wife, who founded AmeriChem on stolen Typhon technology. The sisters kill the Secretary of Defense before Reacher stops them; the Secretary of Defense's wife is arrested but David Sullivan remains free.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Jack Reacher, a former MP major demoted to captain, works as an MP investigator.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Two sisters posing as medics murder a heart-attack patient at a Chicago hospital and work through a list of eight names tied to a 1969 Mason Chemical India project. They kill three team members. MP investigator Jack Reacher, investigating tampered rifles at Rock Island Arsenal, joins a multi-agency task force in Washington. The sisters drown one scientist on his Colorado boat. The task force learns Project 192 was nerve-agent work in India.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A KGB defector reveals Typhon was a parallel offensive bioweapons project to Project 192's defensive work. A journalist holds photographic proof of Typhon. The Secretary of Defense's wife worked at Mason Chemical and founded AmeriChem Incorporated. The India incident killed one thousand and seven people, not seven as officially reported. The saboteur was Morgan Sanson, father of the two killer sisters.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A task force liaison disappears.",
+            "through": {
+              "chapter": 18
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A task force liaison is found dead in his hotel bathroom. The Secretary of Defense's wife is abducted from her office and tortured, forcing her to name the Secretary of Defense as the eighth man on Beck's list. The Secretary of Defense rushes to rescue her and enters an industrial building where gunshots are heard. Both Sanson sisters and the Secretary of Defense are found dead in the building. The Secretary of Defense's wife is freed but implicated.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The Secretary of Defense's wife confirms the Secretary of Defense was the eighth man and knew nothing of Typhon. She is exposed as having stolen the Typhon gas formula that became the basis for AmeriChem's disinfectant. She names David Sullivan as the person who arranged the agency liaison's murder. The Secretary of Defense's wife is arrested and shot in the foot but not convicted. Sullivan remains at large and is being pursued by Smith. The Washington case closes. Reacher is ordered back to Illinois to investigate irregularities at the Joliet Army Ammunition Plant.",
+            "through": {
+              "chapter": 29
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0BJKTMM8N",
+            "type": "community"
+          }
+        ],
+        "work": "the-secret"
       }
     },
     "the-secret-adversary": {
