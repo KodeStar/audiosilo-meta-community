@@ -1899,6 +1899,113 @@
         "work": "the-hustler"
       }
     },
+    "the-icarus-agenda": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A reader positioned as capable of making a difference but drawn into invisibility by the industrial system. The book frames you as someone who already knows how to be human and make art, needing permission rather than ability to begin.",
+            "id": "you",
+            "name": "You",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "the author"
+            ],
+            "description": "A first-person narrator who speaks directly to the reader, framing the book as a shared risk for writer and reader alike. This voice tells the reader that the system has pushed them away from work they care about and that it is now the reader's turn to make a difference.",
+            "id": "i",
+            "name": "I",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A master craftsman from Greek myth and the father of Icarus. He built wax wings for himself and his son so they could escape imprisonment by flight.",
+            "id": "daedalus",
+            "name": "Daedalus",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Daedalus's beloved son who disobeyed the warning not to fly too high; his wax wings melted and he fell into the sea.",
+            "id": "icarus",
+            "name": "Icarus",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A musical theater performer who spends nearly all her time trying to be picked by casting authorities, embodying the obligation to wait to be chosen rather than to choose herself.",
+            "id": "sarah",
+            "name": "Sarah",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A psychologist and sociologist who published a 1959 treatise on the achievement motive, showing that high achievement drive correlates with independent decisions and resistance to social pressure.",
+            "id": "david-mcclelland",
+            "name": "David McClelland",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A writer who explored the power of being an introvert and gave a TED talk on overcoming shyness.",
+            "id": "susan-cain",
+            "name": "Susan Cain",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An actor who traded his James Bond-type reputation to produce and star in The Prisoner, a show almost no one understood.",
+            "id": "patrick-mcgoohan",
+            "name": "Patrick McGoohan",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A musician who walked away from Talking Heads and rock-star status to make the art he chose.",
+            "id": "david-byrne",
+            "name": "David Byrne",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A musician who stopped making pop anthems and began working with Amnesty International and WITNESS.",
+            "id": "peter-gabriel",
+            "name": "Peter Gabriel",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0089ZODWO",
+            "type": "community"
+          }
+        ],
+        "work": "the-icarus-agenda"
+      }
+    },
     "the-ice-storm": {
       "characters": {
         "characters": [
