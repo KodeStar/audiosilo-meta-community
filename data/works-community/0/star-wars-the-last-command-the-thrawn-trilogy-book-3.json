@@ -2546,6 +2546,52 @@
         "work": "stolen"
       }
     },
+    "stone-yard-devotional": {
+      "recaps": {
+        "ending": "As the book closes, Sister Jenny's bones are at the abbey in a locked room but burial permission has not been granted. The mouse plague continues through chapter 45, with traps used and poison discontinued after bird deaths. Helen Parry has arrived, stayed, and stated she came to bring Sister Jenny home and to see her dying mother before she dies; she remains at the abbey and is building a relationship with Annette Gittens. Bonaventure has kept vigil over Jenny's bones, driven by anger rather than penance, and is trying to find forgiveness after revealing she and Jenny had a terrible fight before Jenny left. The narrator remains at the abbey, still separated from Alex, never having formally joined the order, and carrying the unresolved uncertainty of whether Helen Parry recognizes her as the schoolmate who once bullied her. Simone continues handling abbey administration and burial paperwork, while Richard Gittens now kneels to pray and Annette remains disapproving of abbey life.",
+        "in_short": "A woman separated from her husband arrives alone at a rural religious guesthouse after visiting her parents' graves, then decides to stay at the abbey permanently, taking on cooking, gardening, and care of the chickens. Sister Jenny's bones are recovered after decades missing and brought back for burial, accompanied by the radical environmentalist nun Helen Parry, who does not wear the veil and whose presence unsettles the community. Through a mouse plague, the deaths of the elderly sisters, and Helen's eventual revelation that she came to bring Jenny home and to see her dying mother, the narrator remains at the abbey, still separated from her husband and never having formally joined the religious order.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "A woman arrives alone at a rural religious guesthouse around three in the afternoon after her first visit in decades to her parents' graves. She meets Sister Simone, who runs the office, and Anita, the housekeeper who shows her to her cabin. She attends Vespers and Eucharist, finds peace in the liturgical rhythm, and considers staying. She departs the guesthouse but decides to remain at the abbey permanently, taking on cooking, vegetable gardening, and care of the chickens. The narrator feels she has found a home she had never been to but which was still hers.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "The narrator settles into life at the abbey, cooking, growing vegetables, and running the chickens while money concerns dominate community meetings. Anita the housekeeper is let go due to lack of money and takes a job at a day spa in town. Simone and Bonaventure tell the community the story of Sister Jenny: she joined the community in 1983, left six years later to work with the poor in Bangkok with Sister Andrea Barry, and was taken away by an American priest, David Strang, after confronting him at shelter gates about a housekeeper who accused him of assault. Jenny was never seen again; Strang was found hanged days later with no proper investigation. Simone and Bonaventure drive off in the truck without looking back.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "text": "The narrator continues life at the abbey, cooking and tending the garden and chickens while money concerns dominate community meetings. After pests eat nearly all the lettuces, the protagonist rebuilds the protective cloches with Richard Gittens's guidance. Simone is harried by a guest complaint about her laxness and writes many emails, and Josephine hints that Simone is unpopular with higher-ups. Summer arrives with a lightning strike and grass fire on the other side of town.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "text": "Sister Jenny's bones arrive in a plain wooden casket delivered by three funeral directors from Sydney and are locked in the good room. Helen Parry arrives in a silver Audi, driving herself, wearing a navy sweatshirt and jeans; she does not wear the veil. She stays briefly for tea then goes to her room. Richard Gittens brings more mouse traps and briefly sees the casket.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "text": "The three elderly sisters taken to Sydney have died, including Sister Gerard Majella of bladder cancer, and the elder generation has passed. Helen Parry runs alongside the narrator on her morning run, visits the Gittenses, and is invited for tea by Annette. Bonaventure reveals she and Sister Jenny had a terrible fight before Jenny left, that her vigil is driven by anger not penance, and that she is trying to find forgiveness. Helen Parry states she came to bring Sister Jenny home and to see her dying mother before she dies. As the book closes, Sister Jenny's bones remain at the abbey in a locked room with burial permission still unresolved, the mouse plague continues, and the narrator remains at the abbey, still separated from her husband Alex and never having formally joined the religious order.",
+            "through": {
+              "chapter": 45
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0DHY9B11F",
+            "type": "community"
+          }
+        ],
+        "work": "stone-yard-devotional"
+      }
+    },
     "stories-of-your-life-and-others": {
       "characters": {
         "characters": [
