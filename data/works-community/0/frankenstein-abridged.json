@@ -3756,6 +3756,74 @@
         "work": "frostbite"
       }
     },
+    "fuck-einsamkeit": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Recently turned 30, Felix feels lonely despite a seemingly ordinary life. He has few friends, no current romantic relationship and doubts his ability to connect with others. After meeting Jay in a café, he accepts his offer of guidance.",
+            "id": "felix",
+            "name": "Felix",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A confident man Felix meets in a café. Jay readily strikes up conversations and tells Felix that he was once shy and isolated himself. He offers to show Felix how he changed his approach to social life.",
+            "id": "jay",
+            "name": "Jay",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Felix recalls his father as frequently absent during his childhood, with little praise for his achievements. Their relationship remains distant. Felix remembers his father criticizing his handwriting after he received a top mathematics grade.",
+            "id": "felixs-father",
+            "name": "Felix's father",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Felix remembers his mother being pleased when he earned a top mathematics grade as a child. His account of that occasion contrasts her response with his father's criticism of his handwriting.",
+            "id": "felixs-mother",
+            "name": "Felix's mother",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former acquaintance whom Felix contacts online while reconsidering what he wants from his relationships. The acquaintance replies, and they begin writing to each other daily. Felix worries about the need to make a favorable impression.",
+            "id": "responding-acquaintance",
+            "name": "Responding acquaintance",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A woman Felix approaches at a supermarket. He acknowledges his nervousness and uncertainty, and they talk for nearly half an hour before exchanging numbers. Felix then notices his fear that she might reject his real personality.",
+            "id": "supermarket-woman",
+            "name": "Supermarket woman",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0D9B5K5RB",
+            "type": "community"
+          }
+        ],
+        "work": "fuck-einsamkeit"
+      }
+    },
     "fugitive-telemetry": {
       "characters": {
         "characters": [
