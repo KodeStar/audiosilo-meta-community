@@ -3822,6 +3822,34 @@
           }
         ],
         "work": "fuck-einsamkeit"
+      },
+      "recaps": {
+        "ending": "Felix has become more comfortable approaching people and expressing his feelings. His relationship with his father has improved, and he intends to keep working on it. He and his mother have exchanged affection and gratitude. He is choosing friendships more deliberately and has renewed contact with one acquaintance; another did not respond. Jay remains his coach. Felix has exchanged numbers with a woman he met at a supermarket, but what happens next is unknown. His fear of rejection still resurfaces, even as he recognizes it and sees progress in his relationship with himself.",
+        "in_short": "Feeling lonely and uncertain, Felix meets Jay and begins a coaching program that helps him examine his beliefs and practice connecting with others. He opens a conversation with his father, reconnects with an acquaintance and tells his mother he loves her. As he becomes more comfortable expressing vulnerability, he approaches a woman at a supermarket; they talk and exchange numbers. Felix recognizes his renewed fear of rejection as an old belief. His family relationships have improved, and he feels more able to build a social circle. Felix continues to grow, and the outcome of the new connection is unknown.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Felix feels isolated and unsure of himself when he meets Jay in a café. Jay offers guidance, drawing on his own experience of shyness. Their conversations lead Felix to recognize that fear of rejection has kept him from sharing more of himself, even with friends. After finding Jay again, Felix connects his sense of inadequacy with memories of his distant father and applies for coaching.\n\nFelix begins a paid six-month program. Jay asks him to assess several areas of his life and define what improvement would look like. Felix starts approaching people in the café and finds that anticipating future regret can help him act despite fear. Jay then explains how expectations can shape behavior and suggests exercises for questioning beliefs and developing alternatives. Considering his father's difficult childhood, Felix begins a more open conversation with him, and their relationship improves.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Felix meets Jay while struggling with loneliness and low confidence. Their conversations lead him to examine his fear of rejection and beliefs about his own worth. He joins Jay's coaching program, assesses the areas of his life he wants to change and begins practicing conversations. An open discussion with his father improves their previously distant relationship.\n\nAs the coaching continues, Felix identifies qualities he wants in friends and a partner. He reconnects with a former acquaintance, while another does not reply. He also decides to keep building his relationship with his father. After initially finding it difficult to express his feelings, he calls his mother and tells her he loves her; she responds with affection and gratitude.\n\nJay encourages Felix to tolerate discomfort and speak openly about his nervousness. Felix compliments a stranger and later approaches a woman at a supermarket. They talk for nearly half an hour and exchange numbers. When fear of rejection returns, Felix recognizes it as an old belief. He finishes with greater confidence in meeting people, improved family relationships and a more deliberate approach to friendship. Jay continues coaching him; the outcome of the new connection is unknown.",
+            "through": {
+              "chapter": 11
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0D9B5K5RB",
+            "type": "community"
+          }
+        ],
+        "work": "fuck-einsamkeit"
       }
     },
     "fugitive-telemetry": {
