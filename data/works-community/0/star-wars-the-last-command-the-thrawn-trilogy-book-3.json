@@ -2547,6 +2547,165 @@
       }
     },
     "stone-yard-devotional": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Jennifer Tully"
+            ],
+            "description": "A nun who joined the community in 1983 and left six years later to work with the poor in Bangkok alongside Sister Andrea Barry. She was taken away by an American Catholic priest, David Strang, after confronting him at shelter gates about a housekeeper who accused him of assault. She was never seen again; Strang was found hanged days later.",
+            "id": "sister-jenny",
+            "name": "Sister Jenny",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An American Catholic priest who took Sister Jenny away after she confronted him at shelter gates about an assault accusation made by a housekeeper. He was found hanged in the presbytery days later, with no proper police investigation or inquest.",
+            "id": "david-strang",
+            "name": "David Strang",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The returning Australian who will accompany Sister Jenny's bones to the abbey.",
+            "id": "sister-helen-parry",
+            "name": "Sister Helen Parry",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A nun at the abbey, tall with a long nose, though she is timid and flushes red at direct questions.",
+            "id": "josephine",
+            "name": "Josephine",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A nun at the abbey who resented the narrator's healthier cooking, once remarking that a meal looked healthy in a dismissive tone.",
+            "id": "carmel",
+            "name": "Carmel",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Housekeeper at the guesthouse; wearing a maroon fleece vest over a turquoise shirt and navy pants with sheepskin boots.",
+            "id": "anita",
+            "name": "Anita",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young nun, nearly twenty-nine, with hay fever that causes sneezing heard across the courtyard. She wears a black puffy vest over her tunic and misses her mother, who sends letters and photographs from Quezon City.",
+            "id": "dolores",
+            "name": "Dolores",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Office manager at the guesthouse and abbey, of indeterminate age with yellow teeth and traces of a French accent. She is business-like but soft-looking, and slightly cross when disagreed with.",
+            "id": "sister-simone",
+            "name": "Sister Simone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A nun who moved to Bangkok with Sister Jenny to open a shelter for abused women. She returned to Australia in February 1998 for breast cancer treatment.",
+            "id": "andrea-barry",
+            "name": "Sister Andrea Barry",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman who arrives alone at a rural religious guesthouse after her first visit in thirty-five years to her parents' graves. Separated from her husband Alex, who remains at Heathrow, she chooses not to follow him to London. She is considering total solitude during her stay and has not replied to emails from Alex or others.",
+            "id": "the-narrator",
+            "name": "The narrator",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A nun at the abbey with a low, husky voice, preferring monastic rather than nun-specific language. She entered the monastery worried about boredom but finds it never dull.",
+            "id": "sister-bonaventure",
+            "name": "Sister Bonaventure",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A nun at the abbey who is delicate, pale-skinned, deeply upset by the sight of mice. She is defensive about prayer and resistant to the custom of not using David Gulpilil's surname after his death.",
+            "id": "sissy",
+            "name": "Sissy",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Richard Gittens's wife and owner of a homewares shop.",
+            "id": "annette-gittens",
+            "name": "Annette Gittens",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The narrator's husband, now at Heathrow after their separation. Their separation is acknowledged but unspoken between them. She will not follow him to London.",
+            "id": "alex",
+            "name": "Alex",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Sister Jenny's older sister, now in a nursing home with Alzheimer's disease. Talk of sainthood for Jenny was encouraged by Elaine and her brother but never proceeded beyond preliminary Vatican submissions.",
+            "id": "elaine",
+            "name": "Elaine",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A local man attending Lectio Divina whom the narrator recognizes from high school. He has fuzzy light-reddish hair now shorn close and grey.",
+            "id": "richard-gittens",
+            "name": "Richard Gittens",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0DHY9B11F",
+            "type": "community"
+          }
+        ],
+        "work": "stone-yard-devotional"
+      },
       "recaps": {
         "ending": "As the book closes, Sister Jenny's bones are at the abbey in a locked room but burial permission has not been granted. The mouse plague continues through chapter 45, with traps used and poison discontinued after bird deaths. Helen Parry has arrived, stayed, and stated she came to bring Sister Jenny home and to see her dying mother before she dies; she remains at the abbey and is building a relationship with Annette Gittens. Bonaventure has kept vigil over Jenny's bones, driven by anger rather than penance, and is trying to find forgiveness after revealing she and Jenny had a terrible fight before Jenny left. The narrator remains at the abbey, still separated from Alex, never having formally joined the order, and carrying the unresolved uncertainty of whether Helen Parry recognizes her as the schoolmate who once bullied her. Simone continues handling abbey administration and burial paperwork, while Richard Gittens now kneels to pray and Annette remains disapproving of abbey life.",
         "in_short": "A woman separated from her husband arrives alone at a rural religious guesthouse after visiting her parents' graves, then decides to stay at the abbey permanently, taking on cooking, gardening, and care of the chickens. Sister Jenny's bones are recovered after decades missing and brought back for burial, accompanied by the radical environmentalist nun Helen Parry, who does not wear the veil and whose presence unsettles the community. Through a mouse plague, the deaths of the elderly sisters, and Helen's eventual revelation that she came to bring Jenny home and to see her dying mother, the narrator remains at the abbey, still separated from her husband and never having formally joined the religious order.",
