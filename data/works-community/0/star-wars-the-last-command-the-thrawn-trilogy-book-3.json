@@ -2580,7 +2580,7 @@
             "role": "supporting"
           },
           {
-            "description": "A nun at the abbey, tall with a long nose and smooth confident physicality in church, though she is timid and flushes red at direct questions.",
+            "description": "A nun at the abbey, tall with a long nose, though she is timid and flushes red at direct questions.",
             "id": "josephine",
             "name": "Josephine",
             "reveal": {
@@ -2598,7 +2598,7 @@
             "role": "minor"
           },
           {
-            "description": "Housekeeper at the guesthouse; chatty, broad-bummed, wearing a maroon fleece vest over a turquoise shirt and navy pants with sheepskin boots.",
+            "description": "Housekeeper at the guesthouse; wearing a maroon fleece vest over a turquoise shirt and navy pants with sheepskin boots.",
             "id": "anita",
             "name": "Anita",
             "reveal": {
@@ -2607,7 +2607,7 @@
             "role": "minor"
           },
           {
-            "description": "A young nun, nearly twenty-nine, with hay fever that causes operatic sneezing heard across the courtyard. She wears a black puffy vest over her tunic and misses her mother, who sends maudlin letters and photographs from Quezon City.",
+            "description": "A young nun, nearly twenty-nine, with hay fever that causes sneezing heard across the courtyard. She wears a black puffy vest over her tunic and misses her mother, who sends letters and photographs from Quezon City.",
             "id": "dolores",
             "name": "Dolores",
             "reveal": {
@@ -2652,7 +2652,7 @@
             "role": "supporting"
           },
           {
-            "description": "A nun at the abbey who is delicate, pale-skinned, and drifty in movement, deeply upset by the sight of mice. She is defensive about prayer and resistant to the custom of not using David Gulpilil's surname after his death.",
+            "description": "A nun at the abbey who is delicate, pale-skinned, deeply upset by the sight of mice. She is defensive about prayer and resistant to the custom of not using David Gulpilil's surname after his death.",
             "id": "sissy",
             "name": "Sissy",
             "reveal": {
