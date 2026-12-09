@@ -4118,6 +4118,126 @@
       }
     },
     "das-leben-das-universum-und-der-ganze-rest": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An Earthling who escaped the destruction of his home with Ford Prefect. Now stranded on prehistoric Earth and separated from Ford, Arthur lives alone in a cave. An unfamiliar visitor arrives, addresses him by name and leaves after insulting him.",
+            "id": "arthur-dent",
+            "name": "Arthur Dent",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An alien visitor arrives at Arthur Dent’s cave on prehistoric Earth. He checks a list, addresses Arthur by name, insults him and departs in a spaceship, leaving Arthur without an explanation for the encounter.",
+            "id": "alien-visitor",
+            "name": "Alien visitor",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An alien researcher for the Guide and a friend of Arthur Dent. Ford has been separated from Arthur on prehistoric Earth for years when he reappears, ending Arthur’s long period of isolation.",
+            "id": "ford-prefect",
+            "name": "Ford Prefect",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A planet designer who previously showed Arthur the origin of Earth. He meets Arthur and Ford at a cricket ground and claims a concealed ship there. He asks for the trophy containing the ashes, saying it is important to galactic safety.",
+            "id": "slartibartfass",
+            "name": "Slartibartfass",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A living mattress in a swamp who encounters Marvin while the robot is circling a fixed point. Sem tries to comfort him as he describes his unhappiness. The other mattresses in the swamp share the same name.",
+            "id": "sem",
+            "name": "Sem",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A depressed robot formerly associated with Heart of Gold. Marvin was last left on a ship heading toward a sun; he is now in a swamp, walking in a small circle because his artificial leg is stuck. A living mattress tries to comfort him.",
+            "id": "marvin",
+            "name": "Marvin",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ford’s half-cousin, a former galactic president who stole Heart of Gold. Zaphod is alone aboard the darkened ship and hears an unexplained sound. Earlier, Trillian had tried to comfort him after he completed a long-running mission and lost his sense of purpose.",
+            "id": "zaphod",
+            "name": "Zaphod",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An Earthling and scientist who left Earth with Zaphod. Aboard Heart of Gold, she tries to comfort him when he struggles to find a purpose after completing his mission, and consults the Guide for a destination.",
+            "id": "trillian",
+            "name": "Trillian",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The judge presiding over proceedings after Krikkit’s defeat. In the historical account shown to Arthur and his companions, he addresses the court about the war and the galaxy’s eventual victory over the planet.",
+            "id": "gerichtswesen-pag",
+            "name": "Gerichtswesen Pag",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An unidentified voice confronts Arthur after he materializes alone in a dark labyrinth. Illuminated messages threaten him by name, and the speaker insists that Arthur should recognize it. A huge image of a fly appears briefly.",
+            "id": "unidentified-adversary",
+            "name": "Unidentified adversary",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A powerful computer commissioned by an aggressive species to design an ultimate weapon. It produced a small bomb capable of destroying the universe, but deliberately introduced a fault. Its makers destroyed both the machine and the defective weapon.",
+            "id": "weapon-designing-computer",
+            "name": "Weapon-designing computer",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A witness at a trial who receives an overdose of truth serum when white robots interrupt the proceedings. Asked to tell the whole truth, Prak speaks until the court is evacuated and sealed. By the time the travelers reach him, he remembers almost none of what he said.",
+            "id": "prak",
+            "name": "Prak",
+            "reveal": {
+              "chapter": 55
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:de:B0084YKWXO",
+            "type": "community"
+          }
+        ],
+        "work": "das-leben-das-universum-und-der-ganze-rest"
+      },
       "recaps": {
         "ending": "The immediate threat to the universe has been stopped: Arthur throws away the functioning bomb and disables the robot ready to strike it. Krikkit is free, its lock destroyed, and the computer that manipulated its people has been dispersed. Slartibartfass has left separately after disputing Arthur’s plan to return the ashes. After meeting Prak, Arthur decides against seeking the final divine message and settles on the now pastoral Krikkit. Ford, Trillian, Zaphod and Marvin leave with the other travelers aboard Heart of Gold. A long, grey-green visitor approaches Arthur, but the visitor’s identity is not established. Prak is dead, the ultimate question remains unknown, and the final message remains unread.",
         "in_short": "Stranded on prehistoric Earth, Arthur Dent and Ford Prefect escape on a sofa and meet Slartibartfass just before Earth’s destruction. They try to stop white robots from reassembling a key that will release Krikkit, a world once defeated after a galactic war. The robots succeed, but Trillian discovers that a dispersed computer manipulated Krikkit into pursuing the destruction of the universe. The travelers disperse it, and Arthur prevents the detonation of a functioning bomb it planted in his bag. Later, the witness Prak confirms the answer 42 but cannot supply the ultimate question; he dies after giving unclear directions to a final divine message. Arthur chooses to live quietly on Krikkit, where a seemingly familiar visitor approaches him.",
