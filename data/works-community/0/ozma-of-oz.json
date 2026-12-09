@@ -3563,6 +3563,180 @@
       }
     },
     "per-anhalter-durch-die-galaxis": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A radio worker living alone near a village, Arthur faces the demolition of his house for a planned bypass. He lies in front of a bulldozer to prevent the work from starting.",
+            "id": "arthur-dent",
+            "name": "Arthur Dent",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A council employee responsible for advancing the bypass, Prosser confronts Arthur at the threatened house. He insists that the road will be built and tries to get Arthur out of the bulldozer's path.",
+            "id": "prosser",
+            "name": "Prosser",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Arthur's friend Ford is a researcher for an interstellar travel guide. Originally from a planet near Beteigeuze, he has been stranded on Earth for about fifteen years, posing as an unemployed actor while watching for a way off the planet.",
+            "id": "ford-prefect",
+            "name": "Ford Prefect",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Vogon official speaking for the galactic hyperspace planning authority, Jeltz announces that Earth must be removed to make way for an express route. His fleet destroys the planet after he delivers the announcement.",
+            "id": "prostetnik-vogon-jeltz",
+            "name": "Prostetnik Vogon Jeltz",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The galactic president is an adventurer who has recently acquired a third arm. He travels to the unveiling of the experimental spacecraft Heart of Gold with a private plan for the occasion.",
+            "id": "zaphod-beeblebrox",
+            "name": "Zaphod Beeblebrox",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A traveler who recently joined Zaphod during his incognito visit to another planet, Trillian is present at the unveiling of Heart of Gold. Zaphod notices her among the guests before disrupting the ceremony.",
+            "id": "trillian",
+            "name": "Trillian",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young guard takes Arthur and Ford toward the airlock on Jeltz's ship. When Ford questions him about his work, he admits that he dislikes much of it and took the job partly on his aunt's advice.",
+            "id": "vogon-guard",
+            "name": "Vogon guard",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A student who calculated the finite improbability of an infinite improbability generator and produced one using an existing generator and hot tea. He received a prize for the discovery and was later killed by a mob of physicists.",
+            "id": "student-inventor",
+            "name": "Student inventor",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A depressed robot aboard Heart of Gold, Marvin receives orders from Trillian to escort two rescued strangers to the bridge. He reluctantly leaves the bridge to carry out the task.",
+            "id": "marvin",
+            "name": "Marvin",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Zaphod's personal brain-care specialist is mentioned in a broadcast about the theft of Heart of Gold. The report seeks his comment on the president's actions.",
+            "id": "gag-halfrunt",
+            "name": "Gag Halfrunt",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The onboard computer of Heart of Gold reports that the ship is orbiting Magrathea. Its announcement comes as Ford and Zaphod dispute the identity of the planet below.",
+            "id": "eddie",
+            "name": "Eddie",
+            "reveal": {
+              "chapter": 41
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An elderly man appears on Magrathea's surface after nightfall. Arthur, who has remained outside while the others investigate an underground passage, nearly walks into him.",
+            "id": "old-man",
+            "name": "Old man",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The elderly Magrathean Arthur met on the surface identifies himself as Slartibartfaß. He explains that the inhabitants slept through a long economic downturn and takes Arthur by aircar toward their underground community.",
+            "id": "slartibartfass",
+            "name": "Slartibartfaß",
+            "reveal": {
+              "chapter": 53
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A supercomputer built by pandimensional beings to address their arguments about the meaning of life. When its programmers activate it, Deep Thought describes itself as the second greatest computer.",
+            "id": "deep-thought",
+            "name": "Deep Thought",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of two respondents selected to hear Deep Thought's completed calculation. After a wait spanning many generations, Luunquoal is present when the computer announces its answer: 42.",
+            "id": "luunquoal",
+            "name": "Luunquoal",
+            "reveal": {
+              "chapter": 63
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A former freighter captain who later became galactic president. Ford recalls meeting him with the young Zaphod, and Zaphod says Vranx subsequently proposed stealing Heart of Gold.",
+            "id": "yooden-vranx",
+            "name": "Yooden Vranx",
+            "reveal": {
+              "chapter": 66
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of the two white mice Trillian brought from Earth, Benji is introduced to Arthur at a meal on Magrathea. The mice say Arthur's survival may make the replacement Earth unnecessary.",
+            "id": "benji",
+            "name": "Benji",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of Trillian's two white mice from Earth, Frankie is introduced to Arthur on Magrathea. Together the mice take an interest in his survival and its implications for the replacement planet.",
+            "id": "frankie",
+            "name": "Frankie",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:de:B004V68T1G",
+            "type": "community"
+          }
+        ],
+        "work": "per-anhalter-durch-die-galaxis"
+      },
       "recaps": {
         "ending": "Arthur, Ford, Trillian and Zaphod depart the Horsehead Nebula aboard Heart of Gold. Arthur studies the guide, and Zaphod proposes going to the Restaurant at the End of the Universe. Marvin was last found near the police ship, where he said his conversation with its computer led to its suicide; the two officers linked to that computer are dead. Slartibartfaß was last seen on Magrathea, where a replacement Earth is under construction. Benji and Frankie abandon the attempt to take Arthur's brain and choose to invent a question to accompany 42. The question Earth was built to calculate remains unknown, as does the ultimate purpose behind Zaphod's theft of the ship.",
         "in_short": "Arthur Dent escapes Earth with his alien friend Ford Prefect just before a Vogon fleet destroys the planet. After the Vogons expel them into space, Heart of Gold rescues them, bringing them together with Zaphod Beeblebrox and Trillian. On Magrathea, Arthur learns that Earth was an organic computer built to find the question corresponding to Deep Thought's answer, 42. The mice who commissioned it try to obtain his brain, but Arthur and his companions escape. Two pursuing police officers die after their linked computers fail; Marvin says he caused their ship's computer to destroy itself. Arthur, Ford, Trillian and Zaphod leave aboard Heart of Gold, with the true question and Zaphod's hidden purpose still unknown.",
