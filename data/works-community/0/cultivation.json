@@ -4330,6 +4330,99 @@
         "work": "das-leben-das-universum-und-der-ganze-rest"
       }
     },
+    "das-restaurant-am-ende-des-universums": {
+      "recaps": {
+        "ending": "Ford and Arthur are stranded on prehistoric Earth among the Golgafrincham settlers, with no useful rescue signal. Ford believes the settlers will become humanity's ancestors and that their displacement of the indigenous population has disturbed Earth's calculation. A personnel worker befriended by Ford dies from poisoned water. The question produced by Arthur's tiles does not match 42 mathematically, leaving the ultimate question unresolved. Arthur has discarded his guide, and he and Ford accept a party invitation. Zaphod and Trillian leave the ruler's world aboard Heart of Gold, abandoning their companion there. The man associated with ruling remains in his hut. Marvin stayed on the show ship to operate the teleport; his fate after it entered the sun is unknown. Halfrunt believes the Earthlings are dead, and Zaphod's deeper concealed purpose remains unclear.",
+        "in_short": "After a Vogon attack, Zaphod pursues the hidden ruler of the universe while Arthur, Ford, Trillian and Marvin travel with him. They visit Milliways and escape a stolen show ship bound for a sun, leaving Marvin aboard. Ford and Arthur reach a Golgafrincham ark that crashes on prehistoric Earth; its settlers appear destined to become humanity's ancestors and disrupt Earth's calculation of the ultimate question. A tile experiment produces nine multiplied by six as a doubtful question for 42. Arthur and Ford remain stranded, and Arthur discards his guide. Zaphod and Trillian find the ruler and depart in Heart of Gold, leaving their companion behind.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Deep Thought calculated 42 as an answer, and Earth was built to calculate the question behind it. Vogons destroyed Earth shortly before the calculation could finish. Arthur Dent escaped with his friend Ford Prefect, an alien researcher for the guide. Trillian had already left Earth with Zaphod Beeblebrox, the galactic president who stole Heart of Gold. Arthur and Trillian are the two surviving Earthlings. Marvin, a depressed robot, travels with the group. The question remains unknown.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A Vogon ship tracks Heart of Gold. Its commander reports to psychiatrist Gag Halfrunt, who orders the occupants killed. On board, Arthur asks the drinks machine for tea, and the ship computer becomes so occupied with the task that the crew cannot use the drives while the attack continues. With the shields failing, Zaphod summons his deceased great-grandfather. The ancestor challenges Zaphod about his presidency and the concealed purpose behind his theft of the ship. He explains that the president is a figurehead and directs Zaphod to find the being who actually rules. He slows time, strikes the computer and disappears; Heart of Gold escapes through space and time.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Halfrunt believes the Earthlings died when the ship vanished. Arthur, Ford and Trillian find the ship disabled, with Zaphod and Marvin missing. Zaphod materializes on Ursa Minor Beta and follows an impulse to visit the guide publisher. Marvin rejoins him, but neither knows how they arrived. Government forces attack the building in search of Zaphod. Roosta helps him evade the search robots, while Marvin disables a much larger combat machine. The attackers carry the office tower into space with Zaphod, Roosta and Marvin inside. Roosta says they intend to put Zaphod through the Total Perspective Vortex and identifies himself as one of the people who planned the search for the ruler.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The tower reaches Froschstern B. Following Roosta's advice, Zaphod leaves through a window; Roosta departs separately. A disembodied attendant leads Zaphod to the Vortex, which shows an observer the universe and their place within it. Zaphod emerges unharmed and finds a delayed cruise ship among the wrecks on the planet. There he meets the guide publisher's executive he had been seeking. The executive explains that entering the office brought Zaphod into an artificial universe made for him, which accounts for his survival. He also says he arranged with Zaphod to steal Heart of Gold in order to reach the ruler's protected world. The ship expands from an object in Zaphod's pocket, and the executive switches off the artificial universe.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Power returns to Heart of Gold and Zaphod reunites with Arthur, Ford and Trillian. After he asks the computer for food, an explosion leaves them in a restaurant. They initially think they are dead, but a waiter explains that they have travelled through time to Milliways, where diners can watch the universe end. Ford sees his old acquaintance Hotblack Desiato, associated with Desaster Area. Hotblack does not respond to him, and Ford learns that he is spending a year dead for tax reasons. The group takes a table as the restaurant prepares its end-of-universe presentation.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At Milliways the diners see the approaching end of the universe. Arthur objects when an animal bred to offer itself as food is presented at their table. A call for Zaphod reveals that the restaurant stands on the ruins of Froschstern B and that Marvin has waited there for roughly 576 billion years. Zaphod charges the meal to Hotblack and takes the others to find the robot in the parking garage. Zaphod wants another ship rather than returning directly to Heart of Gold. He and Ford choose a black craft near Hotblack's limousine and ask Marvin to open it.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The universe ends while the restaurant remains protected. Hotblack's bodyguard activates the black ship's autopilot, sending the travellers into the past without control of its course. Zaphod presses Arthur about the question behind 42. Marvin says he can read it in Arthur's brain patterns but switches himself off before telling them. The ship is part of a Desaster Area performance and is programmed to crash into a sun. The occupants find a working emergency teleport, but it needs someone to operate it from aboard. Marvin remains behind while the others escape. The ship enters the sun, and Marvin's subsequent fate is unknown.",
+            "through": {
+              "chapter": 47
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The unguided teleport separates the travellers. Ford and Arthur arrive on a Golgafrincham ark carrying millions of frozen passengers identified by their occupations. Its commander says three arks were meant to evacuate a doomed planet, but the officers offer conflicting accounts of the danger and have heard nothing from the other ships. The disaster stories were invented to send away part of the population; those who stayed later died from a disease contracted from a dirty telephone. Ford cannot override the ark's programmed crash. It strikes a planet and sinks into a swamp. Many passengers die, but hundreds of thousands survive. With no signal detected, Ford and Arthur leave the crash site to look for reception.",
+            "through": {
+              "chapter": 58
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Zaphod and Trillian reappear on Heart of Gold, where a companion has programmed a journey to the ruler. On a remote world they meet an isolated man who doubts what he can know beyond his perceptions and does not claim to rule. Their companion questions him about decisions affecting the wider universe. Zaphod and Trillian leave in the ship, stranding the companion on the planet. Meanwhile Ford and Arthur travel across the ark's destination. They encounter a peaceful community that asks them to pass around its village and appears to leave them fruit. They cross seas and continue into colder country, but Ford finds no useful rescue signal.",
+            "through": {
+              "chapter": 66
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ford and Arthur find a face and lettering in a glacier before returning to the Golgafrincham settlers after a long journey. The commander still presides over committees, while practical projects such as making fire have stalled. A military patrol declares war on another continent, although it has found no inhabitants there. Ford reports that the local people are dying and links their decline to the arrivals. The settlers use leaves as currency and support a proposal to burn forests to reduce the supply. Ford warns them that their descendants will be gone in two million years, but the meeting disregards him.",
+            "through": {
+              "chapter": 72
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Arthur identifies the glacier discovery as a design by Slartibartfaß: the planet is Earth, two million years before Arthur's birth. Ford concludes that the Golgafrincham settlers will become humanity's ancestors and displace the indigenous people who were part of Earth's computing matrix. A personnel worker who becomes Ford's friend dies after drinking poisoned water. Arthur draws letter tiles in an attempt to uncover a question from his subconscious. The result asks what nine multiplied by six is, an inconsistent match for 42, so the ultimate question remains uncertain. Ford and Arthur remain on prehistoric Earth without a useful rescue signal. They accept an invitation from two settlers, and Arthur says he has thrown his guide into a river. Zaphod and Trillian have left the ruler's world in Heart of Gold, leaving their companion there. Marvin was left aboard the ship that entered the sun; his fate remains unknown.",
+            "through": {
+              "chapter": 76
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:de:B004UX2WQ8",
+            "type": "community"
+          }
+        ],
+        "work": "das-restaurant-am-ende-des-universums"
+      }
+    },
     "daughter-of-the-empire": {
       "characters": {
         "characters": [
