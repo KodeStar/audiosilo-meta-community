@@ -3562,6 +3562,99 @@
         "work": "people-we-meet-on-vacation"
       }
     },
+    "per-anhalter-durch-die-galaxis": {
+      "recaps": {
+        "ending": "Arthur, Ford, Trillian and Zaphod depart the Horsehead Nebula aboard Heart of Gold. Arthur studies the guide, and Zaphod proposes going to the Restaurant at the End of the Universe. Marvin was last found near the police ship, where he said his conversation with its computer led to its suicide; the two officers linked to that computer are dead. Slartibartfaß was last seen on Magrathea, where a replacement Earth is under construction. Benji and Frankie abandon the attempt to take Arthur's brain and choose to invent a question to accompany 42. The question Earth was built to calculate remains unknown, as does the ultimate purpose behind Zaphod's theft of the ship.",
+        "in_short": "Arthur Dent escapes Earth with his alien friend Ford Prefect just before a Vogon fleet destroys the planet. After the Vogons expel them into space, Heart of Gold rescues them, bringing them together with Zaphod Beeblebrox and Trillian. On Magrathea, Arthur learns that Earth was an organic computer built to find the question corresponding to Deep Thought's answer, 42. The mice who commissioned it try to obtain his brain, but Arthur and his companions escape. Two pursuing police officers die after their linked computers fail; Marvin says he caused their ship's computer to destroy itself. Arthur, Ford, Trillian and Zaphod leave aboard Heart of Gold, with the true question and Zaphod's hidden purpose still unknown.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Arthur Dent tries to save his home from a council bypass, lying in front of a bulldozer while Prosser insists the demolition must go ahead. Arthur says the plans were effectively inaccessible when he tried to inspect them. His friend Ford Prefect arrives with an urgent request to leave with him. Ford persuades Prosser to take Arthur's place at the machine, allowing the two friends to go to the pub.\n\nFord has a history Arthur does not yet understand. He is an alien researcher for a travel guide, stranded on Earth for roughly fifteen years and looking for a passing spacecraft. At the pub he buys drinks and warns that the world is about to end. He attempts to explain where he comes from, but Arthur does not yet grasp the claim.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ford detects an approaching fleet while Arthur's house is demolished. Arthur runs back toward the ruins, but enormous ships appear in the sky and cause panic across Earth. Ford recognizes the fleet as Vogon and prepares to escape.\n\nProstetnik Vogon Jeltz announces that Earth lies in the path of a planned hyperspace route. He says the plans have been available at an office on Alpha Centauri for fifty Earth years. The Vogon fleet then destroys Earth and departs. Arthur's immediate dispute over his house has been overtaken by the loss of the entire planet.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Galactic president Zaphod Beeblebrox attends the unveiling of Heart of Gold, an experimental government spacecraft. He sees Trillian among the guests and sets off a paralysis device at the ceremony. Meanwhile, Arthur and Ford recover aboard the Vogon flagship: Ford arranged passage with help from the ship's cooks.\n\nFord explains that they hitchhiked aboard and confirms that Earth is gone. He shows Arthur the electronic travel guide and gives him a small fish that lets him understand the Vogon announcement. Arthur has survived, but he must begin to confront the destruction of his home while the two remain hidden on a hostile vessel.",
+            "through": {
+              "chapter": 18
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Jeltz detects the hitchhikers and sends a search party after them. Ford and Arthur are captured and forced to listen to his poetry. Their attempt to praise it fails, and Jeltz orders a guard to expel them. Ford tries to persuade the guard to reconsider his work, but the guard chooses to follow his orders.\n\nThe prisoners are sealed in an airlock. Ford tells Arthur that they can survive only briefly in space, and neither can find a way out of the locked chamber. The outer hatch opens and throws them into the vacuum.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Arthur and Ford are rescued after twenty-nine seconds in space. Their surroundings and bodies undergo strange changes before a voice identifies the vessel as Heart of Gold. Ford recognizes its infinite improbability drive, a technology capable of crossing interstellar distances almost instantly.\n\nOn the bridge, Trillian explains that the ship itself picked up the hitchhikers during improbability flight. Zaphod objects to the stop because the authorities are pursuing them. Trillian sends Marvin, a depressed robot, to escort the newcomers. As he leads them toward the bridge, Marvin tells them that Zaphod stole the ship, provoking a strong reaction from Ford.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ford and Zaphod meet again on the bridge. Ford identifies Zaphod as his half-cousin, while Arthur recognizes him as the man who called himself Phil at a party on Earth. Arthur also recognizes Trillian as Trisha McMillan, whom he met at the same party. Trillian has degrees in mathematics and astrophysics.\n\nThe travelers retire as Heart of Gold continues its journey. Trillian reflects on the destruction of Earth and watches the two white mice she brought with her. Zaphod senses a hidden pattern in the arrivals and worries about his own mind. The ship reaches the coordinates he has been seeking, where the crew finds a planet. The guide describes Magrathea as a legendary former center of custom planet construction whose economy collapsed long ago.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Eddie reports that Heart of Gold is orbiting Magrathea, though Ford doubts the identification. Recorded messages warn the ship to leave, and two nuclear missiles attack when Zaphod continues toward the surface. The crew cannot control the ship effectively, so Arthur suggests using the improbability drive.\n\nThe drive transforms the missiles into a whale and a pot of petunias. The whale falls to its death, and Zaphod orders a landing. The immediate threat has passed, but the apparently barren planet and Zaphod's reasons for seeking it remain uncertain.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "scope": "book",
+            "text": "After landing, the group finds a passage exposed by the whale's impact. Zaphod, Ford and Trillian go underground, leaving Arthur and Marvin outside. In chambers filled with old computer equipment, Zaphod admits that he stole the ship to seek things he cannot identify. Brain scans showed isolated regions in both his brains connected to each other and marked with his initials. A door closes and gas renders the three unconscious.\n\nOn the surface Arthur meets an elderly man who explains that Magrathea's defenses are automatic. Its inhabitants slept through the economic downturn while computers watched for the return of customers. The man identifies himself as Slartibartfaß and takes Arthur underground by aircar, leaving Marvin behind.",
+            "through": {
+              "chapter": 53
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Slartibartfaß takes Arthur to an immense planet-building hall, where a replacement Earth is under construction. He explains that Magrathea built the original for clients from another dimension. Mice were projections of those beings, and Earth and its inhabitants formed an organic computer whose program was interrupted shortly before completion.\n\nSlartibartfaß recounts the earlier history of Deep Thought, a computer built to answer a question about life and the universe. After a calculation lasting seven and a half million years, it announces the answer as 42. The answer is correct, it says, but its builders did not know the question. Deep Thought therefore designs a greater computer, Earth, to calculate that question over ten million years.",
+            "through": {
+              "chapter": 64
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ford and Trillian wake Zaphod inside a simulated catalogue of custom planets. Zaphod concludes that he altered his own brains to hide knowledge from himself and government tests. He recalls that Yooden Vranx proposed stealing Heart of Gold, but the ship's ultimate purpose remains concealed from him.\n\nSlartibartfaß brings Arthur to the others, and Trillian introduces their hosts: Benji and Frankie, the mice Trillian brought from Earth. The mice believe Arthur's survival may make the replacement planet unnecessary. They want a presentable question to accompany Deep Thought's answer, and Ford and Zaphod suggest that Arthur's brain may contain information from Earth's unfinished calculation.",
+            "through": {
+              "chapter": 70
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The mice offer to buy Arthur's brain for examination, but he refuses. An alarm interrupts the confrontation, and Arthur, Ford, Trillian and Zaphod escape into a computer hall. Two police officers open fire and threaten the group, then abruptly die when their suit life-support computers explode. Ford finds that the systems were linked to the police ship.\n\nFord later finds Marvin near that ship. Marvin says he connected to its computer and described his view of the universe, after which the computer committed suicide. The four travelers leave the Horsehead Nebula aboard Heart of Gold. Arthur reads the guide, and Zaphod proposes a meal at the Restaurant at the End of the Universe. The mice have chosen to invent a question to accompany 42; the actual question and Zaphod's concealed purpose remain unresolved.",
+            "through": {
+              "chapter": 76
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:de:B004V68T1G",
+            "type": "community"
+          }
+        ],
+        "work": "per-anhalter-durch-die-galaxis"
+      }
+    },
     "percy-jackson-and-the-olympians-the-chalice-of-the-gods": {
       "characters": {
         "characters": [
