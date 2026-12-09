@@ -4331,6 +4331,198 @@
       }
     },
     "das-restaurant-am-ende-des-universums": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An Earthling who escaped the destruction of his planet with his friend Ford Prefect. He survived the world built to seek the question behind the answer 42.",
+            "id": "arthur-dent",
+            "name": "Arthur Dent",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An alien researcher for the guide and a friend of Arthur Dent. Ford helped Arthur escape when Earth was destroyed and travels with him aboard the stolen spacecraft.",
+            "id": "ford-prefect",
+            "name": "Ford Prefect",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former galactic president and Ford Prefect's half-cousin. He stole Heart of Gold and travels with Trillian and the other survivors.",
+            "id": "zaphod-beeblebrox",
+            "name": "Zaphod Beeblebrox",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A scientist from Earth who left the planet with Zaphod before its destruction. She is one of the two surviving Earthlings travelling with him.",
+            "id": "trillian",
+            "name": "Trillian",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A depressed robot associated with Heart of Gold and its passengers. He accompanies the travellers on the spacecraft.",
+            "id": "marvin",
+            "name": "Marvin",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The commander of the Vogon ship that destroyed Earth. He previously expelled Arthur and Ford into space after they escaped the planet.",
+            "id": "vogon-commander",
+            "name": "Vogon commander",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The computer that calculated 42 as an answer. Earth was subsequently built to calculate the question to which that answer belonged.",
+            "id": "deep-thought",
+            "name": "Deep Thought",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A planet designer who showed Arthur the origins of Earth before its destruction. His work connects him to the construction of the planet.",
+            "id": "slartibartfass",
+            "name": "Slartibartfaß",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A psychiatrist who secretly employs the Vogon commander. He orders the destruction of the ship carrying the surviving Earthlings, Ford and Zaphod, even though Zaphod is his patient.",
+            "id": "gag-halfrunt",
+            "name": "Gag Halfrunt",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Zaphod's deceased great-grandfather appears after the crew summon him during a Vogon attack. The two-headed ancestor reproaches his descendant for neglecting his family.",
+            "id": "zaphod-beeblebrox-the-fourth",
+            "name": "Zaphod Beeblebrox the Fourth",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An executive at the guide publisher whom Zaphod seeks on Ursa Minor Beta. The receptionist says he is simultaneously in his office and away on an intergalactic cruise.",
+            "id": "guide-publishers-executive",
+            "name": "Guide publisher's executive",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A stranger who warns Zaphod that government forces are hunting him during the attack on the publisher's building. He leads Zaphod away from search robots and carries a specially prepared towel.",
+            "id": "roosta",
+            "name": "Roosta",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A wealthy acquaintance of Ford whom he sees at Milliways. Hotblack is associated with Desaster Area, a prominent music group known to Ford and Zaphod.",
+            "id": "hotblack-desiato",
+            "name": "Hotblack Desiato",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The commander of the Golgafrincham ark receives Ford and Arthur on the bridge while sitting in a bath. He treats the arrival of the prisoners more casually than his second officer.",
+            "id": "ark-b-commander",
+            "name": "Ark B commander",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An officer aboard the Golgafrincham ark who escorts Ford and Arthur to the bridge. He is concerned with exercising authority over the two unexpected arrivals.",
+            "id": "second-officer",
+            "name": "Second officer",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The isolated man whom Zaphod, Trillian and their companion visit to ask about decisions affecting the universe. He does not claim to rule and questions what he can know beyond his perceptions.",
+            "id": "ruler-of-the-universe",
+            "name": "Ruler of the universe",
+            "reveal": {
+              "chapter": 62
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Golgafrincham settler who insists on committee procedure when Ford interrupts a meeting about settling the planet. He defends the way the settlers organize their work.",
+            "id": "business-consultant",
+            "name": "Business consultant",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Golgafrincham settler involved in the committee governing the settlement. She defends the committee's approach when Ford challenges its progress.",
+            "id": "marketing-woman",
+            "name": "Marketing woman",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Golgafrincham military leader who returns with a patrol after reaching another continent. He announces that the patrol has declared war on it.",
+            "id": "number-two",
+            "name": "Number two",
+            "reveal": {
+              "chapter": 70
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A woman who formerly worked as an advertising artist on Golgafrincham. With a former personnel worker, she invites Ford and Arthur to a party after a committee meeting.",
+            "id": "advertising-artist",
+            "name": "Advertising artist",
+            "reveal": {
+              "chapter": 76
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:de:B004UX2WQ8",
+            "type": "community"
+          }
+        ],
+        "work": "das-restaurant-am-ende-des-universums"
+      },
       "recaps": {
         "ending": "Ford and Arthur are stranded on prehistoric Earth among the Golgafrincham settlers, with no useful rescue signal. Ford believes the settlers will become humanity's ancestors and that their displacement of the indigenous population has disturbed Earth's calculation. A personnel worker befriended by Ford dies from poisoned water. The question produced by Arthur's tiles does not match 42 mathematically, leaving the ultimate question unresolved. Arthur has discarded his guide, and he and Ford accept a party invitation. Zaphod and Trillian leave the ruler's world aboard Heart of Gold, abandoning their companion there. The man associated with ruling remains in his hut. Marvin stayed on the show ship to operate the teleport; his fate after it entered the sun is unknown. Halfrunt believes the Earthlings are dead, and Zaphod's deeper concealed purpose remains unclear.",
         "in_short": "After a Vogon attack, Zaphod pursues the hidden ruler of the universe while Arthur, Ford, Trillian and Marvin travel with him. They visit Milliways and escape a stolen show ship bound for a sun, leaving Marvin aboard. Ford and Arthur reach a Golgafrincham ark that crashes on prehistoric Earth; its settlers appear destined to become humanity's ancestors and disrupt Earth's calculation of the ultimate question. A tile experiment produces nine multiplied by six as a doubtful question for 42. Arthur and Ford remain stranded, and Arthur discards his guide. Zaphod and Trillian find the ruler and depart in Heart of Gold, leaving their companion behind.",
