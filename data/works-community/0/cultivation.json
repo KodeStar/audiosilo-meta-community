@@ -4415,15 +4415,6 @@
             "role": "antagonist"
           },
           {
-            "description": "Zaphod's deceased great-grandfather is summoned by the crew during the Vogon attack. A voice responds in the darkened control room as the ship's shield fails.",
-            "id": "zaphods-great-grandfather",
-            "name": "Zaphod's great-grandfather",
-            "reveal": {
-              "chapter": 5
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Zaphod's deceased great-grandfather appears after the crew summon him during a Vogon attack. The two-headed ancestor reproaches his descendant for neglecting his family.",
             "id": "zaphod-beeblebrox-the-fourth",
             "name": "Zaphod Beeblebrox the Fourth",
@@ -4442,29 +4433,11 @@
             "role": "supporting"
           },
           {
-            "description": "A stranger warns Zaphod that government forces are looking for him during the attack on the publisher's building. He leads Zaphod away from search robots toward the executive's office.",
-            "id": "stranger-at-the-publisher",
-            "name": "Stranger at the publisher",
-            "reveal": {
-              "chapter": 14
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A stranger who warns Zaphod that government forces are hunting him during the attack on the publisher's building. He leads Zaphod away from search robots and carries a specially prepared towel.",
             "id": "roosta",
             "name": "Roosta",
             "reveal": {
               "chapter": 15
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A disembodied voice encounters Zaphod near the damaged tower and leads him toward the waiting Vortex. The speaker says his body is elsewhere.",
-            "id": "vortex-attendant",
-            "name": "Vortex attendant",
-            "reveal": {
-              "chapter": 18
             },
             "role": "supporting"
           },
@@ -4492,24 +4465,6 @@
             "name": "Second officer",
             "reveal": {
               "chapter": 51
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A man waiting aboard Heart of Gold when Zaphod and Trillian return. He has programmed the ship's journey and expects an encounter with the ruler of the universe.",
-            "id": "zaphod-and-trillians-companion",
-            "name": "Zaphod and Trillian's companion",
-            "reveal": {
-              "chapter": 59
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A solitary man living with a cat in a hut on a remote world protected by an improbability field. He questions how much he can know about anything beyond his own perceptions.",
-            "id": "man-in-the-hut",
-            "name": "Man in the hut",
-            "reveal": {
-              "chapter": 60
             },
             "role": "supporting"
           },
@@ -4546,15 +4501,6 @@
             "name": "Number two",
             "reveal": {
               "chapter": 70
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A Golgafrincham personnel worker who becomes Ford's friend over the following weeks. She dies after drinking water from a poisoned pond.",
-            "id": "personnel-worker",
-            "name": "Personnel worker",
-            "reveal": {
-              "chapter": 74
             },
             "role": "supporting"
           },
