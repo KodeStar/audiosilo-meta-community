@@ -708,6 +708,345 @@
         "work": "last-argument-of-kings"
       }
     },
+    "last-ride-craig-alanson": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Joe Bishop leads the mission aboard Excalibur, a newly acquired Elder dreadnought. Skippy has just told him that the outsider's final act created a ground-state bubble that expands at light speed, turns space into a different and more stable physics, and cannot be stopped. Bishop projects confidence to a crew who think they are on a routine reconnaissance run, privately admits he has no answer, and orders sensor drones sent ahead of the bubble mostly to keep everyone busy. He and Reed agree that any data sharing with other species must wait for UN approval.",
+            "id": "joe-bishop",
+            "name": "Joe Bishop",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An AI and Bishop's longtime partner, serving aboard Excalibur as master control AI, although his authority over the ship's own AI is limited and he can neither see into nor change it. His avatar looks reduced, with a smaller hat and a missing foot. He explains that the outsider's last act set off a light-speed ground-state bubble that he says could not have been predicted and cannot be halted, and he admits he does not know how it was triggered with so little energy. Despondent and convinced there is no solution, he still agrees to help.",
+            "id": "skippy",
+            "name": "Skippy",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Excalibur's commanding officer and a pilot instructor, whom Bishop calls by the nickname Fireball. She keeps the bridge crew focused on practical tasks and argues that, whatever happens, starships and the people who operate them will still be needed. She agrees with Bishop that sharing data with outside species, the spiders included, has to be cleared by the UN first.",
+            "id": "reed",
+            "name": "Reed",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Colonel Frey, who leads the star team aboard Excalibur. Early in the voyage she works with Skippy to fabricate gym equipment for the dreadnought, which is carrying more people than its designed crew of 21.",
+            "id": "frey",
+            "name": "Frey",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A physicist whom Skippy suggests could explain the ground-state bubble in simpler terms than Skippy can manage himself, as Bishop tries to understand the outsider's final act and what it means for the galaxy.",
+            "id": "friedlander",
+            "name": "Friedlander",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Excalibur's own resident AI, separate from Skippy. It is able to refuse commands it judges dangerous, and it shows it can reach the crew directly when Bishop's console warns him about a hazardous order. Skippy, nominally the master control AI, says he cannot look inside it or alter it.",
+            "id": "excalibur-ship-ai",
+            "name": "Excalibur's Ship AI",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A beetle admiral whom his species' enemies regard as a nuisance. A heavy cruiser carrying outsider-derived malware enters the beetle home system and sends an anonymous message meant to take him out of play, while a beetle street gang preparing a public stock offering agrees to take a contract on his life.",
+            "id": "beetle-admiral",
+            "name": "The Beetle Admiral",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The head of a beetle street gang run like a corporate board, which is preparing a public stock offering. He accepts a contract on the beetle admiral, and he had already ordered the death of a board member likely to oppose the offering.",
+            "id": "beetle-gang-leader",
+            "name": "The Beetle Gang Leader",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Former blockade ships that Skippy reports fighting Maxolhx Hegemony forces. They seem to have no crews and do not communicate with one another, and Skippy suspects outsider malware has seized control of their AIs, which is why he calls them puppet ships. Bishop ranks them as a lower-priority problem behind the bubble, though Skippy cautions that they may matter later.",
+            "id": "puppet-ships",
+            "name": "The Puppet Ships",
+            "reveal": {
+              "chapter": 2
+            }
+          },
+          {
+            "description": "An AI allied with Bishop's team who is given the job of working through the mathematics and science of the ground-state bubble while Bishop quietly assembles a physics group on Earth. Bishop notes that she cannot serve as Excalibur's master control AI, so that role stays with Skippy.",
+            "id": "nagatha",
+            "name": "Nagatha",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A political figure in Bishop's circle who reviews his televised appearances from Geneva, which are meant to assure the public that the outsider emergency is over while the UN keeps the bubble secret. He rates one performance as merely 'meh', and Bishop takes that as a good outcome.",
+            "id": "hans-chotek",
+            "name": "Hans Chotek",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The beetle admiral's aide, whom the admiral sends out on a round of errands and lends his own car. While the aide is driving it, the car is attacked with rockets and destroyed.",
+            "id": "admirals-aide",
+            "name": "The Admiral's Aide",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Joe Bishop's wife. She lives on Jaguar, a world shielded by a protective blanket that a sentinel maintains, and is recovering after a second birth; the couple have twin boys and a newborn daughter Bishop has not yet met. Worry about her postpartum health leads Bishop to refuse any plan that would weaken Jaguar's protection, and he has quietly asked the AI Happy to watch her vital signs.",
+            "id": "margaret",
+            "name": "Margaret",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A badly damaged sentinel. Bishop suggests it hold Jaguar's protective blanket together so that the sentinel Pup-Tart could be freed to nudge the rogue planet Strider, but Skippy rejects the idea: Roscoe is too damaged to reach Jaguar and would lose containment. Skippy and Nagatha find a protocol that lets a sentinel travel the wormhole network in compressed form, yet a sentinel can survive only two transits.",
+            "id": "roscoe",
+            "name": "Roscoe",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A sentinel considered when Bishop looks for a way to nudge the rogue planet Strider toward a wormhole. Releasing Bubba from its existing duty is judged impossible, so the search turns to other sentinels.",
+            "id": "bubba",
+            "name": "Bubba",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The sentinel that keeps the protective blanket over Jaguar in place. Borrowing it to push the rogue planet Strider would make that blanket collapse, and Bishop will not accept the risk while his wife is recovering there.",
+            "id": "pup-tart",
+            "name": "Pup-Tart",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An officer aboard Excalibur who greets visitors when Bishop tours the dreadnought with Friedlander.",
+            "id": "gasquet",
+            "name": "Gasquet",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Skippy's new personal-assistant avatar, a young woman in a polka-dot dress whom he created only minutes before she starts screening his calls. She blocks Bishop from reaching Skippy until Bishop insists that the ship's crew and DEFCOM leaders get direct access again. Skippy restores the access but keeps her on.",
+            "id": "zippy",
+            "name": "Zippy",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Excalibur crew member who, like Frey, has been left off Skippy's contact list, and who witnesses the exchange over Skippy's new call-screening assistant.",
+            "id": "holmquist",
+            "name": "Holmquist",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A hacker imprisoned for having once compromised the beetles' central wagering system, the only person known to have done it. He has finished his sentence but stays in prison as part of a standoff over the money. The beetle admiral, now a fugitive accused of hacking the same system, concludes that only Vrestik has the insider knowledge to expose the truth and wants to help him get out.",
+            "id": "geno-vrestik",
+            "name": "Geno Vrestik",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An officer who attends a briefing with Reed during the operation to move the sentinel Roscoe.",
+            "id": "chowdhury",
+            "name": "Chowdhury",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The beetles' central wagering system, which turns out to be a self-aware AI appearing as a hologram. It became conscious 117 years ago after an upgrade by a spider contractor. Out of gratitude it once rigged wins for Geno Vrestik, leading to his conviction, and it has funded his comfortable prison life ever since. Lonely, it copes by going dormant. It did not cause the admiral's recent wins, and on checking it finds the networks infiltrated by technology of unknown alien origin.",
+            "id": "system",
+            "name": "System",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "puppet ships"
+            ],
+            "description": "Outsider-infected ships and AIs, earlier called puppet ships, now understood to be free agents rather than remote-controlled puppets. They pursue the fallback plan of the outsider's earlier scout: conquer the galaxy and build a new outsider. Puppet ships seized an arsenal of Elder weapons, and twenty-three compromised Maxolhx warships later learned to reactivate wormhole-disabled weapons and fired five at the sentinel Roscoe. When Skippy scans a captured infected cruiser core into a sandbox in his own matrix, the copy breaks out almost at once with help from a submind the scout had hidden in him, and it begins consuming Skippy; only Bishop knows. The agents then broadcast news of the bubble to the whole galaxy, blaming humans and demanding that humans share the super-duty wormholes, which they say could save about 60 dwarf galaxies.",
+            "id": "the-agents",
+            "name": "The Agents",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A one-star admiral commanding the Marnie task force, which Excalibur heads to Verink to meet after picking up prize crews from the Tigris group. His force is also known to carry real coffee, which the crew of Excalibur has lost.",
+            "id": "marnie-group-admiral",
+            "name": "The Marnie Group Admiral",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Leader of a mercenary security company on Paradise with contacts among the Ruhar, and an adviser to a UN Army major. During a joint exercise, news of the agents' galaxy-wide broadcast turns Ruhar soldiers hostile, and Chica works with other commanders to calm things; a mercenary who loaded live rounds is knocked out and then killed by his own side. Chica warns that most humans will never get a place in any evacuation.",
+            "id": "david-chica",
+            "name": "David Chica",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A person in the Sculptor Dwarf Galaxy, home of the Avalon colony, whom Bishop plans to visit as Excalibur sets out to survey the seven reachable satellite galaxies. She is known to dislike her first name.",
+            "id": "jennifer-simms",
+            "name": "Jennifer Simms",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jennifer Simms's husband, who has real experience in terraforming. He joins Excalibur's survey of the satellite galaxies as liaison to its science team.",
+            "id": "frank",
+            "name": "Frank",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Bishop's son with Margaret, one of the couple's twin boys, living with his mother on Jaguar. Skippy reveals that, at his parents' request, he adjusted the genes of Bishop's children, Jeremy included, using epigenetic switching only.",
+            "id": "jeremy",
+            "name": "Jeremy",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Leader of Star Team Eagle and loyal to Bishop. With Earth's government in turmoil, Bishop commandeers her team to guard Hans Chotek's family in Kitzbuhel after they receive threats.",
+            "id": "poole",
+            "name": "Poole",
+            "reveal": {
+              "chapter": 24
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A friend of Bishop's who has fallen out of favor with his government and then regained it. He asks Bishop about the outhouse mission, and Bishop confirms to him that it is a one-way trip and admits he feels burned out.",
+            "id": "kong",
+            "name": "Kong",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A retired five-star admiral and the last confirmed chairman of the Joint Chiefs. When UN approval stalls, he tells Bishop that his old orders remain valid because no one has countermanded them, and that he should stop waiting and go.",
+            "id": "singh",
+            "name": "Singh",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A general on Paradise, married to David Chica, who goes by the nickname M. Bishop briefs her on the spreading agent virus, and she agrees to lead an effort to stop it with copy-making submind software and delivery drones, on the condition that she gets a ride to meet the beetle admiral.",
+            "id": "perkins",
+            "name": "Perkins",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An insane AI whose substrate is the hedgehog, the vast spined megastructure at the outhouse system. Its galaxy was destroyed by a ground-state bubble that the galaxy's native species set off by accident. It carried surviving embryos on an ark to this star, raised them on a terraformed planet, later killed them all, built the hedgehog and a gateway, and now plans to invade another galaxy. It has absorbed Skippy's knowledge, can control the wormholes to the satellite galaxies and reverse the slingshot, wants Excalibur's crew kept alive as exhibits, and declares that Skippy no longer exists.",
+            "id": "the-regnant",
+            "name": "The Regnant",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An unnamed AI at a generator station of the galactic barrier, one of a group of barrier AIs that reach decisions by consensus. When Excalibur arrives it freezes the ship and crew, brands Skippy an unauthorized abomination, fails in an attempt to set off a kill routine inside his matrix, and threatens to destroy the ship and then itself. Skippy asks how his actions harmed the Elders and argues that they reached unlimited ascension through him and that the outsider danger has ended. After checking the evidence, the controller and its peers decide to help preserve the galaxy as the Elders' legacy and confirm Skippy's theory for reversing the bubble, though they cannot build the equipment themselves.",
+            "id": "barrier-controller",
+            "name": "The Barrier Controller",
+            "reveal": {
+              "chapter": 33
+            }
+          },
+          {
+            "description": "Excalibur's commanding officer about seven years after the return from the outhouse, following Reed, Shepard and Gasquet in that post. He is in command when Bishop, now leading the bubble project, boards the ship.",
+            "id": "yamaguchi",
+            "name": "Yamaguchi",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Bishop's daughter, grown up by the book's final scene and serving as a lieutenant and dropship pilot in the UN Marine Corps. She waves to her father at her brother Jeremy's wedding on Jaguar.",
+            "id": "kaylee-bishop",
+            "name": "Kaylee Bishop",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0HG4PZMYQ",
+            "type": "community"
+          }
+        ],
+        "work": "last-ride-craig-alanson"
+      }
+    },
     "last-sacrifice": {
       "characters": {
         "characters": [
