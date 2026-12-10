@@ -1815,15 +1815,6 @@
             "role": "supporting"
           },
           {
-            "description": "A deity whose token Jake activated before trying to leave a hunting-ground planet. When the outpost arrests him for taking a native beast along, an S-grade hunting director who carries Artemis's divine blessing answers the token, and the onlookers kneel before the director kneels to Jake in turn.",
-            "id": "artemis",
-            "name": "Artemis",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A goddess of the hunt in the Pantheon of Life who teaches Jake archery. She appears at his temporary castle residence in Pantheon territory once he returns from the hunting ground, and explains that warp snatchers are sent away by their parents on reaching maturity and so belong to no particular world. The warp snatcher Jake brought along fears her because it can sense her power, though she judges that her aura poses it no danger.",
             "id": "artemis-goddess-of-the-hunt",
             "name": "Artemis",
@@ -1851,7 +1842,7 @@
             "role": "minor"
           },
           {
-            "description": "A talkative B-grade bird on the hunting-ground planet whom Jake does not much like. Having killed the forest fae, he has earned the right to leave the planet. He means to stay only a short while to take advantage of its upset balance and then plans to leave, with another B-grade rainbow feather set to take over as leader.",
+            "description": "A talkative B-grade bird on the hunting-ground planet. Having killed the forest fae, he has earned the right to leave the planet. He means to stay only a short while to take advantage of its upset balance and then plans to leave, with another B-grade rainbow feather set to take over as leader.",
             "id": "rainbow-feather-sovereign",
             "name": "The rainbow feather sovereign",
             "reveal": {
@@ -1959,29 +1950,11 @@
             "role": "supporting"
           },
           {
-            "description": "Someone Jake trusts, named as one of the very few who know the full truth of his ability to pass records into a creature through a prepared catalyst, alongside Villy and Duskleaf.",
-            "id": "mira",
-            "name": "Mira",
-            "reveal": {
-              "chapter": 3
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A high elf who lives in a tower built on Jake's land, first seen here receiving a B-grade delegate from the Altmar Empire. She spent fifty years in Nevermore with an Altmar party, works as a healer and alchemist who specializes in formations, and is guided by an avatar of her patron Duskleaf, whose chosen she is. Formerly Jake's slave, she now calls him Lord Thane, and Jake feels protective of her and proud of how far she has come.",
             "id": "mira-chosen-of-duskleaf",
             "name": "Mira",
             "reveal": {
               "chapter": 63
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "The great primordial tree whose presence lies close to Jake's temporary residence in the Pantheon of Life. Merely seeing her is enough to frighten the warp snatcher Jake brought home.",
-            "id": "yggdrasil",
-            "name": "Yggdrasil",
-            "reveal": {
-              "chapter": 3
             },
             "role": "supporting"
           },
@@ -2034,7 +2007,7 @@
             "role": "minor"
           },
           {
-            "description": "A void god covered in countless eyes who arrives during the ambush in the void after a bead Jake filled with energy and pushed out through the barrier cracks under the masked woman's seal, revealing an eye tied to Oris. He breaks the formation holding Jake's vessel, ignores the masked gods' pleading, and corners them, acting as though he owed Jake a favor. He speaks in cryptic fragments, and Jake's bloodline lets him endure the god's aura better than his companions can.",
+            "description": "A void god covered in countless eyes who arrives during the ambush in the void. He speaks in cryptic fragments, and Jake's bloodline lets him endure the god's aura better than his companions can.",
             "id": "many-eyed-void-god",
             "name": "The many-eyed void god",
             "reveal": {
@@ -2043,7 +2016,7 @@
             "role": "supporting"
           },
           {
-            "description": "One of a group of masked gods who trap Jake's vessel inside a formation in the void. Stronger than a god queen, she demands that Jake alone be handed over and promises the others will live, saying she wants his harbinger abilities and his at least partly willing cooperation. She knows the Sword Saint is blessed by the primordial of time, and the Sword Saint and the Golden Forest King both judge her promise to be a lie.",
+            "description": "One of a group of masked gods who trap Jake's vessel inside a formation in the void. Stronger than a god queen, she wants his harbinger abilities and his at least partly willing cooperation.",
             "id": "masked-woman",
             "name": "The masked woman",
             "reveal": {
@@ -2059,15 +2032,6 @@
               "chapter": 61
             },
             "role": "minor"
-          },
-          {
-            "description": "Jake's assistant on Earth, whom Jake expects would object if the warp snatcher ended up with a bad name.",
-            "id": "miranda",
-            "name": "Miranda",
-            "reveal": {
-              "chapter": 4
-            },
-            "role": "supporting"
           },
           {
             "description": "Jake's assistant and representative on Earth, who runs its affairs, including border control. Costs go on the Order's tab, but she keeps Earth separate from the Order, and her policy bans only the Holy Church. Arnold's assistant Nana comes to her asking whether the moon can be had for Arnold's crowded factory.",
@@ -2106,15 +2070,6 @@
             "role": "minor"
           },
           {
-            "description": "A creature Jake once helped evolve, using a meteorite the system had given him. Jake cites Sandy as an earlier example of his ability to pass records into a creature through a catalyst.",
-            "id": "sandy",
-            "name": "Sandy",
-            "reveal": {
-              "chapter": 3
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Sandy, identified as the Chosen of the Boundless Hydra. Having been hurt by the B-grade ghost vine on Earth's moon, Sandy holds the strongest grievance against it and agrees to let Arnold act in its place in the effort to clear the moon.",
             "id": "sandy-hydra-chosen",
             "name": "Sandy",
@@ -2133,7 +2088,7 @@
             "role": "minor"
           },
           {
-            "description": "A level 310 Earth officer serving under Miranda, formerly a knight commander and once a slave. He can teleport short distances, raise energy shields, and identify blessings. He leads the arrest of a fleeing city lord whose group is tied to an unknown god, pretends to accept the lord's offer of a better master in a failed attempt to learn the patron's name, and uses a token to summon a malefic dragonkin when two Bristleboars ambush his officers.",
+            "description": "A level 310 Earth officer serving under Miranda, formerly a knight commander and once a slave. He can teleport short distances, raise energy shields, and identify blessings.",
             "id": "former-knight-commander",
             "name": "The former knight commander",
             "reveal": {
@@ -2142,7 +2097,7 @@
             "role": "minor"
           },
           {
-            "description": "A B-grade jade scale crimson-eyes snake with a greater blessing of the Malefic Viper. Sent by Miranda, she secretly poisons a B-grade Bristleboar Warchief with bites it never notices, killing it during an ambush on Earth's officers, then apologizes for keeping the plan to lure out the real culprit hidden. When a malefic dragonkin flirts with her, she throws him far away twice.",
+            "description": "A B-grade jade scale crimson-eyes snake with a greater blessing of the Malefic Viper.",
             "id": "scarlet",
             "name": "Scarlet",
             "reveal": {
@@ -2160,7 +2115,7 @@
             "role": "minor"
           },
           {
-            "description": "Jake's brother, a judge of the Court of Shadows and heir to the legacy of the late god Ten Lucas. His soul space, the dark heavens, keeps growing and has to be fed with further progress. Newly at class level 320 with a new mythical skill, he leads four assassins on a contract and kills a low-tier B-grade monster alone in under four minutes by dragging it into the shadow realm, which leaves him exhausted.",
+            "description": "Jake's brother, a judge of the Court of Shadows and heir to the legacy of the late god Ten Lucas. His soul space, the dark heavens, keeps growing and has to be fed with further progress.",
             "id": "caleb",
             "name": "Caleb",
             "reveal": {
@@ -2183,15 +2138,6 @@
             "name": "Lyra",
             "reveal": {
               "chapter": 29
-            },
-            "role": "minor"
-          },
-          {
-            "description": "A creature whose evolution Jake once helped bring about, and whom he regards as family. While explaining the upcoming ritual, he points to her case as a messy one and says he hopes for a result closer to Sandy's.",
-            "id": "vesperia-early",
-            "name": "Vesperia",
-            "reveal": {
-              "chapter": 18
             },
             "role": "minor"
           },
@@ -2268,7 +2214,7 @@
             "role": "minor"
           },
           {
-            "description": "A woman who looks like a high elf, dining on the 200th floor of a trade tower on a planet nominally under the Golden Road Emporium. Unimpressed by the meal, she stakes the entire tower in a bet with the waiter over whether the chef's special will impress her, then declares that it has failed, gives her name, and wipes out the tower, its occupants and the restaurant with light, leaving a rectangular hole in a city of about 100 million.",
+            "description": "A woman who looks like a high elf, dining on the 200th floor of a trade tower on a planet nominally under the Golden Road Emporium.",
             "id": "tower-destroying-woman",
             "name": "The tower-destroying woman",
             "reveal": {
