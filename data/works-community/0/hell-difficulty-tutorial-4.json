@@ -905,6 +905,434 @@
         "work": "hell-difficulty-tutorial-6"
       }
     },
+    "hell-difficulty-tutorial-7-a-litrpg-adventure": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "No Name"
+            ],
+            "description": "The Hell-difficulty narrator of the series, a leader of Group 4. When his friend Tess is found infected by a mimic, he accepts Lissandra's price for saving her: he must win every event of the second tournament against the best of the other rounds. He trains by loosening a seal on his champion's heart and dying over and over, and he hides his self-doubt behind a confident front. He goes by No Name in public.",
+            "id": "nathaniel-gwyn",
+            "name": "Nathaniel Gwyn",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A powerful being who is not part of Group 4. When Tess is found carrying a mimic, she offers to save her even though doing so defies what the narration calls the mimic absolute, on the condition that Nathaniel wins every event of the second tournament. Nathaniel agrees at once and privately vows that he will beat her one day. She travels with Miwa.",
+            "id": "lissandra",
+            "name": "Lissandra",
+            "reveal": {
+              "chapter": 0
+            }
+          },
+          {
+            "description": "A Group 4 member who has been infected by a mimic. Her condition sets the whole tournament in motion, since Lissandra's offer to save her depends on Nathaniel winning every event. She is absent from the competition, and Nathaniel blames himself for not noticing the infection sooner.",
+            "id": "tess",
+            "name": "Tess",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A white-haired Lynthari who travels with Lissandra and is counted among the Beyond participants. She calls Nathaniel Feral One and says she obeys someone she refers to as the cockroach, since she depends on that person to survive. She tells him that getting out of the tutorial would be close to impossible for her and her patron. When he asks whether she knew of Tess's infection, she gives no answer.",
+            "id": "miwa",
+            "name": "Miwa",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Kim Min-Jae"
+            ],
+            "description": "A Group 4 member and occasional viewpoint character. He watches Nathaniel with a mix of admiration and possible resentment, and his subclass has just risen from Initiate of Envy to Adept of Envy. He is present when Lissandra sets her terms for saving Tess.",
+            "id": "min-jae",
+            "name": "Min-Jae",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An outgoing Easy-difficulty ally who has reached the thirteenth and last floor of his tutorial, where his group waited to meet Nathaniel. Nathaniel promises to craft him an arcane item strong enough to make him the most powerful person on Earth.",
+            "id": "chandler",
+            "name": "Chandler",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Group 4 member whom Chandler praises on his arrival. Nathaniel asks her and Izzy to help the rest of the group understand why he will seem cold while he suppresses his emotions with Focus.",
+            "id": "lily",
+            "name": "Lily",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Group 4 member whom Nathaniel names, along with Maya, to take over Tess's usual job of dealing with the other groups while Tess is absent.",
+            "id": "sophie",
+            "name": "Sophie",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Group 4 member. With Tess gone, Nathaniel picks her and Sophie as the people who will speak for the group to the other attendees.",
+            "id": "maya",
+            "name": "Maya",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Group 4 member. Nathaniel asks her and Lily to explain to the others why he will act cold, since he plans to suppress his emotions with Focus during the tournament.",
+            "id": "izzy",
+            "name": "Izzy",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of a pair of twins in Group 4. He and his brother Aaron handle the group's mental connection and link Chandler into it when he arrives.",
+            "id": "dennis",
+            "name": "Dennis",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of a pair of twins in Group 4. Together with his brother Dennis he manages the group's mental link and brings Chandler into it.",
+            "id": "aaron",
+            "name": "Aaron",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The head of a guild that cooperates with Group 4. Nathaniel sets up a secondary mental link so that he and his guild can stay in contact with the group.",
+            "id": "gareth",
+            "name": "Gareth",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A quiet fighter from Nathaniel's round who wears his hair in a ponytail and carries a half-broken Aeon sword whose power has grown since the first tournament. Group 4 counts him among the strongest attendees on their side as the Clash of Rounds begins.",
+            "id": "savant",
+            "name": "Savant",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An assassin-type attendee from Nathaniel's round who waits perched in a tree as the fortress battle of the Clash of Rounds gets underway.",
+            "id": "tacita",
+            "name": "Tacita",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An attendee from Nathaniel's round. While Nathaniel was away, Lily killed a number of people, and Samuel was one of them five times over. Nathaniel responds by declaring that he and Lily will play the bad cops toward the other groups.",
+            "id": "samuel",
+            "name": "Samuel",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The king of the sixth round, which faces Nathaniel's round in the Clash of Rounds. He fights with a spear, has a crystal eye, and can regenerate, turn invisible and use poison. Nathaniel takes over and disrupts his skills, has to burn the poison out of a wounded leg, and then destroys the king's body for the kill bonus.",
+            "id": "sixth-round-king",
+            "name": "Sixth-round king",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Nathaniel's older sister, black-haired with one eye lighter than the other. She won her own round's tournament and arrives by growing a full copy of herself from a finger she threw ahead. She greets Nathaniel with a hug. Lily remembers her from the first tournament, where Victoria tore her apart.",
+            "id": "victoria-gwyn",
+            "name": "Victoria Gwyn",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of the other tournament winners Nathaniel describes while planning with Victoria. His body resists mana and he has a skill that pulls opponents toward him.",
+            "id": "jean",
+            "name": "Jean",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A red-haired tournament winner whom Nathaniel briefs his allies about. He fights at close range and carries tattoos that disrupt mana, and his wife supports him with a bow and primordial lightning. Nathaniel counts him among the rival winners his side may meet once the winning rounds share a map.",
+            "id": "derek",
+            "name": "Derek",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An attendee from the seventh round who appears alongside Luna.",
+            "id": "leticia",
+            "name": "Leticia",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Leticia's companion, who comes from the seventh round with her.",
+            "id": "luna",
+            "name": "Luna",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A figure who lives inside Nathaniel's mind space and acts as his mentor in kinetic energy. Nathaniel trains with him there and manages to destroy a pyramid in that space using kinetic force.",
+            "id": "whitey",
+            "name": "Whitey",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Derek Kelly's wife, an archer who draws a bowstring of mana and looses arrows of primordial lightning. She stands with Derek in the eighth round's throne room when Nathaniel drops in and charges them.",
+            "id": "noelle",
+            "name": "Noelle",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The king of the tenth round, a tall, slim Korean man whose armor is built from mana batteries and inscriptions. He shows up with a young girl who serves him and an older man while the allied kings, who have prepared counters to Nathaniel's abilities, close in on him.",
+            "id": "tenth-round-king",
+            "name": "Tenth-round king",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A silver-haired woman with keen senses whose name is not given. After the first event she supplies the surviving tournament kings with technique samples in exchange for their cooperation against Nathaniel and Victoria.",
+            "id": "silver-haired-woman",
+            "name": "Silver-haired woman",
+            "reveal": {
+              "chapter": 13
+            }
+          },
+          {
+            "description": "The ninth round's tournament winner, a Chinese attendee who uses an alias. At the meeting of kings she stands behind a chair occupied by a weaker girl and watches the proceedings calmly and with calculation.",
+            "id": "yama",
+            "name": "Yama",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Czech king of the second round, red-haired and clad in upgraded armor in the Lumoran style. In battle she relies on a sticky, blood-red corrosive skill. She attends the round-table meeting of the ten kings.",
+            "id": "clara-novak",
+            "name": "Clara Novak",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Russian king of the third round, only eleven years old. He fights with void energy and attends the gathering of all ten tournament kings.",
+            "id": "maxim-sarov",
+            "name": "Maxim Sarov",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Victoria's right hand, a short beyonder of around twenty-five who wears a choker and enchanted items on her wrists and keeps her mana well hidden. She dresses in Earth shirts, the first one showing a grumpy cat with a coffee.",
+            "id": "gloria",
+            "name": "Gloria",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Nathaniel's disciple, a young half-demon who uses kinetic energy. He enters her in the unofficial Clash of the Disciples, a contest open only to Hell-difficulty attendees.",
+            "id": "vega",
+            "name": "Vega",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A demon boy who trains under Victoria. His hair is white, and each of his purple eyes has a white ring around the pupil. He took first place in the unofficial disciples' contest. He came into the world with no heart, which Nathaniel notes is a heavy handicap among demons. Vega insults him the first time they meet.",
+            "id": "veles",
+            "name": "Veles",
+            "reveal": {
+              "chapter": 28
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lily's disciple, from the planet Tereth. His father has recently become a champion and is in line to serve as shadow to the Grand Healer. Pallius insists that Nathaniel release Lily so she can become his shadow, and he and Vega trade insults. Lily says he has become pushier since his father's rise.",
+            "id": "pallius",
+            "name": "Pallius",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An absolute candidate whom Lissandra says she trained for years. Nathaniel first met her on the second floor, when her level was under 300. Lissandra informs him that Ruby's avatar, with its level hidden, will be his opponent in the Chronicle of the Past event.",
+            "id": "ruby",
+            "name": "Ruby",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Ruby"
+            ],
+            "description": "A red-haired, yellow-eyed presence who speaks through Ruby's avatar after Nathaniel's fight with it. She asks to be called Ruby but says the Ruby he knew is dead. She says Lissandra was once her master, fears Envy, and hates the ruler of pride. Because of a promise made to Nathaniel's duplicate, she claims to be shielding Vega from Envy and says she already killed one of Envy's vessels sent after the girl. She warns that another vessel watches Earth from the Moon.",
+            "id": "ruler-of-greed",
+            "name": "Ruler of greed",
+            "reveal": {
+              "chapter": 34
+            }
+          },
+          {
+            "aliases": [
+              "Whitey"
+            ],
+            "description": "The demon who has lived in Nathaniel's mind space as Whitey, red-eyed and white-haired, with a crippled heart that forces him to move by kinetic energy. During a last shared trip in that space he finally gives his name and then pushes Nathaniel out, which Nathaniel takes as a farewell. Knowing Leoran plans to fade after the tournament, Nathaniel asks him to teach kinetic energy through his own body in the labyrinth event, and his hair turns white and his eyes red.",
+            "id": "leoran",
+            "name": "Leoran",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Tess's companion, who stays behind with her when she cannot join the tournament. He can grow into an adult form with small antlers and speaks in short phrases. Tess asks him to kill her if the mimic inside her ever takes control, and he agrees to help with her plan.",
+            "id": "biscuit",
+            "name": "Biscuit",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A blonde professor at the Academy on the eighth floor and Nathaniel's direct superior in his assistant professor role. He has violet eyes with golden rings, the same trait Nathaniel carries. He scolds Nathaniel in private, has a servant carry off his belongings, and is charming in public.",
+            "id": "lead-professor",
+            "name": "Lead professor",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A noble human boy of about fifteen and one of the two problem students the lead professor hands to Nathaniel. A red-haired bodyguard accompanies him. At their first meeting he walks out in disdain, and Nathaniel insults him for it.",
+            "id": "boy-student",
+            "name": "Boy student",
+            "reveal": {
+              "chapter": 53
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A six-armed Thilarion girl of about fifteen, the second of the two problem students the lead professor hands to Nathaniel. She is amused when the boy student backs down from Nathaniel's dare. She says she is top of her class and rumored to be a champion candidate. After Nathaniel guides her mana through his own hand to teach a disruption wave, she cautions him that showing skill at that level will draw notice.",
+            "id": "thilarion-girl-student",
+            "name": "Thilarion girl student",
+            "reveal": {
+              "chapter": 53
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman in professor's robes and a tall pointed hat with a small owl on her shoulder. She trails Nathaniel silently across the Academy grounds for a long stretch without explaining herself.",
+            "id": "pointed-hat-professor",
+            "name": "Pointed-hat professor",
+            "reveal": {
+              "chapter": 55
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A six-armed Thilarion girl, one of the two problem students the lead professor assigned to Nathaniel. She is top of her class, rumored to be a champion candidate, and warned him that his skill level would draw attention. She teases him, is due for a sensory-deprivation lesson with him, and introduces a shy three-armed classmate. Nathaniel lists her among his suspects in the warhead theft.",
+            "id": "ari",
+            "name": "Ari",
+            "reveal": {
+              "chapter": 56
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A three-armed Thilarion boy with brown hair and orange eyes, kind, shy and clever. Ari introduces him to Nathaniel, and he glances at Nathaniel's concealed mana hearts.",
+            "id": "three-armed-thilarion-student",
+            "name": "Three-armed Thilarion student",
+            "reveal": {
+              "chapter": 56
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A ten-year-old human girl close to level 350 who is due to transfer into Izzy's class. The professors appear to be afraid of her, and Nathaniel considers her a possible ruler candidate.",
+            "id": "transfer-student",
+            "name": "Transfer student",
+            "reveal": {
+              "chapter": 57
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A visiting Solari champion and former student of the academy, pink-skinned and pink-haired with white freckles. On the seventh day he addresses the whole academy, describing a fight between champions as a breakdown of rules decided by consequences, where there is no real defense and only the smaller loss. Soon afterward he is found dead on academy grounds.",
+            "id": "solari-champion",
+            "name": "Solari champion",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0HSK6JMRK",
+            "type": "community"
+          }
+        ],
+        "work": "hell-difficulty-tutorial-7-a-litrpg-adventure"
+      }
+    },
     "hell-to-pay-ascend-online-book-3": {
       "characters": {
         "characters": [
