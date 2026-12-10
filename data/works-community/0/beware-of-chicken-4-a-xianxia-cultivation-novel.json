@@ -831,6 +831,686 @@
       }
     },
     "beware-of-chicken-6-a-xianxia-cultivation-novel": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Master Jin"
+            ],
+            "description": "A farmer-cultivator living in Faram, addressed by others as Master Jin, who narrates the chapters set at home. He is the master of the rooster Bi De and the grandson of the old master Shen Yu. As the book opens, several members of his circle are away on journeys, and he is renovating his house so it can hold its many residents and guests, with a dock and a gazebo planned.",
+            "id": "jin",
+            "name": "Jin",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Big D"
+            ],
+            "description": "A rooster spirit beast, a cultivator, and the disciple of the farmer Jin. With his companion Ri Zu and the hunter Yun Ren, he has left Faram for the Howling Fang Mountains to find out whether the Shrouded Mountain sect, home of the demonically corrupted Zhang Li, is tainted as a whole. Before setting out he trained in the north under Shen Yu. He is also known for writing a cultivation method for beginners.",
+            "id": "bi-de",
+            "name": "Bi De",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The human form Bi De takes to enter the Shrouded Mountain sect: a tall man with red hair and green eyes, made without the use of lightning. Under this name he goes through the sect's initiation as an ordinary aspirant and beats a proctor in a bout without using any techniques. Under Shen Yu's plan, he is to learn how the sect works from the inside and look for demonic taint while Shen Yu watches from a distance.",
+            "id": "fa-bi-de",
+            "name": "Fa Bi De",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A rat spirit beast and healer who travels as Bi De's companion and acts like a sister to him. She now speaks plainly where she used to speak haltingly. She is one of the three young travellers leaving Faram with Shen Yu to investigate the Shrouded Mountain sect in the Howling Fang Mountains.",
+            "id": "ri-zu",
+            "name": "Ri Zu",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A hunter with fox-like features who records images, travelling with Bi De and Ri Zu toward the Shrouded Mountain sect. He is the nephew of a powerful fox spirit beast and closely resembles the foxwoman who goes with the group. Shen Yu also takes up recording with crystals on the trip.",
+            "id": "yun-ren",
+            "name": "Yun Ren",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An old master and the grandfather of the farmer Jin. He leads the journey toward the Shrouded Mountain sect and trained Bi De hard at the fox uncle's lair in the north before the group set out. He records the travellers with recording crystals and decides how the mission will be carried out.",
+            "id": "shen-yu",
+            "name": "Shen Yu",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A fox spirit beast who is Yun Ren's uncle. He has divided his chi in two, and his physical half travels with the group as a foxwoman, so the two are one person. Bi De, Ri Zu and Yun Ren trained at his lair in the north for part of the month before they headed for the Shrouded Mountain sect.",
+            "id": "the-fox-uncle",
+            "name": "The Fox Uncle",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A tanned young woman from Jin's circle in Faram, now away on the road with the party that is trying to bring the province's sects together. She is one of the household members whose absence is felt back home as the book opens.",
+            "id": "tigu",
+            "name": "Tigu",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Heir to the Misty Lake sect, travelling with the party that hopes to draw the sects of the Azure Hills into one cause. She is among the friends of Jin's household who are away on journeys as the book begins.",
+            "id": "xianghua",
+            "name": "Xianghua",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young woman leading a plan to bring the cultivators of the Azure Hills together. Her party has just escorted a crystal carver home, and as they reach town to begin the plan, a brawl breaks out in a noodle shop. She knows that Bi De wrote a cultivation method for beginners and taught the masked boy called the torrent rider.",
+            "id": "the-unity-leader",
+            "name": "The Unity Leader",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Demon-Slaying Orchid",
+              "Blade of Grass",
+              "Little Orchid"
+            ],
+            "description": "The title given to the unity leader, the Verdant Blade sect leader's daughter and heir, whom the common people know as the demon-slaying orchid. After recovering her cultivation, she won over her own sect, helped break the Grass Sea City slaving ring, and called a conclave at the Dueling Peaks. There she faced down the Grand Ravine patriarch and gave every sect its ancestral memory crystal without asking anything in return. Once every sect had sworn to her compact, she was named Grand Marshal of the Azure Hills. She turned down a proposal that she marry the patriarch's heir.",
+            "id": "the-grand-marshal",
+            "name": "The Grand Marshal",
+            "reveal": {
+              "chapter": 62
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The head of the Verdant Blade sect and father of the young woman leading the plan to unite the Azure Hills. When she comes home after two years away, he and his elders learn that their line descends from an opera troupe and that she holds ancestral memories drawn from crystals. She proposes sharing that knowledge with every sect, and although Elder Ye strongly opposes it, her father sides with her and privately makes up his mind to agree, while seeing her now as ambitious on her own account.",
+            "id": "verdant-blade-sect-leader",
+            "name": "Verdant Blade Sect Leader",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of Tigu's travelling party. At a tavern, when Tigu announces her baby brother's hundredth day and urges everyone to back her choice of name, Yin pushes a rival name, and the room splits between them.",
+            "id": "yin",
+            "name": "Yin",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A boy in the unity party, known as the torrent rider, who wears a chicken mask. Bi De taught him in the past.",
+            "id": "torrent-rider",
+            "name": "Torrent Rider",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A shaggy dog who travels with the Torrent Rider in Tigu's group. Near Grass Sea City he goes along when Tigu, Yin and the Torrent Rider set out to find a villager's family that has failed to come home.",
+            "id": "shaggy-two",
+            "name": "Shaggy Two",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A member of the unity party who travels together with his close companion Loud Boy. He helps escort the monkey Hua Tan back to Crystal Hill.",
+            "id": "rags",
+            "name": "Rags",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Zhang Wei"
+            ],
+            "description": "A member of the unity party, whose given name is Zhang Wei. He travels with his close companion Rags and helps escort the monkey Hua Tan home to Crystal Hill.",
+            "id": "loud-boy",
+            "name": "Loud Boy",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A quiet monkey whom the unity party escorts back to Crystal Hill, a hidden vault filled with crystals. After the clan's elder views an ancestral crystal and raises more than a hundred of his kin into full spirit beasts, the monkey clan promises its mountain and its wealth to the unity cause.",
+            "id": "hua-tan",
+            "name": "Hua Tan",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Handsome Man"
+            ],
+            "description": "A member of the Hermetic Iron sect who travels east with Tigu's group after they leave the Misty Lake sect. His companions call him the handsome man. He is part of the party that is visiting sects to build support for uniting the Azure Hills.",
+            "id": "hermetic-iron-disciple",
+            "name": "Hermetic Iron Disciple",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Handsome Man"
+            ],
+            "description": "The Hermetic Iron sect member his companions call the handsome man, who is the son and heir of his sect's sectmaster. Travelling with Tigu's group, he spotted his own ancestor's mark on stonework at the Verdant Blade sect. When word goes out that a conclave will be held at the Dueling Peaks, he expects his father to support it and describes his sect as isolated.",
+            "id": "hermetic-iron-young-master",
+            "name": "Hermetic Iron Young Master",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The big, quick-tempered master of the Hermetic Iron sect and father of the young man Tigu's companions call the handsome man. In Grass Sea City he and his wife are drawn into a noble's parlor with talk of a spirit iron vein. When raiders break in, the couple fight them, and he finds that one of the intruders is his own son.",
+            "id": "hermetic-iron-sectmaster",
+            "name": "Hermetic Iron Sectmaster",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A powerful blacksmith married to the Hermetic Iron sectmaster and mother of the young man known as the handsome man. Lured with her husband to a noble's parlor in Grass Sea City on the promise of a spirit iron vein, she fights the intruders who burst in and discovers that their son is among them.",
+            "id": "hermetic-iron-sectmasters-wife",
+            "name": "Hermetic Iron Sectmaster's Wife",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The earth spirit beneath Faram, marked with golden cracks, who joins all her people through threads of gold. She watches over Jin's household, sees the unity leader settle a dispute without violence, and wishes Bi De's group well as they pass beyond her awareness. Long ago she and another figure raised dragon veins to fight the Azure Emperor, and that is why the Azure Hills are rich in them.",
+            "id": "tianlan",
+            "name": "Tianlan",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of Jin's household in Faram, seen holding the household's baby while plans are made for the infant's first foods.",
+            "id": "meiling",
+            "name": "Meiling",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of Jin's household in Faram, noted for her purple eyes.",
+            "id": "meimei",
+            "name": "Meimei",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of Jin's household in Faram, one of the many residents of the home Jin is enlarging as the book opens.",
+            "id": "chun-ke",
+            "name": "Chun Ke",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman whom Xianghua, on becoming sect master of the Misty Lake sect and breaking with her birth mother, names together with another man as the foster parents she regards as her true ones.",
+            "id": "hu-li",
+            "name": "Hu Li",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A dragon in Jin's household who likes pranks and is studying fluid dynamics. During the first trial of the household's new indoor toilet, a prank by the dragon makes it back up. The next attempt succeeds.",
+            "id": "wa-shi",
+            "name": "Wa Shi",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young inventor who lives with Jin's household. Together with Miantiao, a scarred snake, he helps Jin build and test a prototype indoor toilet, one of several projects meant to make the house big enough and comfortable enough for everyone who stays there.",
+            "id": "bowu",
+            "name": "Bowu",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A villager of Hongyaowu who, together with Lin Bao and Hong Meiling, wrote a formation scroll that pulls demonic chi out of a body. The Cloudy Sword elders judge it an important weapon against demons, and as a result Hong Xian, Lin Bao and Hong Meiling are named honored allies of the Cloudy Sword sect.",
+            "id": "hong-xian",
+            "name": "Hong Xian",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A senior disciple of the Cloudy Sword sect who escorted Shen Yu to his grandson and then went home to report. He brought the elders word that the grandson considers the old grievance settled, and he delivered a formation scroll from Hongyaowu that draws out demonic chi. He offers to guard Hongyaowu himself for twenty years. He also runs an organization called the Plum Blossom's Shadow, which is rebuilding mail and census work in Verdant Hill.",
+            "id": "cloudy-sword-senior-disciple",
+            "name": "Cloudy Sword Senior Disciple",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The mortal Lord Magistrate of Verdant Hill, a teacher to Jin, who leads the ceremony at Hongyaowu where Jin's infant son is given his name.",
+            "id": "lord-magistrate",
+            "name": "Lord Magistrate of Verdant Hill",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The wife of the Lord Magistrate of Verdant Hill. She attends, together with her husband, the party Jin holds to celebrate his enlarged house and the new fields of a nearby village.",
+            "id": "lady-wu",
+            "name": "Lady Wu",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An auditor holding imperial office. He is one of the many parties asking the Plum Blossom's Shadow about the hidden master who was seen at the Dueling Peaks, and he is looking into the Lord Director of Spiritual Ascension Affairs there. The network's Master Scribe tells his people to stay courteous with him, keep watch, and call on him if an emergency arises.",
+            "id": "imperial-auditor",
+            "name": "The Imperial Auditor",
+            "reveal": {
+              "chapter": 37
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A mortal official in Grass Sea City investigating a slaving ring that takes captives from the countryside and reaches up to Director Li Dai. He is injured, with one arm in a sling and only about twenty men under him, and is assisted by Sergeant Han and a young mistress of the Whitewater sect who rescued him. He is formal and composed, and both Tigu and Yin feel they have met him before.",
+            "id": "special-inspector",
+            "name": "The Special Inspector",
+            "reveal": {
+              "chapter": 41
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The head examiner of the Shrouded Mountain sect, devoted to the sect and proud of it. He runs its initiation day at a time when rumors say the sect has been shamed and demonic influence uncovered, and he picks out three candidates who seem unusually calm: a red-haired man, a small freckled woman and a scarfed man with monkey-like features.",
+            "id": "tzu-hui",
+            "name": "Tzu Hui",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An abusive examiner at the Shrouded Mountain sect's initiation who leaves a young aspirant's body broken. After Ri Zu openly heals the boy, he offers to go easy on her if she abandons him, and then fights her. She slips his attacks, poisons him with a needle until he is paralyzed, looks him over, and lets him live while listing the flaws in his body. The head examiner, Tzu Hui, allows her conduct this one time and later treats the examiner's injuries.",
+            "id": "shi-ji-peng",
+            "name": "Shi Ji Peng",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A cheerful, heavyset aspirant whom Bi De's group befriends after they pass the Shrouded Mountain sect's mist trial. On placement day he tries for a place in the sect's artifact pavilion.",
+            "id": "fat-han",
+            "name": "Fat Han",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An aspirant who becomes friends with Ri Zu and Yun Ren after the Shrouded Mountain sect's mist trial. On placement day she tries out for the sect's lightning squadrons.",
+            "id": "liao-yuxiang",
+            "name": "Liao Yuxiang",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An outrider of the Shrouded Mountain sect, brought back gravely wounded after his squadron fought a King Tundra Wolf. He is the worst hurt of the four casualties carried in by lightning transport, and his care is given to Ri Zu at the medical pavilion.",
+            "id": "wounded-outrider",
+            "name": "The Wounded Outrider",
+            "reveal": {
+              "chapter": 49
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The master who heads the Shrouded Mountain sect's medical pavilion. He sets the exam that new disciples must pass to join it, and Ri Zu takes that exam on placement day.",
+            "id": "master-li-shu",
+            "name": "Master Li Shu",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An elder of the Shrouded Mountain sect who notices Fa Bi De's profound-realm strength during initiation. He skips the usual path and places Bi De directly in the inner sect, in the heavenly retribution division.",
+            "id": "elder-chongyun",
+            "name": "Elder Chongyun",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An elderly mortal servant at Bi De's residence in the Shrouded Mountain sect who is devoted to him. Bi De also uses him to get his moon-charged herbs into the meals of the sect's mortal servants.",
+            "id": "old-ling",
+            "name": "Old Ling",
+            "reveal": {
+              "chapter": 47
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The golden-haired, blue-eyed young master of the Shrouded Mountain sect. He comes out of seclusion for the sect's tournament, arriving on a bolt of lightning with two retainers. He mocks the gathered disciples, and the testing stone puts him at the second stage of the spiritual realm. He declares himself the teacher of every junior in the sect.",
+            "id": "zhang-sheng",
+            "name": "Zhang Sheng",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A huge man who is one of the two retainers of Zhang Sheng, the Shrouded Mountain sect's young master. He arrives at the opening of the sect's tournament alongside Zhang Sheng when the young master descends on a bolt of lightning.",
+            "id": "xie-xiaoqing",
+            "name": "Xie Xiaoqing",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A hunter of the Shrouded Mountain sect from generations ago. After a fox told her the sect had stolen its mountain, she found a crystal recording the truth about the founding and hid a copy. The head inquisitor drugged and tortured her to erase what she knew, and he admitted the Inquisition exists to keep the secret. She escaped, recovered her sword Summer's Sky, went over to the foxes, and fought her old sect. She was the seventh wielder of the sword Yun Ren now carries.",
+            "id": "zhang-wen",
+            "name": "Zhang Wen",
+            "reveal": {
+              "chapter": 66
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The great earth spirit of the Howling Fang Mountains, called the Aurora of the North. A young gardener's daily offering of chi, given without asking anything back, draws her into forming a body. She senses a fragment of the Azure Hills in his power, her sibling-disciple, and when she tries to take it, it pushes back. She means to teach the gardener and then erase his memory of her, and she is startled to find that his soul is a chicken's.",
+            "id": "jiguang",
+            "name": "Jiguang",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An inner disciple of the Shrouded Mountain sect at the third stage of the profound realm, once a rising star until the head of the inner disciples beat him with fire arts. With three other men he smashes Bi De's gate and demands herb work from him. When Bi De overpowers the group using only his legs, Luofa fires a lightning blast meant to kill at Bi De's back, which Bi De stops with a lunar shield before knocking him senseless with a single kick.",
+            "id": "luofa",
+            "name": "Luofa",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The patriarch of the Grand Ravine sect, who has come out of closed-door cultivation. He is around three hundred years old and looks about sixty. He claims to have reached the spiritual realm and says his heir has reached the profound realm. Declaring that the earth has spoken, he gathers the clans and leads about four hundred tribal cultivators toward the Dueling Peaks.",
+            "id": "grand-ravine-patriarch",
+            "name": "Grand Ravine Patriarch",
+            "reveal": {
+              "chapter": 55
+            }
+          },
+          {
+            "description": "A young operator of the Dueling Peaks whom the cultivator elders treat as family. Because the mountain's ancient systems have been misbehaving, the cultivators have made Bao Wen director of its reconstruction. When the sects gather, Bao Wen performs a dance that reshapes the arena into a hall of thrones for the meeting.",
+            "id": "bao-wen",
+            "name": "Bao Wen",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The figure who formally opens the conclave of the Azure Hills sects at the Dueling Peaks and places its records under seal before the unity leader rises to speak.",
+            "id": "bai-huizong",
+            "name": "Bai Huizong",
+            "reveal": {
+              "chapter": 59
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An elder of the Shrouded Mountain sect, surnamed Zhang, who is posted in a village and eats spirit-grade rice. When he hears the news from Grass Sea City, he notices the name of Tigu, who once had a run-in with Zhang Li. He orders her followed but not approached and expects a conclave of the province's sects within a month. He has sudden fits of rage that pass quickly, and he suspects something outside himself is stoking them.",
+            "id": "elder-zhang",
+            "name": "Elder Zhang",
+            "reveal": {
+              "chapter": 45
+            }
+          },
+          {
+            "description": "A scarred snake who lives in Jin's household. Alongside the young inventor Bowu, he helps Jin put together a prototype indoor toilet as part of the work to enlarge the house.",
+            "id": "miantiao",
+            "name": "Miantiao",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The calm elder serving as acting sect master of the Misty Lake sect, a post he took after the previous sect master was deposed. Under him the sect has tried and failed to copy Bowu's steam furnaces. When Xianghua comes home and claims the sect master's seat, he gives way to her.",
+            "id": "elder-bing-wen",
+            "name": "Elder Bing Wen",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The queen of a bee swarm that turns up at the naming ceremony for Jin's son, bringing gifts for the baby. She had earlier been caught at the bathhouse window.",
+            "id": "vajra",
+            "name": "Vajra",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The majordomo of Jin's household, whom the bee queen Vajra thinks of as the pink servant. She is present at the naming ceremony for Jin's son.",
+            "id": "pipa",
+            "name": "Pipa",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A villager of Hongyaowu who, with Hong Xian and Hong Meiling, wrote the formation scroll that draws demonic chi out of the body. Because of that scroll, the Cloudy Sword sect names him one of its honored allies.",
+            "id": "lin-bao",
+            "name": "Lin Bao",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Head of the Shrouded Mountain sect's inner disciples and a kinsman of the demon Zhang Li. Wary of the newcomer Fa Bi De, he keeps him tied down with gardening and repair chores, and he is annoyed when the inner disciples warm to Bi De's morning song.",
+            "id": "zhang-zhang",
+            "name": "Zhang Zhang",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A monkey-faced young man who lends a hand with the building work in Faram while Jin expands his house to make room for its many residents and visitors.",
+            "id": "the-builder-apprentice",
+            "name": "The Builder Apprentice",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A dark-haired young woman who calls herself a successor of the poison arts. She serves a Shrouded Mountain elder from outside the province who intends to slip into the Azure Hills slowly and quietly. She is seeking revenge for someone's death and is secretly working curses on the elder she serves.",
+            "id": "poison-arts-woman",
+            "name": "The Poison-Arts Woman",
+            "reveal": {
+              "chapter": 22
+            }
+          },
+          {
+            "description": "An elder of the Shrouded Mountain sect whose team is out in the far north hunting something that, according to gossip among the inner disciples, is not foxes. The team is said to be making for Shatterfrost Peak.",
+            "id": "the-northern-expedition-elder",
+            "name": "The Northern Expedition Elder",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An inner disciple of the Shrouded Mountain sect from the Zhang family, a cousin of its leading line. After Bi De turned down her advances at a party and walked her home, she kept him at arm's length, but she looks on in awe as he beats Luofa and three others.",
+            "id": "zhang-feng-feng",
+            "name": "Zhang Feng Feng",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Lady Mist"
+            ],
+            "description": "An inquisitor of the Shrouded Mountain sect who teaches Yun Ren how the Inquisition works. She treats him kindly and agrees to look into his report that Fat Han's exam formation was sabotaged, though her scent and lingering touches make him uneasy.",
+            "id": "miss-mist",
+            "name": "Miss Mist",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A scruffy man found caged in a slavers' camp along with a missing family, carrying a staff. Once Tigu and Yin break the camp, he turns out to be a sergeant who has spent weeks undercover as second to a special inspector looking into the ring.",
+            "id": "sergeant-han",
+            "name": "Sergeant Han",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The boss of North Underbridge in Grass Sea City. He fears that nobles will strike back at his people, but after the unity leader promises them protection and clasps his forearm as an equal, he lets his men be deputized to guard prisoners.",
+            "id": "tan-hui",
+            "name": "Tan Hui",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The leader of the Shrouded Mountain sect's Inquisition. He goes over the reports his agents bring him and finds nothing amiss in the herbs grown by Fa Bi De. Lady Mist tells him that tests on the new recruit Yun Ren show faint traces of fox blood and of the Zhang clan's lightning chi, and the Inquisition resolves to explain the Chou clan affair to Yun Ren and draw him further into its ranks.",
+            "id": "the-head-inquisitor",
+            "name": "The Head Inquisitor",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young man with green hair, freckles and purple eyes who wakes inside the last base of a demonic sect in the far north just as the Shrouded Mountain sect begins its assault on it.",
+            "id": "the-purple-eyed-man",
+            "name": "The Purple-Eyed Man",
+            "reveal": {
+              "chapter": 68
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The head of the Shrouded Mountain sect, a golden-haired, blue-eyed man who watches the opening of the sect's tournament from the elders' box. A recovered memory crystal has already shown that he knows the truth about how the sect was founded, the secret the Inquisition exists to keep.",
+            "id": "shrouded-mountain-patriarch",
+            "name": "The Shrouded Mountain Patriarch",
+            "reveal": {
+              "chapter": 69
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A woman elder of the Shrouded Mountain sect who led its squadrons against the last stronghold of a demonic sect in the far north. The base proved to be a trap, her forces were scattered, and the man with burning purple eyes overcame her and carried her off as a captive. Shen Yu sends Bi De's party along her route toward the place she was last known to be.",
+            "id": "the-captured-northern-elder",
+            "name": "The Captured Northern Elder",
+            "reveal": {
+              "chapter": 84
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A woman of the Grand Ravine sect, the younger sister of one of its notable figures, who serves as the Grand Marshal's aide at the Dueling Peaks. The Grand Marshal sends her to find farmers who will let her help bring in their harvest.",
+            "id": "ulagan-sarnay",
+            "name": "Ulagan Sarnay",
+            "reveal": {
+              "chapter": 90
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A fox-spirit cultivator with fox ears and a golden tail who arrives at Hongyaowu as a courier. She carries a letter to Jin from Fa Bi De, Ri Zu, Yun Ren and Shen Yu, and she refers to Yun Ren as the heir of an honored uncle.",
+            "id": "su-yuan-lin",
+            "name": "Su Yuan Lin",
+            "reveal": {
+              "chapter": 98
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A cultivator from the Shrouded Mountain sect who fell to demonic corruption in earlier events. His case is the reason Bi De's group sets out for the Howling Fang Mountains: they mean to learn whether his whole sect is tainted or whether he was its only infiltrator.",
+            "id": "zhang-li",
+            "name": "Zhang Li",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0HN716NQ7",
+            "type": "community"
+          }
+        ],
+        "work": "beware-of-chicken-6-a-xianxia-cultivation-novel"
+      },
       "recaps": {
         "ending": "The Azure Hills are united under the Grand Marshal, the former Verdant Blade young mistress. At the start of winter she leaves the Dueling Peaks with Tigu and their companions to spend the solstice at Jin's home, while her father and the elders go into seclusion. The alliance fields Tigu's White Tigers and Yin's Blazing Swords, and the Crystal Hill monkeys have become its partners. The Grand Ravine patriarch wants to meet Jin. The Shrouded Mountain sect is in civil war after Yun Ren's illusion exposed how it was founded. Its patriarch has ruptured meridians, which Shen Yu expects to kill him, and its Inquisitors are bound in the arena. The fox clan has decided to wait instead of fighting for the mountain. Bi De, now at the second stage of the spiritual realm and Ri Zu's partner, is in the dark far north with Ri Zu, Yun Ren, Shen Yu, Fat Han, Liao Yuxiang, the outrider captain, two rescued Shrouded Mountain disciples and their fox allies. They are tracking the cult that makes artificial demons and holds a captured Shrouded Mountain elder. A different Shrouded Mountain elder, surnamed Zhang, has slipped away north toward the same region at the urging of a veiled woman whose master wants the sect's teleportation array. At home, Jin's farm is thriving under Cloudy Sword protection, but an Imperial Auditor in Verdant Hill is alarmed by what he has found, and Jin and his wife have gone north looking for the source of an acrid smell. The purple-eyed man, the fox claim to the mountain and the solstice reunion remain open.",
         "in_short": "For Shen Yu, Bi De and Ri Zu go into the Shrouded Mountain sect in human disguise with the fox-blooded Yun Ren to learn whether it harbors demons. Bi De rises in the inner sect, Ri Zu proves herself as a healer, and Yun Ren joins the secret Inquisition. They find no demons, only cruelty: the founder murdered his brother and betrayed the foxes, and the Inquisition exists to hide it. At the tournament Bi De reveals that he is a rooster, breaks into the spiritual realm, and beats the young master Zhang Sheng. Shen Yu holds an imperial trial, cripples the patriarch, and leaves as Yun Ren's illusion sets off a civil war. After a stay with the foxes, where Bi De and Ri Zu become a couple, the group heads north after a cult that makes artificial demons. Meanwhile the unity leader, Tigu, Xianghua and their friends win over the sects, break a slaving ring in Grass Sea City, and give out ancestral memory crystals at the Dueling Peaks. Every sect joins, and she becomes Grand Marshal of the Azure Hills. Jin's farm prospers. At the close, the Grand Marshal's group heads home for the solstice, Bi De's party is deep in the north with a Shrouded Mountain elder following, an Imperial Auditor is alarmed in Verdant Hill, and Jin and his wife search the snow for a strange smell.",
