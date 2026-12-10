@@ -1790,6 +1790,449 @@
         "work": "the-primal-hunter-15"
       }
     },
+    "the-primal-hunter-16-a-litrpg-adventure": {
+      "characters": {
+        "characters": [
+          {
+            "description": "The Chosen of the Malefic Viper, an archer and alchemist who has been fighting anonymously on a hunting-ground planet. He opens the book at class level 320, having just killed the Darkwood Chimera, and decides he is done hunting there. He takes a liking to a timid hoarding beast he meets on the planet, and when the outpost arrests him for trying to take it along, he relies on a token from the goddess Artemis that he had already activated.",
+            "id": "jake",
+            "name": "Jake",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Villy"
+            ],
+            "description": "Jake's patron primordial, usually called Villy. He silently watches Jake's conversations from afar without stepping in. He belongs to the very small circle that knows the whole truth of Jake's ability as a harbinger of primeval origins, which lets Jake shape a creature's evolution by passing records into it through a prepared catalyst.",
+            "id": "malefic-viper",
+            "name": "Malefic Viper",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A goddess of the hunt in the Pantheon of Life who teaches Jake archery. She appears at his temporary castle residence in Pantheon territory once he returns from the hunting ground, and explains that warp snatchers are sent away by their parents on reaching maturity and so belong to no particular world. The warp snatcher Jake brought along fears her because it can sense her power, though she judges that her aura poses it no danger.",
+            "id": "artemis-goddess-of-the-hunt",
+            "name": "Artemis",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An S-grade human who carries Artemis's divine blessing. She answers the token Jake activated when the outpost arrests him, and after the caretaker and onlookers kneel before her, she kneels to Jake and greets him as the Malefic Viper's chosen.",
+            "id": "hunting-director",
+            "name": "The hunting director",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A beastkin at peak S-grade who manages the hunting-ground outpost. The caretaker arrests Jake for trying to smuggle a native monster off the planet, then kneels when the hunting director arrives.",
+            "id": "outpost-caretaker",
+            "name": "The outpost caretaker",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A talkative B-grade bird on the hunting-ground planet. Having killed the forest fae, he has earned the right to leave the planet. He means to stay only a short while to take advantage of its upset balance and then plans to leave, with another B-grade rainbow feather set to take over as leader.",
+            "id": "rainbow-feather-sovereign",
+            "name": "The rainbow feather sovereign",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A unique life form and former enemy of Jake's whose true soul is held in Jake's mask, while his vessel body rests inside a miniature tree in Yggdrasil's realm. The two spent fifty years together in Nevermore, and Jake considers him unpleasant but trustworthy. Yggdrasil proposes ending their one-sided bond by turning the original mask into his independent true body and giving Jake a newly forged mirror mask in its place.",
+            "id": "fallen-king",
+            "name": "Fallen King",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Fallen King"
+            ],
+            "description": "The being formerly called the Fallen King, reawakened in Yggdrasil's domain. His earlier death was partly a deliberate plan to break his soul bond with Jake, which he had kept to himself. When the mother tree questions him he admits he acted for his own path and swears never to risk his life so recklessly again. His restored mask merges with a wooden vessel the mother tree grew for him, and he emerges with bone claws, a new name of his own choosing, and a level of 299.",
+            "id": "golden-forest-king",
+            "name": "Golden Forest King",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A cat-like C-grade beast with porcupine spines, level 347, that Jake meets on the hunting-ground planet. It is an elusive non-combatant hoarder that talks in short, broken words and treats Jake as a parent. Jake promises to get it off the planet by leaning on his powerful connections, and it fetches its hoard so it can come with him.",
+            "id": "shimmerfur-warp-snatcher",
+            "name": "Shimmerfur warp snatcher",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Shimmerfur warp snatcher"
+            ],
+            "description": "The shimmerfur warp snatcher Jake brought home from the hunting ground. He lives in the cellar of Jake's residence among his neatly arranged hoard, which acts as a kind of formation. He sits at peak C-grade, one level short of the cap, and expects an evolution quest built around collecting. After Jake explains his primeval-origin ability and its dangers, he readily agrees to a ritual. The Golden Forest King suggests the name Jasper, a gemstone and a fit for a treasure keeper, and Jake finds it fitting.",
+            "id": "jasper",
+            "name": "Jasper",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jake's Sylphian hawk companion, known for her strong innate grasp of concepts.",
+            "id": "sylphie",
+            "name": "Sylphie",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A powerful swordsman from Jake's Nevermore party who sits on the World Council. He has been hunting B-grade beasts with Dina, and the two bring down a pair of winged, horse-like B-grades shortly before a clone of the four-eyed unique life form arrives, heals him, and invites them to a reunion at Jake's residence.",
+            "id": "sword-saint",
+            "name": "The Sword Saint",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "The Sword Saint"
+            ],
+            "description": "The Sword Saint from Jake's Nevermore party, whose name is Miyamoto. He is patriarch of the Noboru clan, which took in a relic of Sanguine and is now largely made up of vampires, so that many regard it as an offshoot of the Order. While going over a city plan for the clan with his great niece, he hears that minor factions have threatened the clan and attacked one of its members, and he resolves to intervene.",
+            "id": "miyamoto",
+            "name": "Miyamoto",
+            "reveal": {
+              "chapter": 70
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of the companions from Jake's Nevermore generation. Nature's Attendant mentions that she gained records in Nevermore and speaks of her with feelings close to those for a granddaughter.",
+            "id": "dina",
+            "name": "Dina",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A blue, four-eyed unique life form, the one Jake knows best after the Fallen King. Working through S-grade clones, he travels around collecting Jake's old Nevermore companions for a reunion, healing the Sword Saint on the way and stopping with Sylphie to pick up snacks.",
+            "id": "four-eyed-unique-life-form",
+            "name": "The four-eyed unique life form",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A being Jake trusts, and one of the handful who know the full truth of Jake's ability to pass records into a creature through a catalyst. Duskleaf is named alongside Villy and Mira as part of that small trusted circle, which Jake widens to include Artemis only at this point.",
+            "id": "duskleaf",
+            "name": "Duskleaf",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A high elf who lives in a tower built on Jake's land, first seen here receiving a B-grade delegate from the Altmar Empire. She spent fifty years in Nevermore with an Altmar party, works as a healer and alchemist who specializes in formations, and is guided by an avatar of her patron Duskleaf, whose chosen she is. Formerly Jake's slave, she now calls him Lord Thane, and Jake feels protective of her and proud of how far she has come.",
+            "id": "mira-chosen-of-duskleaf",
+            "name": "Mira",
+            "reveal": {
+              "chapter": 63
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mother tree"
+            ],
+            "description": "Yggdrasil, the primordial of life, also called the mother tree. She summons Jake about the Fallen King and a bow and meets him in her divine realm through a dryad avatar. Knowing the history between Jake and the Fallen King, she proposes ending their one-sided bond, and she approves Nature's Attendant's plan to grow Jake a new bow.",
+            "id": "yggdrasil-primordial-of-life",
+            "name": "Yggdrasil",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Pantheon of Life's deputy leader, an old man with a flowered staff who owes Jake a favor. He arrives in Yggdrasil's realm about a bow that had been requested on Jake's behalf, and the plan is approved: Jake's twice-broken legendary Bow of the Apex Hunter will be the base for a sapling grafted with a piece of Yggdrasil, which Jake must nourish with his own energy.",
+            "id": "natures-attendant",
+            "name": "Nature's Attendant",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The primordial god of time, who lost a bet to the Malefic Viper over whether Jake or a rival swordsman would be the first to form an official bond with a god.",
+            "id": "primordial-of-time",
+            "name": "The primordial of time",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A god the Malefic Viper picks as a possible patron for Jasper after rejecting several other candidates. He is known as a thief, explorer and hoarder, a poor fighter, and the maker of the puzzle box Jake owns, and he is difficult to track down. Artemis has met him four times and sees him as neutral.",
+            "id": "the-seeker",
+            "name": "The Seeker",
+            "reveal": {
+              "chapter": 44
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A void god known as the all-seeing one and the patron of Arnold. Jake met him at his reveal party, where Oris gave him a bead that can grant a large boost to perception.",
+            "id": "oris",
+            "name": "Oris",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A void god covered in countless eyes who arrives during the ambush in the void. He speaks in cryptic fragments, and Jake's bloodline lets him endure the god's aura better than his companions can.",
+            "id": "many-eyed-void-god",
+            "name": "The many-eyed void god",
+            "reveal": {
+              "chapter": 59
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of a group of masked gods who trap Jake's vessel inside a formation in the void. Stronger than a god queen, she wants his harbinger abilities and his at least partly willing cooperation.",
+            "id": "masked-woman",
+            "name": "The masked woman",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The leader of Valhall, who arrives with his wife after the void ambush. Once Artemis describes how the attacker wearing the Oakspear monarch's face fought, holding back and using none of his signature skills, the couple conclude it was not truly the monarch. He tells Jake to come and visit, adding that he will come to collect him if Jake does not.",
+            "id": "valhall-leader",
+            "name": "The Valhall leader",
+            "reveal": {
+              "chapter": 61
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jake's assistant and representative on Earth, who runs its affairs, including border control. Costs go on the Order's tab, but she keeps Earth separate from the Order, and her policy bans only the Holy Church. Arnold's assistant Nana comes to her asking whether the moon can be had for Arnold's crowded factory.",
+            "id": "miranda-earth-representative",
+            "name": "Miranda",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A colleague of Miranda's on Earth who is currently busy building a megacity.",
+            "id": "lillian",
+            "name": "Lillian",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A genius engineer who works out of a metal dome near Haven. His factory has outgrown its space, so his assistant Nana goes to Miranda to ask whether the moon is available for him.",
+            "id": "arnold",
+            "name": "Arnold",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Arnold's personal assistant, who also manages his daily life and whose path is closely linked to his. She brings Miranda the request to let Arnold take the moon for more room.",
+            "id": "nana",
+            "name": "Nana",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sandy, identified as the Chosen of the Boundless Hydra. Having been hurt by the B-grade ghost vine on Earth's moon, Sandy holds the strongest grievance against it and agrees to let Arnold act in its place in the effort to clear the moon.",
+            "id": "sandy-hydra-chosen",
+            "name": "Sandy",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A B-grade plant monster growing on Earth's moon that seems to lack intelligence. It once injured Sandy, and Arnold wants to clear it out so he can claim the moon, an undertaking he calls Operation Moonfall.",
+            "id": "ghost-vine",
+            "name": "The ghost vine",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A level 310 Earth officer serving under Miranda, formerly a knight commander and once a slave. He can teleport short distances, raise energy shields, and identify blessings.",
+            "id": "former-knight-commander",
+            "name": "The former knight commander",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A B-grade jade scale crimson-eyes snake with a greater blessing of the Malefic Viper.",
+            "id": "scarlet",
+            "name": "Scarlet",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A brash malefic dragonkin of the Order, stronger than Miranda, who lands at Earth's teleportation hub while Miranda is guiding a tour of young masters and mistresses, and insults Jake's returning group. The Golden Forest King attacks him over the remark, and their fight spreads from the hub into the sky.",
+            "id": "drascal",
+            "name": "Drascal",
+            "reveal": {
+              "chapter": 68
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jake's brother, a judge of the Court of Shadows and heir to the legacy of the late god Ten Lucas. His soul space, the dark heavens, keeps growing and has to be fed with further progress.",
+            "id": "caleb",
+            "name": "Caleb",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Risen dungeon engineer and friend of Jake's who is about to be named a Ghost King by the Blightfather. He falls below the usual standard for the title but earned it through diplomacy, securing the Risen presence and access on Earth while the Holy Church lost its foothold across the galaxy. His partner Lyra, a ghostly woman, hides in his necklace, and his former Nevermore party leader escorts him to the ceremony.",
+            "id": "casper",
+            "name": "Casper",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Casper's partner, a ghostly woman who is bound to his necklace and stays hidden inside it. She accompanies him in the Risen heartlands ahead of the ceremony that makes him a Ghost King.",
+            "id": "lyra",
+            "name": "Lyra",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A true royal Hive Queen of the Endless Empire at level 340, the only current true royal of her line, who calls Jake her sire. After leaving the Golden Blood Pool she speaks with her three-eyed sister Odinestra, learns of the new friendship declaration between the Order and the Pantheon of Life, and discusses building closer ties with the Order. She has under seven years left in Nevermore and holds a lance she cannot use before B-grade.",
+            "id": "vesperia",
+            "name": "Vesperia",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Vesperia's three-eyed sister in the Endless Empire. She lets Vesperia, who had not yet heard, know that the Viper's Order and the Pantheon of Life have formally declared themselves friends, and the two talk about drawing the Endless Empire closer to the Order.",
+            "id": "odinestra",
+            "name": "Odinestra",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A C-grade dryad hunter who works for a druid organization and follows Yggdrasil. She and her high elf partner owe the Chosen of the Malefic Viper a dinner for helping them in a hunting ground, a promise made before they knew who he was. She worries about the karmic weight of that debt when he calls to say he will visit with a date.",
+            "id": "solana",
+            "name": "Solana",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A C-grade high elf hunter and bowyer with a lesser blessing from Artemis, partner of the dryad Solana. Jake reaches her through a communication token to set up the dinner the pair promised him, and she prays to Artemis about it, receiving a calming feeling in answer.",
+            "id": "high-elf-bowyer",
+            "name": "The high elf bowyer",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A level 338 wood elf archer with a divine blessing of Artemis and a newly gained mythical archery skill centered on wind and speed. She is the second opponent Artemis lines up for Jake's archery sparring, and she overwhelms him, putting an arrow in his shoulder.",
+            "id": "wood-elf-archer",
+            "name": "The wood elf archer",
+            "reveal": {
+              "chapter": 47
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A god of the Pantheon of Life and its newest god queen. When her pantheon and the Viper's Order open embassies with one another, she is given the post of divine ambassador.",
+            "id": "linnea",
+            "name": "Linnea",
+            "reveal": {
+              "chapter": 56
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A mid-tier D-grade human student at the Order's academy, waiting in the crowd for Jake's first lesson on formations and rituals. He idolizes Jake, and after being isolated in the Order he saw the standing of humans rise once Jake was revealed.",
+            "id": "vandoli",
+            "name": "Vandoli",
+            "reveal": {
+              "chapter": 73
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A female beastkin D-grade student at the Order's academy, waiting in the crowd for Jake's first lesson on formations and rituals. Her older brother, who is close to B-grade and known for his arrogance, attended Jake's reveal ceremony.",
+            "id": "chalet",
+            "name": "Chalet",
+            "reveal": {
+              "chapter": 73
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman who looks like a high elf, dining on the 200th floor of a trade tower on a planet nominally under the Golden Road Emporium.",
+            "id": "tower-destroying-woman",
+            "name": "The tower-destroying woman",
+            "reveal": {
+              "chapter": 77
+            },
+            "role": "antagonist"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:B0HTCLCM8P",
+            "type": "community"
+          }
+        ],
+        "work": "the-primal-hunter-16-a-litrpg-adventure"
+      }
+    },
     "the-primal-hunter-2": {
       "characters": {
         "characters": [
