@@ -930,20 +930,6 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Demon-Slaying Orchid",
-              "Blade of Grass",
-              "Little Orchid"
-            ],
-            "description": "The title given to the unity leader, the Verdant Blade sect leader's daughter and heir, whom the common people know as the demon-slaying orchid. After recovering her cultivation, she won over her own sect, helped break the Grass Sea City slaving ring, and called a conclave at the Dueling Peaks. There she faced down the Grand Ravine patriarch and gave every sect its ancestral memory crystal without asking anything in return. Once every sect had sworn to her compact, she was named Grand Marshal of the Azure Hills. She turned down a proposal that she marry the patriarch's heir.",
-            "id": "the-grand-marshal",
-            "name": "The Grand Marshal",
-            "reveal": {
-              "chapter": 62
-            },
-            "role": "supporting"
-          },
-          {
             "description": "The head of the Verdant Blade sect and father of the young woman leading the plan to unite the Azure Hills. When she comes home after two years away, he and his elders learn that their line descends from an opera troupe and that she holds ancestral memories drawn from crystals. She proposes sharing that knowledge with every sect, and although Elder Ye strongly opposes it, her father sides with her and privately makes up his mind to agree, while seeing her now as ambitious on her own account.",
             "id": "verdant-blade-sect-leader",
             "name": "Verdant Blade Sect Leader",
@@ -1022,18 +1008,6 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Handsome Man"
-            ],
-            "description": "The Hermetic Iron sect member his companions call the handsome man, who is the son and heir of his sect's sectmaster. Travelling with Tigu's group, he spotted his own ancestor's mark on stonework at the Verdant Blade sect. When word goes out that a conclave will be held at the Dueling Peaks, he expects his father to support it and describes his sect as isolated.",
-            "id": "hermetic-iron-young-master",
-            "name": "Hermetic Iron Young Master",
-            "reveal": {
-              "chapter": 22
-            },
-            "role": "supporting"
-          },
-          {
             "description": "The big, quick-tempered master of the Hermetic Iron sect and father of the young man Tigu's companions call the handsome man. In Grass Sea City he and his wife are drawn into a noble's parlor with talk of a spirit iron vein. When raiders break in, the couple fight them, and he finds that one of the intruders is his own son.",
             "id": "hermetic-iron-sectmaster",
             "name": "Hermetic Iron Sectmaster",
@@ -1052,7 +1026,7 @@
             "role": "supporting"
           },
           {
-            "description": "The earth spirit beneath Faram, marked with golden cracks, who joins all her people through threads of gold. She watches over Jin's household, sees the unity leader settle a dispute without violence, and wishes Bi De's group well as they pass beyond her awareness. Long ago she and another figure raised dragon veins to fight the Azure Emperor, and that is why the Azure Hills are rich in them.",
+            "description": "The earth spirit beneath Faram, marked with golden cracks, who joins all her people through threads of gold. She watches over Jin's household, sees the unity leader settle a dispute without violence, and wishes Bi De's group well as they pass beyond her awareness.",
             "id": "tianlan",
             "name": "Tianlan",
             "reveal": {
@@ -1124,7 +1098,7 @@
             "role": "minor"
           },
           {
-            "description": "A senior disciple of the Cloudy Sword sect who escorted Shen Yu to his grandson and then went home to report. He brought the elders word that the grandson considers the old grievance settled, and he delivered a formation scroll from Hongyaowu that draws out demonic chi. He offers to guard Hongyaowu himself for twenty years. He also runs an organization called the Plum Blossom's Shadow, which is rebuilding mail and census work in Verdant Hill.",
+            "description": "A senior disciple of the Cloudy Sword sect who escorted Shen Yu to his grandson and then went home to report. He brought the elders word that the grandson considers the old grievance settled, and he delivered a formation scroll from Hongyaowu that draws out demonic chi. He offers to guard Hongyaowu himself for twenty years.",
             "id": "cloudy-sword-senior-disciple",
             "name": "Cloudy Sword Senior Disciple",
             "reveal": {
