@@ -4629,6 +4629,52 @@
         "work": "in-the-afterlight"
       }
     },
+    "in-the-blood": {
+      "recaps": {
+        "ending": "Nizar Kattan is killed by James Reece in the Durmitor mountains of Montenegro, avenging Freddy Strain and Aliya Galin. Mikhail Gromyko is then killed in Gorky Park, Moscow, by Reece and Saul Abelard. Shiri Galin, Tuvia Yatom, Oleg Berzin, Samir Farzat, Jean-Pierre Le Drian, and Nizar Kattan are all dead. Abelard returns to Israel. Reece and Abelard leave Moscow with electronically altered identities and valid passport aliases. Reece plans to return home to Katie in Montana. Surviving major players: Reece alive with his father's safe-deposit box list still unresolved; Katie alive in Montana with an unasked question between them; Abelard alive returning to Israel; Pavel Dashkov alive with his status unknown; Victor Rodriguez alive; Ronen Katz alive; Shiri's four orphaned children with guardianship unresolved.",
+        "in_short": "James Reece returns to Langley after identifying Mossad assassin Aliya Galin on a news broadcast and learns she was killed in the Burkina Faso Air France shootdown by Nizar Kattan, the Syrian sniper who also killed his Teammate Freddy Strain. Authorized by presidential finding to kill Kattan, Reece travels to Burkina Faso, then Israel to meet Aliya's sister Shiri. A Syrian-Hezbollah assault force attacks Shiri's house, killing Shiri and Tuvia Yatom. Reece tracks Kattan through Turin, where a bomb kills three children and nearly kills Reece and bookseller Abelard, then to Montenegro. Reece kills Kattan with Freddy Strain's tomahawk, then kills SVR director Mikhail Gromyko in Moscow with Abelard's help. Reece plans to return to Katie in Montana while his father's safe-deposit box list remains missing.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "James Reece reunites with his friend Raife Hastings at the Hastings family cabin in Montana and identifies a woman on a Fox News broadcast as Mossad assassin Aliya Galin. Reece decides to return to Langley. Meanwhile, Russia's SVR director Mikhail Gromyko devises a plan to lure Reece away from the United States and kill him, tying Reece's fate to his father Thomas Reece, a former CIA officer eliminated by the SVR years earlier. Thomas Reece left behind a letter or list and a safe-deposit box key whose location remains unknown.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "text": "Reece travels to Burkina Faso under a false identity and learns that Aliya Galin was killed in the Air France shootdown over the savanna, for which Nizar Kattan is responsible. Kattan is captured by Ox's team near Arbinda, but during the helicopter transfer, Kattan rolls a grenade forward, causing the Mi-17 to crash and escape. Reece and Ox survive. Russian intelligence directors meet in Moscow and discuss the failed attack, confirming they orchestrated it and plan to have Kattan kill Reece before eliminating him. Reece travels to Israel to meet Aliya's sister Shiri at Kibbutz Merom Golan.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "text": "Reece meets Shiri Galin at the kibbutz and delivers Aliya's final message. A Syrian-Hezbollah assault force led by Samir Farzat attacks Shiri's house. Reece defends the house alongside Tuvia Yatom and Shiri, killing most of the attackers, but a teenage suicide bomber detonates inside, killing Shiri and Tuvia and leaving four children orphaned. Reece learns the assault force was hired by Russian interests and that his death photo was in enemy hands.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "text": "Three Syrian refugee children carrying a backpack bomb enter Abelard's Turin bookshop, and Reece secures the bomb inside a safe just as it detonates. Syrian shooters converge on the shop and Reece kills six of them. Reece and Abelard flee Turin with Oleg Berzin, a retired Spetsnaz GRU operative contracted to kill them, whom Abelard shoots and captures. Berzin dies during interrogation but reveals that SVR director Mikhail Gromyko may be the sniper who put Abelard in a wheelchair in 1986. Reece and Abelard conclude Gromyko is their common enemy. Reece travels to Montenegro to find Nizar Kattan.",
+            "through": {
+              "chapter": 67
+            }
+          },
+          {
+            "text": "Part Four begins as Reece closes in on Kattan and Le Drian in the Durmitor mountains of Montenegro. Using deception and a decoy phone, Reece draws Nizar into the open, kills Le Drian, and confronts Nizar on a road. Nizar believes he has killed Reece after firing at a dummy position, but Reece, disguised in Le Drian's clothes, emerges alive. Reece kills Nizar with Freddy Strain's Winkler tomahawk, saying I forgive you, then recovers Kattan's VSS Vintorez. Reece and Abelard then ambush Gromyko in Gorky Park, Moscow. Abelard garrotes Gromyko while Reece holds him. Gromyko reveals Thomas Reece made a list before biting a potassium cyanide pill, and Reece tightens the garotte to end his agony.",
+            "through": {
+              "chapter": 84
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:uk:1797134833",
+            "type": "community"
+          }
+        ],
+        "work": "in-the-blood"
+      }
+    },
     "in-the-penal-colony": {
       "characters": {
         "characters": [
