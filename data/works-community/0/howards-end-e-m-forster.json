@@ -4717,7 +4717,7 @@
             "aliases": [
               "K"
             ],
-            "description": "Director of Mossad's Caesarea department, responsible for assassinations. A former Sayeret Matkal operative who never smiles, he recruited Aliya Galin from the IDF and ran an assessment file on James Reece before shredding it.",
+            "description": "Director of Mossad's Caesarea department, responsible for assassinations. A former Sayeret Matkal operative, he recruited Aliya Galin from the IDF and ran an assessment file on James Reece before shredding it.",
             "id": "ronen-katz",
             "name": "Ronen Katz",
             "reveal": {
@@ -4762,7 +4762,7 @@
             "role": "supporting"
           },
           {
-            "description": "CIA station chief in Burkina Faso. Pale, skinny, germ-conscious, and not field-savvy, he meets James Reece at the Air France crash site outside Ouagadougou and reports that Nizar Kattan has been captured.",
+            "description": "CIA station chief in Burkina Faso.",
             "id": "hank-boone",
             "name": "Hank Boone",
             "reveal": {
@@ -4780,7 +4780,7 @@
             "role": "supporting"
           },
           {
-            "description": "Raife's wife and a Fox News contributor working remotely from a studio in Whitefish, Montana. She and James Reece have previously been endangered together by armed attackers, and their relationship has repeatedly been interrupted by men with guns.",
+            "description": "Raife's wife and a Fox News contributor working remotely from a studio in Whitefish, Montana. She and James Reece have previously been endangered together by armed attackers.",
             "id": "katie-hastings",
             "name": "Katie Hastings",
             "reveal": {
