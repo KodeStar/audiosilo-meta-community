@@ -4630,6 +4630,237 @@
       }
     },
     "in-the-blood": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Mélanie Cotillard"
+            ],
+            "description": "A Mossad assassin of the Caesarea and Kidon units, known to James Reece from Iraq as a targeter with the Special Tactics Unit. She was the woman broadcast on Fox News under the name Melanie Cotillard.",
+            "id": "aliya-galin",
+            "name": "Aliya Galin",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Abelard"
+            ],
+            "description": "A rare bookseller in Turin, Italy, and former Mossad operative of the Kidon and Katsa units. Wheelchair-bound since a shooting in Germany in 1986, he has spent years hunting the sniper who wounded him. He is the same person known to James Reece as Abelard, the Turin bookseller.",
+            "id": "abelard",
+            "name": "Saul Abelard",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Syrian mercenary commander leading an assault force of Syrians and Hezbollah fighters through a tunnel toward Merom Golan. Hired by a Russian energy company, his target is an American in the kibbutz, and his force includes fighters wearing suicide vests.",
+            "id": "samir-farzat",
+            "name": "Samir Farzat",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A retired Spetsnaz GRU operative who ran nonattributable operations across the Middle East, including Beirut and Lockerbie. Now living in Brindisi, Italy, he runs a boxing gym and has been contracted to kill James Reece and Abelard in Turin in an attack staged as ISIS work.",
+            "id": "oleg-berzin",
+            "name": "Oleg Berzin",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Yamam commander who meets James Reece after the attack on Shiri Galin's house in the Golan Heights. He confirms Reece's identity using Director Katz's favorite food and coordinates Israeli security forces at the scene.",
+            "id": "harel",
+            "name": "Harel",
+            "reveal": {
+              "chapter": 44
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Director of Russia's SVR Foreign Intelligence Service and a student of history. He keeps a small intestine cancer diagnosis secret from his colleagues and has devised a plan to lure James Reece away from the United States and kill him, tying Reece's fate to his father's past.",
+            "id": "mikhail-gromyko",
+            "name": "Mikhail Gromyko",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Ox"
+            ],
+            "description": "A CIA Ground Branch officer and Delta Force sergeant major on the ground in Burkina Faso. He works with the chief of station and the host nation's National Intelligence Agency and is involved in the operation to capture Nizar Kattan.",
+            "id": "rick-ox-andrews",
+            "name": "Rick Ox Andrews",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "President of the United States and a former congressman from California. He meets James Reece at Camp David, confirms intelligence linking Nizar Kattan to the Burkina Faso shootdown, and offers Reece an acting role as assistant secretary of defense for special operations.",
+            "id": "alec-christensen",
+            "name": "Alec Christensen",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "K"
+            ],
+            "description": "Director of Mossad's Caesarea department, responsible for assassinations. A former Sayeret Matkal operative who never smiles, he recruited Aliya Galin from the IDF and ran an assessment file on James Reece before shredding it.",
+            "id": "ronen-katz",
+            "name": "Ronen Katz",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A quantum AI housed four hundred feet underground at Lackland Air Force Base. Originally a 32-Quark quantum computer, she now functions near a thousand Quarks and speaks with a female voice. She interacts with James Reece through VR goggles.",
+            "id": "alice",
+            "name": "Alice",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Aliya Galin's sister.",
+            "id": "shiri-galin",
+            "name": "Shiri Galin",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Syrian sniper assassin and gun for hire identified by NSA SIGINT as one of the terrorists behind the Air France shootdown in Burkina Faso. He killed James Reece's Teammate Freddy Strain and Mossad operative Aliya Galin. The president has authorized Reece to kill him.",
+            "id": "nizar-kattan",
+            "name": "Nizar Kattan",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Director of Russia's FSB and Mikhail Gromyko's counterpart on the Russian Security Council. He is unaware of Gromyko's secret cancer diagnosis and participated in a closed-door session to put a plan against James Reece in motion.",
+            "id": "pavel-dashkov",
+            "name": "Pavel Dashkov",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "CIA station chief in Burkina Faso. Pale, skinny, germ-conscious, and not field-savvy, he meets James Reece at the Air France crash site outside Ouagadougou and reports that Nizar Kattan has been captured.",
+            "id": "hank-boone",
+            "name": "Hank Boone",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Katie Hastings's husband and James Reece's friend and former Teammate, hosting Reece at the Hastings family cabin in Kumba Ranch, Montana. He carries a custom-built 1911 pistol made by Jason Burton at Heirloom Precision to replace a retired family heirloom Colt.",
+            "id": "raife-hastings",
+            "name": "Raife Hastings",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Raife's wife and a Fox News contributor working remotely from a studio in Whitefish, Montana. She and James Reece have previously been endangered together by armed attackers, and their relationship has repeatedly been interrupted by men with guns.",
+            "id": "katie-hastings",
+            "name": "Katie Hastings",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A guide at the Lackland cyber facility with advanced degrees in engineering and physics who introduces James Reece to Alice at the underground supercomputer center.",
+            "id": "jimmy",
+            "name": "Jimmy",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "James Reece's father, a former CIA officer who was eliminated by the SVR after getting too close. He left behind a letter or list and a safe-deposit box key, the location of which remains unknown to James Reece.",
+            "id": "thomas-reece",
+            "name": "Thomas Reece",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Director of the CIA's Special Activities Center. Second-generation Agency and son of a Brigade 2506 veteran from the Bay of Pigs, he formerly headed Special Operations Group. He meets James Reece at Langley regarding the search for Freddy Strain's killer.",
+            "id": "victor-rodriguez",
+            "name": "Victor Rodriguez",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former Navy SEAL commander and CIA Ground Branch officer staying at the Hastings family cabin in Montana. He carries a SIG P226 and has just identified a woman on a Fox News broadcast as an assassin linked to his past, prompting him to return to Langley.",
+            "id": "james-reece",
+            "name": "James Reece",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "He once served as a staff sergeant in the French Foreign Legion and is wanted for war crimes. ISR assets recognized his voice on a call from Burkina Faso to northern Italy and used it to identify Nizar Kattan.",
+            "id": "jean-pierre-le-drian",
+            "name": "Jean-Pierre Le Drian",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A one-eyed Shabak liaison and former Yamam operator. He knew Shiri Galin's husband Yonatan from training. He escorts James Reece to meet Shiri at the kibbutz.",
+            "id": "tuvia-yatom",
+            "name": "Tuvia Yatom",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A SEAL Teammate and friend of James Reece, killed by a sniper's bullet. His star stands on the Wall of Honor at CIA headquarters in Langley, and Reece's pursuit of his killer drives the story.",
+            "id": "freddy-strain",
+            "name": "Freddy Strain",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:uk:1797134833",
+            "type": "community"
+          }
+        ],
+        "work": "in-the-blood"
+      },
       "recaps": {
         "ending": "Nizar Kattan is killed by James Reece in the Durmitor mountains of Montenegro, avenging Freddy Strain and Aliya Galin. Mikhail Gromyko is then killed in Gorky Park, Moscow, by Reece and Saul Abelard. Shiri Galin, Tuvia Yatom, Oleg Berzin, Samir Farzat, Jean-Pierre Le Drian, and Nizar Kattan are all dead. Abelard returns to Israel. Reece and Abelard leave Moscow with electronically altered identities and valid passport aliases. Reece plans to return home to Katie in Montana. Surviving major players: Reece alive with his father's safe-deposit box list still unresolved; Katie alive in Montana with an unasked question between them; Abelard alive returning to Israel; Pavel Dashkov alive with his status unknown; Victor Rodriguez alive; Ronen Katz alive; Shiri's four orphaned children with guardianship unresolved.",
         "in_short": "James Reece returns to Langley after identifying Mossad assassin Aliya Galin on a news broadcast and learns she was killed in the Burkina Faso Air France shootdown by Nizar Kattan, the Syrian sniper who also killed his Teammate Freddy Strain. Authorized by presidential finding to kill Kattan, Reece travels to Burkina Faso, then Israel to meet Aliya's sister Shiri. A Syrian-Hezbollah assault force attacks Shiri's house, killing Shiri and Tuvia Yatom. Reece tracks Kattan through Turin, where a bomb kills three children and nearly kills Reece and bookseller Abelard, then to Montenegro. Reece kills Kattan with Freddy Strain's tomahawk, then kills SVR director Mikhail Gromyko in Moscow with Abelard's help. Reece plans to return to Katie in Montana while his father's safe-deposit box list remains missing.",
