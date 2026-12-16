@@ -3981,6 +3981,50 @@
         "work": "their-eyes-were-watching-god"
       }
     },
+    "theodore-boone-kid-lawyer": {
+      "recaps": {
+        "ending": "The first Pete Duffy murder trial ends in a mistrial declared by Judge Henry Gantry before closing arguments. Bobby Escobar has agreed to testify and has identified Pete Duffy as the man he saw enter and exit the Duffy home; Judge Gantry promised Bobby he will not be arrested or prosecuted. The charges are dismissed for the moment, will be refiled, and the retrial is scheduled for the third week of June; Duffy remains free on bond. Theodore Boone holds the two golf gloves as evidence and prepares Bobby to testify in June. Julio is Bobby's cousin and interpreter and is present at Bobby's testimony. Carola Pena, Bobby's aunt and Julio's mother, is present at Bobby's testimony and has been assigned a garage apartment on Millmont by Ike Boone. Omar Cheepe followed Judge Gantry to Boone & Boone, watched the building, and stared at Theo after the mistrial, leaving potential retaliation unresolved. Bobby Escobar's immigration status remains open as he hides after police checked papers at the Quarry and took in two boys from Guatemala. April Finnemo's custody ruling is due Tuesday after the mistrial, with the outcome unresolved. Ike Boone was arrested for DUI the night before Miss Gloria tells Theo, and Theo recommended the lawyer Taylor Baskin to her; Ike's outcome is pending. Woody's brother Tony remains at the Strattenburg Juvenile Detention Center charged with marijuana possession with intent to sell, and whether his family secures a lawyer is unresolved.",
+        "in_short": "Theodore Boone, a thirteen-year-old aspiring lawyer in Strattenburg, follows the murder trial of Pete Duffy, accused of strangling his wife Myra. The State's case is entirely circumstantial until Theo learns that Julio's cousin, an undocumented immigrant named Roberto Escobar called Bobby, saw a man enter and exit the Duffy home on the day of the murder. Bobby testifies before Judge Henry Gantry and identifies Pete Duffy as that man, also identifying a crime-scene photo of Duffy in a golf cart near the Duffy home. Judge Gantry promises Bobby protection from arrest or prosecution and declares a mistrial before closing arguments. The charges will be refiled and the retrial is scheduled for the third week of June; Duffy remains free on bond. Theo holds the two golf gloves as evidence and prepares Bobby to testify in June.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Theo Boone, thirteen, lives in Strattenburg with his lawyer parents and follows the Pete Duffy murder trial daily. Duffy is accused of strangling his wife Myra, and the State's case is entirely circumstantial with no eyewitnesses. Theo helps his friend Sandy Coe with a foreclosure problem and visits his uncle Ike for legal advice. At school, classmates debate Duffy's guilt. The prosecution presents its first witnesses, establishing the death and crime scene details, but lacks direct evidence placing Duffy at the scene.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theo learns that Julio's cousin is an undocumented immigrant from El Salvador who works at Waverly Creek golf course and may have seen a man enter the Duffy home on the day of Myra Duffy's murder. The cousin is afraid to come forward because of his immigration status. Theo promises to keep the cousin's identity secret and resolves not to tell anyone, fearing his parents' ethical duty as officers of the court would force disclosure and endanger the cousin. He arranges to meet his uncle Ike to seek advice.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ike Boone knows about the secret witness but not the cousin's identity. Theo's parents do not yet know. Woody's brother Tony is arrested for marijuana possession, and Theo helps Woody find docket information. Theo discovers Omar Cheepe, a member of Duffy's defense team, smoking on a courthouse stairwell and believes the encounter was not accidental, raising suspicion that the defense is watching him.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Judge Gantry refuses to declare a mistrial despite Ike's arguments. Bobby Escobar, Julio's cousin, testifies before Judge Gantry and identifies Pete Duffy as the man he saw enter and exit the Duffy home on the day of the murder. Bobby also identifies State's Exhibit No. 15, a crime-scene photo showing Duffy in a golf cart near the Duffy home. Judge Gantry promises Bobby he will not be arrested or prosecuted, then declares a mistrial before closing arguments. The charges are dismissed for the moment, will be refiled, and the retrial is scheduled for the third week of June. Duffy remains free on bond. Theo holds the two golf gloves as evidence and prepares to coach Bobby for his June testimony.",
+            "through": {
+              "chapter": 18
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B003JIXV5G",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-kid-lawyer"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
