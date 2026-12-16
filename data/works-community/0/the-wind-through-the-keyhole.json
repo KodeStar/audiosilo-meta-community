@@ -4076,7 +4076,7 @@
             "aliases": [
               "Uncle Ike"
             ],
-            "description": "Theo's uncle, a small-time lawyer who runs a practice for people with no money. He is brilliant and finished college in three years.",
+            "description": "Theo's uncle, a small-time lawyer who runs a practice for people with no money. He finished college in three years.",
             "id": "ike-boone",
             "name": "Ike Boone",
             "reveal": {
@@ -4165,15 +4165,6 @@
             "name": "Steve Mozingo",
             "reveal": {
               "chapter": 3
-            },
-            "role": "minor"
-          },
-          {
-            "description": "A court clerk or assistant who works outside Judge Henry Gantry's office.",
-            "id": "mrs-hardy",
-            "name": "Mrs. Hardy",
-            "reveal": {
-              "chapter": 1
             },
             "role": "minor"
           }
