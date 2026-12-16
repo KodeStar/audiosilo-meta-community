@@ -3982,6 +3982,248 @@
       }
     },
     "theodore-boone-kid-lawyer": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Theo",
+              "Teddy"
+            ],
+            "description": "A thirteen-year-old who lives in Strattenburg with his parents Woods Boone and Mrs. Boone, both lawyers at the firm Boone & Boone. He walks to the courthouse each morning before school, knows Judge Henry Gantry well, and hopes to become a lawyer or judge. His family dog is named Judge.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The Boone family dog, a mixed-breed mutt rescued by Theodore Boone in Animal Court two years earlier.",
+            "id": "judge-the-dog",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's father and a partner at Boone & Boone, where he practices real estate law. He lives with Theo and Mrs. Boone.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's mother and a partner at Boone & Boone, where she practices divorce law, representing wives. She lives with Theo and Woods Boone.",
+            "id": "mrs-boone-early",
+            "name": "Mrs. Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mrs. Boone"
+            ],
+            "description": "Theo's mother, previously known as Mrs. Boone. She is a divorce lawyer at Boone & Boone representing wives.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's friend at school who is small and frail. Her parents are divorcing, and she must testify on the witness stand in her family's case before Judge Sanford.",
+            "id": "april-finnemo",
+            "name": "April Finnemo",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Judge Gantry"
+            ],
+            "description": "The criminal court judge presiding over the State versus Pete Duffy murder trial. He agrees to give Theo's Government class balcony seats for the trial.",
+            "id": "henry-gantry",
+            "name": "Judge Henry Gantry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The district attorney and lead prosecutor in the Pete Duffy murder trial.",
+            "id": "jack-hogan",
+            "name": "Jack Hogan",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The criminal defense lawyer representing Pete Duffy in the murder trial.",
+            "id": "clifford-nance",
+            "name": "Clifford Nance",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mr. Duffy",
+              "Peter Duffy"
+            ],
+            "description": "A forty-nine-year-old defendant accused of murdering his wife Myra Duffy. The State's case against him is entirely circumstantial, with no eyewitnesses.",
+            "id": "pete-duffy",
+            "name": "Pete Duffy",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Pete Duffy's second wife and the murder victim at the center of the State versus Pete Duffy trial. She is forty-six and the mother of Will and Clark Duffy.",
+            "id": "myra-duffy",
+            "name": "Myra Duffy",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Uncle Ike"
+            ],
+            "description": "Theo's uncle, a small-time lawyer who runs a practice for people with no money. He is brilliant and finished college in three years.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's friend whose father Thomas Coe was laid off and whose family faces foreclosure on their home at 814 Bennington.",
+            "id": "sandy-coe",
+            "name": "Sandy Coe",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Mr. Cheepe"
+            ],
+            "description": "A former federal agent who runs an investigations and surveillance firm and works with Pete Duffy's defense team. He is described by some as an armed thug.",
+            "id": "omar-cheepe",
+            "name": "Omar Cheepe",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A seventh grader from El Salvador living at the Highland Street Shelter with his mother and younger siblings Hector and Rita. He is extremely shy, his father disappeared, and Theo tutors him in algebra.",
+            "id": "julio-early",
+            "name": "Julio",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An unnamed young man from El Salvador who works at Waverly Creek golf course cutting grass and filling coolers. He may have seen someone enter the Duffy home on the day of the murder.",
+            "id": "bob-escobar-early",
+            "name": "Julio's cousin",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Bobby Escobar"
+            ],
+            "description": "Julio's cousin, an illegal immigrant from El Salvador who works at Waverly Creek golf course and lives by the Quarry. He is the eyewitness who saw a man enter and exit the Duffy home on the day of Myra Duffy's murder. He agrees to testify after Judge Gantry promises he will not be arrested or prosecuted, and identifies Pete Duffy as the man he saw.",
+            "id": "roberto-escobar",
+            "name": "Roberto Escobar",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Julio's mother and Bobby Escobar's aunt. She works at a downtown hotel and stays at the Highland Street Shelter with her children on Saturdays. Ike Boone finds her a garage apartment on Millmont.",
+            "id": "carola-pena",
+            "name": "Carola Pena",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's classmate.",
+            "id": "woody",
+            "name": "Woody",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Woody's seventeen-year-old brother, held at the Strattenburg Juvenile Detention Center and charged with marijuana possession with intent to sell after a prior possession offense the previous year.",
+            "id": "tony",
+            "name": "Tony",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The school's longtime secretary. Her brother is arrested for DUI with a blood alcohol content of 0.09, and Theo recommends the lawyer Taylor Baskin to her.",
+            "id": "miss-gloria",
+            "name": "Miss Gloria",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A bankruptcy lawyer whose office is two doors down from Boone & Boone.",
+            "id": "steve-mozingo",
+            "name": "Steve Mozingo",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A court clerk or assistant who works outside Judge Henry Gantry's office.",
+            "id": "mrs-hardy",
+            "name": "Mrs. Hardy",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B003JIXV5G",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-kid-lawyer"
+      },
       "recaps": {
         "ending": "The first Pete Duffy murder trial ends in a mistrial declared by Judge Henry Gantry before closing arguments. Bobby Escobar has agreed to testify and has identified Pete Duffy as the man he saw enter and exit the Duffy home; Judge Gantry promised Bobby he will not be arrested or prosecuted. The charges are dismissed for the moment, will be refiled, and the retrial is scheduled for the third week of June; Duffy remains free on bond. Theodore Boone holds the two golf gloves as evidence and prepares Bobby to testify in June. Julio is Bobby's cousin and interpreter and is present at Bobby's testimony. Carola Pena, Bobby's aunt and Julio's mother, is present at Bobby's testimony and has been assigned a garage apartment on Millmont by Ike Boone. Omar Cheepe followed Judge Gantry to Boone & Boone, watched the building, and stared at Theo after the mistrial, leaving potential retaliation unresolved. Bobby Escobar's immigration status remains open as he hides after police checked papers at the Quarry and took in two boys from Guatemala. April Finnemo's custody ruling is due Tuesday after the mistrial, with the outcome unresolved. Ike Boone was arrested for DUI the night before Miss Gloria tells Theo, and Theo recommended the lawyer Taylor Baskin to her; Ike's outcome is pending. Woody's brother Tony remains at the Strattenburg Juvenile Detention Center charged with marijuana possession with intent to sell, and whether his family secures a lawyer is unresolved.",
         "in_short": "Theodore Boone, a thirteen-year-old aspiring lawyer in Strattenburg, follows the murder trial of Pete Duffy, accused of strangling his wife Myra. The State's case is entirely circumstantial until Theo learns that Julio's cousin, an undocumented immigrant named Roberto Escobar called Bobby, saw a man enter and exit the Duffy home on the day of the murder. Bobby testifies before Judge Henry Gantry and identifies Pete Duffy as that man, also identifying a crime-scene photo of Duffy in a golf cart near the Duffy home. Judge Gantry promises Bobby protection from arrest or prosecution and declares a mistrial before closing arguments. The charges will be refiled and the retrial is scheduled for the third week of June; Duffy remains free on bond. Theo holds the two golf gloves as evidence and prepares Bobby to testify in June.",
