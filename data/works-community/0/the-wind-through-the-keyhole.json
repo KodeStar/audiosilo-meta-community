@@ -4025,18 +4025,6 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Mrs. Boone"
-            ],
-            "description": "Theo's mother, previously known as Mrs. Boone. She is a divorce lawyer at Boone & Boone representing wives.",
-            "id": "marcella-boone",
-            "name": "Marcella Boone",
-            "reveal": {
-              "chapter": 10
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Theo's friend at school who is small and frail. Her parents are divorcing, and she must testify on the witness stand in her family's case before Judge Sanford.",
             "id": "april-finnemo",
             "name": "April Finnemo",
@@ -4074,19 +4062,6 @@
               "chapter": 2
             },
             "role": "supporting"
-          },
-          {
-            "aliases": [
-              "Mr. Duffy",
-              "Peter Duffy"
-            ],
-            "description": "A forty-nine-year-old defendant accused of murdering his wife Myra Duffy. The State's case against him is entirely circumstantial, with no eyewitnesses.",
-            "id": "pete-duffy",
-            "name": "Pete Duffy",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "antagonist"
           },
           {
             "description": "Pete Duffy's second wife and the murder victim at the center of the State versus Pete Duffy trial. She is forty-six and the mother of Will and Clark Duffy.",
@@ -4149,18 +4124,6 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "Bobby Escobar"
-            ],
-            "description": "Julio's cousin, an illegal immigrant from El Salvador who works at Waverly Creek golf course and lives by the Quarry. He is the eyewitness who saw a man enter and exit the Duffy home on the day of Myra Duffy's murder. He agrees to testify after Judge Gantry promises he will not be arrested or prosecuted, and identifies Pete Duffy as the man he saw.",
-            "id": "roberto-escobar",
-            "name": "Roberto Escobar",
-            "reveal": {
-              "chapter": 18
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Julio's mother and Bobby Escobar's aunt. She works at a downtown hotel and stays at the Highland Street Shelter with her children on Saturdays. Ike Boone finds her a garage apartment on Millmont.",
             "id": "carola-pena",
             "name": "Carola Pena",
@@ -4188,7 +4151,7 @@
             "role": "minor"
           },
           {
-            "description": "The school's longtime secretary. Her brother is arrested for DUI with a blood alcohol content of 0.09, and Theo recommends the lawyer Taylor Baskin to her.",
+            "description": "The school's longtime secretary.",
             "id": "miss-gloria",
             "name": "Miss Gloria",
             "reveal": {
