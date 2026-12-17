@@ -3094,18 +3094,6 @@
           },
           {
             "aliases": [
-              "the mimic"
-            ],
-            "description": "A Unique Rebirth 2 Level 60 monster that appears from a treasure chest and attacks Damon in the Skeleton Dungeon.",
-            "id": "the-mimic",
-            "name": "The Mimic",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "supporting"
-          },
-          {
-            "aliases": [
               "hooded woman in green"
             ],
             "description": "A hooded woman in green with shimmering green eyes and wrist cuffs. She travels with Aldon's noble party and appears to be in a precarious situation. Damon suspects she is not with them of her own free will and plans to speak with her privately.",
@@ -3183,7 +3171,7 @@
             "role": "minor"
           },
           {
-            "description": "Rolo's brother-in-law and the barkeep's son who runs the bar at The Burning Bosom. He is Renata's brother and bears a delusional jealousy over how Damon looks at Renata.",
+            "description": "Rolo's brother-in-law and the barkeep's son who runs the bar at The Burning Bosom. He is Renata's brother and bears a jealousy over how Damon looks at Renata.",
             "id": "renko",
             "name": "Renko",
             "reveal": {
