@@ -3077,6 +3077,210 @@
         "work": "milkweed"
       }
     },
+    "mimic-me": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Scout"
+            ],
+            "description": "A level 17 Rebirth 1 Human Scout with Trapper sub-class from Eslant. His adoptive father is Rolo, tavern master of The Burning Bosom. He has all skills maxed for his rebirth stage and holds 3,190 unassigned skill essence points. He suspects Melina, a hooded woman in green with wrist cuffs, is not traveling with Aldon's party of her own free will.",
+            "id": "damon",
+            "name": "Damon",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "the mimic"
+            ],
+            "description": "A Unique Rebirth 2 Level 60 monster that appears from a treasure chest and attacks Damon in the Skeleton Dungeon.",
+            "id": "the-mimic",
+            "name": "The Mimic",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "hooded woman in green"
+            ],
+            "description": "A hooded woman in green with shimmering green eyes and wrist cuffs. She travels with Aldon's noble party and appears to be in a precarious situation. Damon suspects she is not with them of her own free will and plans to speak with her privately.",
+            "id": "melina",
+            "name": "Melina",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A noble tank client from one of Eslant's five ruling Sherazad families. He calls Damon Scout and views him as a tool. His party includes Maz, Falin, Jesabel, and Melina when they enter the Skeleton Dungeon.",
+            "id": "aldon-sherazad",
+            "name": "Aldon Sherazad",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An axe-wielding damage dealer in Aldon's party, possibly in his second or third rebirth stage. He fights alongside Falin, Jesabel, Melina, and Aldon when they enter the Skeleton Dungeon.",
+            "id": "maz",
+            "name": "Maz",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A bow-wielder in Aldon's noble party. He travels with Maz, Jesabel, Melina, and Aldon when they enter the Skeleton Dungeon near Eslant.",
+            "id": "falin",
+            "name": "Falin",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A white-cloaked woman who carries a staff in Aldon's party. She provides holy buffs and healing for the group during their dungeon delve.",
+            "id": "jesabel",
+            "name": "Jesabel",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Damon's adoptive father figure and tavern master of The Burning Bosom in Eslant. He is a former adventurer who let Damon stay in exchange for errands. Damon owes him his life and some money.",
+            "id": "rolo",
+            "name": "Rolo",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "the mimic"
+            ],
+            "description": "The mimic bonded to Damon's spine, given his name by Damon. He can detach partially from Damon and float while tethered by a meat thread, store and retrieve eaten items, and speak fluently after absorbing Jesabel and Falin. He demands cake as payment for his help.",
+            "id": "chester",
+            "name": "Chester",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A visiting noble with baron-rank essence who conducts business at Eslant's mayor's estate.",
+            "id": "duke-harholt",
+            "name": "Duke Harholt Fernz",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Rolo's brother-in-law and the barkeep's son who runs the bar at The Burning Bosom. He is Renata's brother and bears a delusional jealousy over how Damon looks at Renata.",
+            "id": "renko",
+            "name": "Renko",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Renny"
+            ],
+            "description": "The red-haired tavern mistress of The Burning Bosom, closer to Damon's age than Rolo. She is Rolo's wife and suspects Damon's involvement with Melina, urging him to move on with a girlfriend.",
+            "id": "renata",
+            "name": "Renata",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Baron Alfonse",
+              "Baron Sherazad"
+            ],
+            "description": "Baron Alfonse, head of the Sherazad family and Aldon's father. A fourth rebirth stage telekinetic spellcaster, he breaks Damon's left arm, knocks Melina unconscious, and takes her as his property.",
+            "id": "alfonse-sherazad",
+            "name": "Alfonse Sherazad",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A blond spearman of high rebirth stage who wields a long black spear with silver swirls and wears dark gray armor with a blood-red cape. He casts Critical Aura and Hoodwink, claims the bounty on Damon is canceled, and tells Damon they are alike after witnessing his battle with bounty hunters.",
+            "id": "kristan",
+            "name": "Kristan",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A female scout from the four-person party that ambushes Damon. She is legless and bleeding out after the skirmish, dies before Damon can question her, and is absorbed by Chester, granting Damon the Multishot skill and a Storage Necklace.",
+            "id": "miranda",
+            "name": "Miranda",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Head of the Hrenwar family and Falin and Jesabel's father. He wears a black suit and top hat with green eyes. He meets Damon at the Adventurer's Guild and signs a binding System contract canceling all Hrenwar bounties and actions against Damon.",
+            "id": "beriz-hrenwar",
+            "name": "Beriz Hrenwar",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Alfonse Sherazad's daughter. Damon captures her as a bargaining chip to free Melina from a coral cell in the Sherazad estate dungeon. She is shot in the leg while fleeing and later held under guard.",
+            "id": "franja-sherazad",
+            "name": "Franja Sherazad",
+            "reveal": {
+              "chapter": 24
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A war hammer wielder and Kristan's adopted brother who previously sold Damon a Quiver of Poison off-book. He offers to mediate a trade for Melina and joins Damon on the front lines of Eslant's monster invasion.",
+            "id": "marko",
+            "name": "Marko",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The scarred man is a human with a long S-shaped facial scar who uses a physical damage class. He ripped Melina's newborn from her womb, killed her husband, burned her entire village, and enslaved the survivors. Melina is over one hundred years old and hunts him; Damon promises to help her find and kill him.",
+            "id": "the-scarred-man",
+            "name": "the scarred man",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "antagonist"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0CDCLSH6G",
+            "type": "community"
+          }
+        ],
+        "work": "mimic-me"
+      }
+    },
     "mirror-dance": {
       "characters": {
         "characters": [
