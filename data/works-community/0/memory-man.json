@@ -3267,6 +3267,62 @@
           }
         ],
         "work": "mimic-me"
+      },
+      "recaps": {
+        "ending": "Damon, Rebirth 2 Level 1 Greater Mimic bonded to Chester, is exiled from Eslant. With Melina, he teleports via System contract to a rock in the middle of a lake, with a glowing tree on the distant shore and a hostile fish-eel-tentacle monster in the water. Melina knows the full truth about Chester and Damon, and has vowed not to hunt Harkel alone or die; Damon has promised to help her find and kill him. Harkel, a human with an S-shaped facial scar who killed Melina's husband and newborn, burned her village, and enslaved the survivors, remains at large. Kristan and Marko, Duke Harholt's adopted sons, have pledged loyalty to Damon for life and departed Eslant with a promise to meet again; Kristan gives Damon a storage ring. Renata and Franja remain in Eslant, with Franja caring for Renata. Baron Alfonse survives the invasion with burn wounds; Melina is freed from his custody, method uncertain. The monster invasion ends with the nightmare's death and Eslant devastated.",
+        "in_short": "Damon, a scout abandoned for dead by Aldon's noble party in the Skeleton Dungeon, fuses with a Unique Mimic named Chester and turns the tables on his betrayers. After killing or absorbing the party members who tried to murder him, he escapes with Melina, an elf spellslinger bound by coral cuffs. In Eslant he faces Baron Alfonse Sherazad, Aldon's father, who holds Melina captive, and an unofficial bounty from the Hrenwar family. With the help of Kristan and Marko, Damon grows strong enough to attempt a second rebirth, becoming a Rebirth 2 Greater Mimic. He infiltrates the Sherazad estate, frees Melina, and fights through a monster invasion that devastates Eslant. Exiled from the city, Damon teleports with Melina to a lake rock where she reveals she willingly bound herself to hunt Harkel, the man who killed her family. Damon promises to help her find and kill him.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Damon, a level 17 scout, enters the Skeleton Dungeon with Aldon's noble party. Aldon, Maz, Falin, Jesabel, and Melina collectively decide Damon must die after he notices Melina's coral cuffs. Falin shoots Damon in the thigh and the party abandons him to bleed out. A Unique Mimic attacks from a treasure chest and fuses with Damon through his spine. Damon kills Jesabel, then tracks down and kills Falin and Maz. Melina escapes through a swirling portal still bound by her cuffs. Aldon is wounded and buried under stone, his fate unresolved. Damon absorbs Jesabel through the mimic, gaining her skills and storage rings. He escapes the dungeon just before it resets, now a bonded mimic combatant.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon and Melina flee the dungeon and enter Eslant hidden under Duke Harholt's supply carriage. Melina is an elf spellslinger weakened by coral cuffs that block her from attacking their owners. Damon returns to Rolo's tavern, The Burning Bosom, where Chester reveals his true mimic form, horrifying Melina. Six unknown watchers monitor the street outside the tavern. Damon is a wanted scout linked to Aldon's missing party, with Melina still cuffed and no easy way out of town.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon declines the Duke's scout competition and takes kekuri hunting quests outside Eslant with Kristan, a blond spearman who helps him survive an ambush by bounty hunters. The Hrenwar family, parents of the dead Jesabel and Falin, holds an unofficial bounty on Damon. Melina is confirmed alive, still listed in Damon's party.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon pays 120 gold coins for second rebirth at the Adventurer's Guild. The process is intensely painful, the evolution chest is destroyed, and his status screen remains processing afterward. Beriz Hrenwar, head of the Hrenwar family and father of Jesabel and Falin, meets Damon at the guild and signs a binding System contract canceling all Hrenwar bounties and actions against him. Beriz opens the storage rings, revealing gold purses, a skill scroll, a finger tab, and about a thousand special arrows. A young mage who survived the forest skirmish warns that the Hrenwar want the rings back, but the contract stands.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A monster wave breaches Eslant's northern wall and the city comes under invasion. Damon, Kristan, and Marko fight on the front lines at the Adventurer's Guild square. A unique scaled six-legged horse monster called a nightmare spits dark flame and explodes, charring Damon's legs. Chester absorbs the nightmare, granting Damon dark flame ability and a large essence gain. Kristan and Marko are trapped under a collapsed building but alive. The nightmare is killed and the surge ends, leaving Eslant devastated with burnt bodies and blocked rivers. Chester falls into a food coma from overeating.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon is exiled from Eslant after the monster invasion. He infiltrates the Sherazad estate, captures Alfonse's daughter Franja as a bargaining chip, and frees Melina from a coral cell. Damon joins Kristan and Marko on the front lines during the invasion, then Kristan and Marko pass a loyalty test and pledge themselves to Damon for life. Kristan and Marko are revealed as Duke Harholt's adopted sons. Damon teleports with Melina via System contract to a rock in the middle of a lake, with a glowing tree on the distant shore and a hostile fish-eel-tentacle monster in the water. Melina reveals she willingly bound herself with coral cuffs to hunt Harkel, a human with an S-shaped facial scar who killed her husband and newborn, burned her village, and enslaved the survivors. She is over one hundred years old. Damon promises to help her find and kill Harkel. Kristan and Marko depart Eslant with a promise to meet again. Renata and Franja remain in Eslant.",
+            "through": {
+              "chapter": 32
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0CDCLSH6G",
+            "type": "community"
+          }
+        ],
+        "work": "mimic-me"
       }
     },
     "mirror-dance": {
