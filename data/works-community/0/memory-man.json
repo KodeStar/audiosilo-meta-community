@@ -4253,6 +4253,71 @@
         "work": "miss-pym-disposes"
       }
     },
+    "mission-critical-mark-greaney": {
+      "recaps": {
+        "ending": "Matt Hanley remains CIA Deputy Director of Operations and retains control of Poison Apple. Suzanne Brewer survives a neck and shoulder wound at Castle Enrick; Hanley warns her that if Court dies under suspicious circumstances he will send Zack after her. Zack Hightower remains Hanley's enforcer and blocks Court from reaching Zoya, who is furious that Court killed her father instead of letting her do it. Court Gentry, his left hand casted, declines to stay with the team and leaves to go solo, parting from Zack with Watch your six, Violator and Night Train. Zoya Zakharova survives multiple gunshot wounds and surgery but is estranged from Court and refuses to speak to him. Won Jang-Mi remains in CIA custody as a North Korean asset, her final fate unresolved. Terry Cassidy's fate is also unresolved. The identity of the shooter who killed Feodor Zakharov is never established.",
+        "in_short": "Court Gentry, a CIA asset known as Violator, pursues banker Dirk Visser, kidnapped at RAF Ternhill, while Zoya Zakharova, daughter of the deceased GRU chief Feodor Zakharov, escapes a Virginia safe house and travels to London. In London they converge on solicitor Terry Cassidy and learn Feodor Zakharov is alive as David Mars, planning a biological false-flag attack at the Five Eyes conference in Scotland. The CIA mole is Marty Wheeler. Court rescues Zoya from her father, and shoots down a crop duster carrying the plague weapon over Loch Ness. Zakharov surrenders at Castle Enrick as a ruse while his team releases plague spores and plants C-4. Court disarms the bomb one-handed; Zakharov is killed by an unknown shooter; Zoya is shot but survives. Estranged from Court, Zoya lives while Court goes solo and Hanley keeps Poison Apple running.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Hanley and Brewer launch an off-book mole hunt inside the CIA after tracing three aircraft compromises and the Great Falls attack to Bitcoin payments on an Agency computer. Hanley keeps the identity of a suspected traitor secret from Brewer. He recalls Court Gentry, originally intended to kill the traitor, and instead tasks him with finding the kidnapped banker Dirk Visser. Brewer runs Poison Apple while hunting a mole among her own colleagues. Court is alone over England, following Visser's captors with no Agency support, while Mars grows desperate to recover Visser before he talks.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court Gentry survives a high-speed chase on the A1 after the kidnappers exfiltrate Dirk Visser by helicopter. He disables a pursuing Mercedes with a grenade launcher, finds wounded attacker Anthony Kent by the roadside, and uses Kent's thumb to unlock his iPhone, obtaining the first concrete intelligence lead on the kidnapping operation. Meanwhile, Zoya Zakharova is a fugitive in Washington D.C. planning to leave the country without papers.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Zoya Zakharova arrives in London, convinced her father faked his death in Dagestan fourteen years earlier and is still alive. She travels independently after escaping American custody. David Mars operates from London under his own name, directing operations tied to the plot. The CIA's off-book mole hunt continues among Agency officers, and Court Gentry tracks leads across England.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Lucas Renfro is found dead at his home with a revolver under his tongue, a scene Hanley suspects was staged as suicide to conceal the real traitor. Hanley redirects the mole hunt to remaining suspects including Alf Karlsson. Court surveils his former MI5 handler Sir Donald Fitzroy in London at a tailor's shop on Savile Row and follows the Fitzroy family to a cafe. The identity of the Agency mole remains unknown.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court Gentry attacks outside the Red Lion Club, killing Solntsevskaya assassins and capturing Vladimir Belyakov, who reveals that Roger Fox is Artyom Primakov, that Feodor Zakharov is David Mars and the Black Wolf, and that the retributive strike is headed to Scotland. The mastermind's identity and the attack target are now confirmed. Mars, Fox, and Hines are outside London heading to Scotland by helicopter.",
+            "through": {
+              "chapter": 44
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A Ground Branch team augmented by Court Gentry and Zoya Zakharova attacks a church and airfield where thirty GRU-trained mercenaries are stationed. Court shoots down a yellow Air Tractor crop duster trailing smoke, destroying the airborne plague weapon over Loch Ness. The assault leaves two Ground Branch members killed and two wounded, while Zakharov escapes. Zoya pursues her father's convoy in a vehicle. The bioweapon aircraft has been destroyed, eliminating the airborne plague threat, but Zakharov remains at large with his surviving mercenaries.",
+            "through": {
+              "chapter": 59
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The castle siege ends with Zakharov dead, killed by an unknown shooter from the hallway in the dungeon. Court Gentry disarms the master C-4 bomb one-handed with ninety-six seconds remaining. All Five Eyes conference attendees receive antibiotic infusions within the eight-hour incubation window for Won Jang-Mi's plague strain, containing the attack. Zoya Zakharova survives multiple gunshot wounds after surgery and ICU but is furious that Court killed her father instead of letting her do it, and she refuses to speak to him. Suzanne Brewer survives a neck and shoulder wound under Hanley's warning. Matt Hanley remains in power and keeps Poison Apple active. Court Gentry, his left hand casted, leaves to go solo, parting from Zack Hightower with the words Watch your six, Violator and Night Train. Won Jang-Mi's fate as a North Korean asset in custody is unresolved, as is Terry Cassidy's fate.",
+            "through": {
+              "chapter": 68
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07L16HDFL",
+            "type": "community"
+          }
+        ],
+        "work": "mission-critical-mark-greaney"
+      }
+    },
     "mission-of-honor": {
       "characters": {
         "characters": [
