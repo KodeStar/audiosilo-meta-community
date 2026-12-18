@@ -4287,19 +4287,6 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "David Mars",
-              "the Black Wolf"
-            ],
-            "description": "Feodor Zakharov is Zoya Zakharova's father and the mastermind behind the plot. Once the head of Russia's military intelligence, he was reported killed by a high-explosive mortar round in Dagestan at age forty-eight but now operates in London under the alias David Mars, also known as the Black Wolf. He is orchestrating a biological false-flag attack against the West and considers his daughter a threat to his plans.",
-            "id": "feodor-zakharov-david-mars",
-            "name": "Feodor Zakharov",
-            "reveal": {
-              "chapter": 33
-            },
-            "role": "antagonist"
-          },
-          {
             "description": "Suzanne Brewer is a forty-one-year-old blond CIA Programs and Plans officer who runs the debriefing of Zoya Zakharova at a Virginia safe house. She oversees the Poison Apple program and serves as a handler for Agency assets, working under Deputy Director Matt Hanley on sensitive off-book operations.",
             "id": "suzanne-brewer",
             "name": "Suzanne Brewer",
@@ -4339,35 +4326,11 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Janice Won"
-            ],
-            "description": "Won Jang-Mi, known in the West as Janice Won, is a North Korean virologist working at a disease-prevention center in Stockholm.",
-            "id": "won-jang-mi-janice-won",
-            "name": "Won Jang-Mi",
-            "reveal": {
-              "chapter": 16
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Roger Fox is a British-accented man who interrogates Dirk Visser about Feodor Zakharov and a shell company account converted to Bitcoin. He operates with a bodyguard named Jon Hines and is connected to the kidnapping of the Dutch banker from CIA custody.",
             "id": "roger-fox",
             "name": "Roger Fox",
             "reveal": {
               "chapter": 11
-            },
-            "role": "antagonist"
-          },
-          {
-            "aliases": [
-              "Artyom Primakov"
-            ],
-            "description": "Roger Fox is Artyom Primakov, a Russian gangster from the Solntsevskaya Bratva's London brigade operating under forged UK papers. He serves as David Mars's operative and security figure, with Jon Hines as his permanent bodyguard. Primakov arranged a fellow prisoner's confession to free Hines from prison, then hired him.",
-            "id": "roger-fox-artyom-primakov",
-            "name": "Roger Fox",
-            "reveal": {
-              "chapter": 12
             },
             "role": "antagonist"
           },
@@ -4450,7 +4413,7 @@
             "role": "minor"
           },
           {
-            "description": "Walt Jenner runs the Special Activities Division's best paramilitary team. Hanley brings Jenner's crew as security to the Five Eyes event in Scotland. He leads Ground Branch operators in the assault on Castle Enrick.",
+            "description": "Walt Jenner runs the Special Activities Division's best paramilitary team. Hanley brings Jenner's crew as security to the Five Eyes event in Scotland.",
             "id": "walt-jenner",
             "name": "Walt Jenner",
             "reveal": {
