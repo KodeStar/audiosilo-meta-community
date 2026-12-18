@@ -3548,6 +3548,69 @@
           }
         ],
         "work": "mimic-me-2"
+      },
+      "recaps": {
+        "ending": "The battle for Arrdeam ends with Haliga and Verak dead, the corrupted octopus defeated, and Richard exposed as a Merconian spy before dying at the Baron's hands. Borealis reached the city and rained destruction, but its final fate is unknown. Damon's party of eight - Damon, Melina, Chester, Kristan, Marko, Lamora, Burt, and Katrin - leaves at dawn in a caravan of five carriages with spatial magic, heading to a hamlet where Renata and Franja wait safely about a week away. Chester pays Zec a large portion of his stored gear hoard. Zec and Dunja remain behind in Arrdeam. Damon remains Rebirth 2 Level 45 and cannot reborn to Rebirth 3 until Chester reaches Level 60, currently 54. Corruption has dropped to 0 percent but could return. Harkel, ruler of Markale and killer of Melina's husband and newborn, is tracking Damon through a communication orb and is coming for him, making Harkel's pursuit the open sequel thread.",
+        "in_short": "Damon, an exiled Scout-Trapper fused with a mimic named Chester, arrives in Arrdeam with the elf spellslinger Melina, who hunts Harkel for destroying her family and village. They establish a safehouse with shopkeepers Burt and Katrin, earn income selling loot to rebel nobles, and build power in the city dungeons. The four rulers of Arrdeam ignore warnings about a corruption spreading through the dungeon, and Borealis, an extinction-level monster, escapes and rains destruction on the city. A slaver army under Harkel also arrives. After a fierce battle in which Haliga and Verak are killed and Richard is exposed as a Merconian traitor, Damon's assembled party - Damon, Melina, Chester, Kristan, Marko, Lamora, Burt, and Katrin - departs Arrdeam at dawn in a caravan heading for a hamlet where Renata and Franja are safe. Harkel, who can track Damon through a communication orb, is coming for him.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Damon was an exiled Scout-Trapper from Eslant, fused with a mimic named Chester who lives on his shoulders and absorbs monsters to grant skills. He traveled with Melina, an elf spellslinger who seeks to kill Harkel for destroying her family and village. They reached Arrdeam, a walled city of half a million ruled by four leaders: Richard, Lamora, Verak, and Haliga.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: Damon and Melina settle in Arrdeam, renting an attic above shopkeeper Burt's shop and selling magical rings to rebel noble Zec for income. Damon confirms he cannot use human skill systems because he is a mimic, so he advances only through monster sources. They enter the city's water dungeon together and build strength. Kristan's group escapes Eslant after killing Baron-loyal guards and bluffing through checkpoints. Damon and Melina find a private dungeon compound with water and volcano portals and begin their first run.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon and Melina complete fifteen runs of Arrdeam's water dungeon, defeating its floor boss and earning rare gear including the Torrent Lance and Mistborn set. The party secures safe rooms in Burt's attic and trades loot among themselves. Damon commits to helping Burt and Katrin against the city's rulers after the Corpse Grinders blockade Burt's shop and Damon defends them.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The party enters the Wild Dungeon outside Arrdeam for fifteen runs and fights corrupted monsters, including a Hulking Ogre and a Shadowhorn. Eating corrupted monsters inflicts 2 percent corruption on Damon and Chester, which will manifest at 51 percent and become permanent at 100 percent. Damon unlocks Transmorph after symbiosis passes 25 percent. Melina reveals she is only second rebirth, not higher as Damon assumed, and that Harkel destroyed her prodigy village. Chester creates an independent Doppelganger body from black goo.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Damon meets the Mercenary Lord at the Noble Arena and learns Harkel rules Markale, a slaver city two months south, and is far stronger than they are. The four rulers block Arrdeam with a thousand soldiers and Borealis arrives, issuing an extinction-level warning to run. The four attack Damon's group in the square as Borealis looms overhead, creating a crisis on two fronts.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The party fights through the city as Haliga, the Blood Mother, controls the legion soldiers through a blood curse. Richard is exposed as a Merconian traitor who reported Damon's plans, enabling the invasion. Chester impersonates Lamora to parley with Richard, who wants to rule Arrdeam with humans as the majority backed by the slaver army. Harkel arrives as overall commander of the Hellhound mercenary army, and Melina recognizes him as the man who killed her husband and newborn and burned her village. The party retreats into the Hellhound camp to confront Harkel.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The party's full group - Damon, Melina, Chester, Kristan, Marko, Lamora, Burt, and Katrin - attacks the corrupted octopus in the city square. The battle ends with Haliga and Verak dead and the octopus defeated. Richard is dead, killed by the Baron. Kristan and Marko sign mercenary contracts with Harkel under the surname Harholt but remain loyal to Damon. The party interrogates Hegar, Harkel's son,; Harkel watches through a communication orb and can now track Damon. Duke Harholt is confirmed dead, killed by the Baron. The caravan of five carriages departs Arrdeam at dawn heading to a hamlet where Renata and Franja are safe. Harkel is coming for Damon.",
+            "through": {
+              "chapter": 45
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0CY33D7LB",
+            "type": "community"
+          }
+        ],
+        "work": "mimic-me-2"
       }
     },
     "mirror-dance": {
