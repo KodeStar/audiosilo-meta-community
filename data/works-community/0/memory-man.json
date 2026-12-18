@@ -3325,6 +3325,231 @@
         "work": "mimic-me"
       }
     },
+    "mimic-me-2": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A young Scout-Trapper exiled from Eslant and stranded on a monster-infested lake with no escape. Fused with a mimic named Chester, he carries a storage ring left by a departed friend and fights to survive while helping a companion hunt the one who destroyed her home.",
+            "id": "damon",
+            "name": "Damon",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "the mimic",
+              "Unique Mimic"
+            ],
+            "description": "A mimic fused to Damon's body, visible as eyestalks on his shoulders and able to take a pumpkin-imp form. He longs to gain a human form so he can leave Damon's body and move freely on his own.",
+            "id": "chester",
+            "name": "Chester",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An elf spellslinger with shimmering green eyes and wrist cuffs, exiled from Eslant and stranded on a monster-infested lake. She seeks to kill Harkel, who destroyed her family and village, and was formerly a magical zoologist who studied rare mimics.",
+            "id": "melina",
+            "name": "Melina",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A human-shaped body created from black goo that acts independently while Chester's main form remains fused to Damon. It copies Damon's appearance and can serve as a separate agent for scouting and deception.",
+            "id": "chester-doppelganger",
+            "name": "Chester's Doppelganger",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Bartholomew"
+            ],
+            "description": "A bald, wide-shouldered shopkeeper in Arrdeam's poor alley with a scar over one eye, wielding a spiked steel club and buckler. He runs a shop with few customers and deals with newcomers to the city.",
+            "id": "burt",
+            "name": "Burt",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Burt's wife, tall and muscular with long curly orange hair and freckles, wearing a red linen dress. She helps refurbish an attic safehouse for newcomers to Arrdeam.",
+            "id": "katrin",
+            "name": "Katrin",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A paranoid rebel noble at Arrdeam's Class Temple who pulls a dagger on first meeting but agrees to do business. He buys magical loot at premium prices and works with others seeking to change the city.",
+            "id": "zec",
+            "name": "Zec",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Zec's wife and an elemental caster, friendly toward elves. She moves in Arrdeam's social circles alongside her husband.",
+            "id": "dunja",
+            "name": "Dunja",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A pale elf haradi Light Priestess of Arrdeam and one of the city's four joint rulers. She is one of the four leaders who meet Damon and Melina in the forest and invite them to Arrdeam.",
+            "id": "lamora",
+            "name": "Lamora",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The human Battle Saint of Arrdeam and the weakest of the city's four rulers. He is one of the four leaders who meet Damon and Melina in the forest and invite them to Arrdeam.",
+            "id": "richard",
+            "name": "Richard",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A dark-skinned denari High Inquisitor of Arrdeam and one of the city's four rulers. He is one of the four leaders who meet Damon and Melina in the forest and invite them to Arrdeam.",
+            "id": "verak",
+            "name": "Verak",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A red-skinned garah Blood Mother of Arrdeam and one of the city's four rulers. She is one of the four leaders who meet Damon and Melina in the forest and invite them to Arrdeam.",
+            "id": "haliga",
+            "name": "Haliga",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Duke Harholt's adopted son and a blond spearman bound to the blood demon Superbian. He wields a spear in combat and commands battle skills including Crimson Tide, Critical Aura, Hoodwink, Crippling Velocity, and Puncture, first appearing alongside allies in a dungeon delve.",
+            "id": "kristan",
+            "name": "Kristan",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Kristan's adopted brother and Duke Harholt's adopted son, a skin-changer who can copy appearances and wields a war hammer. He is bound to the skin demon Tentigo and uses Seismic Wave with his hammer, first appearing alongside Kristan in a dungeon delve.",
+            "id": "marko",
+            "name": "Marko",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Renny"
+            ],
+            "description": "A tavern mistress and pickpocket traveling with a group fleeing Eslant. She is known as Rennie to her friends.",
+            "id": "renata",
+            "name": "Renata",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A tavern mistress traveling with a group fleeing Eslant. She is Aldon's former captive and the Duke's former favorite.",
+            "id": "franja",
+            "name": "Franja",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A human warrior in red and silver armor with a black and yellow hat, ashen hair, and piercing red eyes. She is connected to Battle Saint Richard and disdains elves and other species.",
+            "id": "asja",
+            "name": "Asja",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Harkel's son and head of Hellhounds Division 3, a mercenary force allied with Merconia. He is killed during an assault on a mercenary camp.",
+            "id": "hegar",
+            "name": "Hegar",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A figure from an elf's past who destroyed her family and village. She seeks to kill him for what he did, and he remains a sworn enemy she has not yet faced.",
+            "id": "harkel",
+            "name": "Harkel",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Lord of the Mist"
+            ],
+            "description": "An extinction-level corrupted monster that escapes from the dungeon and is at large. A colossal creature whose presence threatens an entire city.",
+            "id": "borealis",
+            "name": "Borealis",
+            "reveal": {
+              "chapter": 28
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A guard of Arrdeam's fourth order who confronts Damon's group at the Class Temple blockade and is knocked out by Chester with a sledgehammer.",
+            "id": "giovanni",
+            "name": "Giovanni",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Kristan and Marko's adoptive father and a Mercenary Lord who commands ghost mercenaries. He is killed by Baron Alfonse during a dungeon delve.",
+            "id": "duke-harholt",
+            "name": "Duke Harholt",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0CY33D7LB",
+            "type": "community"
+          }
+        ],
+        "work": "mimic-me-2"
+      }
+    },
     "mirror-dance": {
       "characters": {
         "characters": [
