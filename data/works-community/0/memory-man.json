@@ -4254,6 +4254,201 @@
       }
     },
     "mission-critical-mark-greaney": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Violator"
+            ],
+            "description": "Court Gentry, known by the callsign Violator, is a CIA singleton asset and contract agent. A former Special Activities Division operative, he is a skilled pilot and fighter. Aboard a CIA Gulfstream at RAF Ternhill in the UK, he takes control of the damaged aircraft during an armed attack, treats an injured crew member, and arms himself to pursue the captured prisoner.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Zoya Zakharova is a brunette Russian woman held at a CIA safe house in Virginia for four months, speaking flawless unaccented English. She is the daughter of Feodor Zakharov, head of Russian military intelligence, killed by a high-explosive mortar round at age forty-eight. While confined, she reviews a file on her father's death and identifies a GRU officer named Vladimir in photos from the scene.",
+            "id": "zoya-zakharov",
+            "name": "Zoya Zakharova",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Feodor Zakharov is Zoya Zakharova's father, the former head of Russia's military intelligence, the GRU. He was killed at age forty-eight by a high-explosive mortar round in Dagestan. His death file is shown to Zoya at a CIA safe house, where she identifies a GRU officer named Vladimir in photographs from the scene.",
+            "id": "feodor-zakharov",
+            "name": "Feodor Zakharov",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Suzanne Brewer is a forty-one-year-old blond CIA Programs and Plans officer who runs the debriefing of Zoya Zakharova at a Virginia safe house. She oversees the Poison Apple program and serves as a handler for Agency assets, working under Deputy Director Matt Hanley on sensitive off-book operations.",
+            "id": "suzanne-brewer",
+            "name": "Suzanne Brewer",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Matt Hanley is the CIA Deputy Director of Operations and creator of the Poison Apple program. He arrives at the Great Falls safe house after the attack and runs an off-book mole hunt within the Agency. He keeps the identity of a suspected traitor secret from Brewer and originally recalls Court Gentry to eliminate the traitor.",
+            "id": "matt-hanley",
+            "name": "Matt Hanley",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Romantic"
+            ],
+            "description": "Zack Hightower, known by the code name Romantic, is a former Navy SEAL and Special Activities Division Ground Branch team leader. He is Court Gentry's former team leader and now works as a contract agent for Matthew Hanley, running surveillance on suspected Agency leaks as part of the off-book mole hunt.",
+            "id": "zack-hightower",
+            "name": "Zack Hightower",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Won Jang-Mi is a thirty-six-year-old North Korean scientist who works at a Pyongyang institute that serves as a front for her country's chemical and biological weapons program. She focuses on pneumonic plague and hemorrhagic fever and has spent six years training in Greece, Iran, Syria, and Russia.",
+            "id": "won-jang-mi",
+            "name": "Won Jang-Mi",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Roger Fox is a British-accented man who interrogates Dirk Visser about Feodor Zakharov and a shell company account converted to Bitcoin. He operates with a bodyguard named Jon Hines and is connected to the kidnapping of the Dutch banker from CIA custody.",
+            "id": "roger-fox",
+            "name": "Roger Fox",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Jon Hines is Roger Fox's bodyguard and enforcer, a former British soldier and boxer. He beats Dirk Visser during interrogation at the Rauceby hospital and serves as a violent lieutenant in the kidnapping operation targeting the Dutch banker.",
+            "id": "jon-hines",
+            "name": "Jon Hines",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Charlie Jones is the top figure in the Nottingham underworld and head of the Nottingham Syndicate. He meets Court Gentry at the Forty-three Angels Row pub and reveals that a London solicitor working for Russians handled the hiring of the shooters who attacked Ternhill and Rauceby.",
+            "id": "charlie-jones",
+            "name": "Charlie Jones",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Terry Cassidy is a London solicitor who serves as a middleman for Russian interests in the criminal underworld. He hired the Nottingham Syndicate to carry out the Ternhill and Rauceby operations and his client list includes David Mars. Cassidy conducts business at the Red Lion Club.",
+            "id": "terry-cassidy",
+            "name": "Terry Cassidy",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Arthur Kravchek"
+            ],
+            "description": "Arkady Kravchenko, known as Arthur Kravchek, is a Ukrainian ex-SVR contract agent and charter pilot who operates a company set up by the SVR. He flies a Cessna Citation Sovereign and is pressured by Zoya Zakharova into flying her from Washington Dulles to London.",
+            "id": "arkady-kravchenko",
+            "name": "Arkady Kravchenko",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Marty Wheeler is the assistant deputy director of Support at the CIA and a close friend of Matt Hanley from their Green Beret days. He is one of four suspects in the internal mole investigation and is present at the Great Falls safe house after the attack.",
+            "id": "marty-wheeler",
+            "name": "Marty Wheeler",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lucas Renfro is the CIA Deputy Director of Support and a former congressional staffer. A political rival of Matt Hanley, he blames Operations for the intelligence leak and is one of four suspects targeted by the off-book mole hunt run by Hanley and Brewer.",
+            "id": "lucas-renfro",
+            "name": "Lucas Renfro",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Uncle Vladi"
+            ],
+            "description": "Vladimir, called Uncle Vladi by Zoya Zakharova, is a GRU officer who appears in photographs standing near the body of Feodor Zakharov. Zoya identifies him from her father's death file at a CIA safe house, though she does not yet know his connection to the current threat.",
+            "id": "vladimir",
+            "name": "Vladimir",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Dirk Visser is a Dutch banker working in Luxembourg who serves as a private banker. He is the hooded prisoner delivered to MI6 officer Palmer at RAF Ternhill, then snatched by attackers in a black van during an armed assault on the tarmac.",
+            "id": "dirk-visser",
+            "name": "Dirk Visser",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Walt Jenner runs the Special Activities Division's best paramilitary team. Hanley brings Jenner's crew as security to the Five Eyes event in Scotland.",
+            "id": "walt-jenner",
+            "name": "Walt Jenner",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Vladimir Belyakov is a Russian billionaire in London. Zoya Zakharova says he was present at her father's death in Dagestan and that he led her to Terry Cassidy.",
+            "id": "vladimir-belyakov",
+            "name": "Vladimir Belyakov",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Yuri Kuznetzov is a Solntsevskaya Bratva Vory made man identified as an owner of offshore corporations on Terry Cassidy's client list.",
+            "id": "yuri-kuznetzov",
+            "name": "Yuri Kuznetzov",
+            "reveal": {
+              "chapter": 38
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07L16HDFL",
+            "type": "community"
+          }
+        ],
+        "work": "mission-critical-mark-greaney"
+      },
       "recaps": {
         "ending": "Matt Hanley remains CIA Deputy Director of Operations and retains control of Poison Apple. Suzanne Brewer survives a neck and shoulder wound at Castle Enrick; Hanley warns her that if Court dies under suspicious circumstances he will send Zack after her. Zack Hightower remains Hanley's enforcer and blocks Court from reaching Zoya, who is furious that Court killed her father instead of letting her do it. Court Gentry, his left hand casted, declines to stay with the team and leaves to go solo, parting from Zack with Watch your six, Violator and Night Train. Zoya Zakharova survives multiple gunshot wounds and surgery but is estranged from Court and refuses to speak to him. Won Jang-Mi remains in CIA custody as a North Korean asset, her final fate unresolved. Terry Cassidy's fate is also unresolved. The identity of the shooter who killed Feodor Zakharov is never established.",
         "in_short": "Court Gentry, a CIA asset known as Violator, pursues banker Dirk Visser, kidnapped at RAF Ternhill, while Zoya Zakharova, daughter of the deceased GRU chief Feodor Zakharov, escapes a Virginia safe house and travels to London. In London they converge on solicitor Terry Cassidy and learn Feodor Zakharov is alive as David Mars, planning a biological false-flag attack at the Five Eyes conference in Scotland. The CIA mole is Marty Wheeler. Court rescues Zoya from her father, and shoots down a crop duster carrying the plague weapon over Loch Ness. Zakharov surrenders at Castle Enrick as a ruse while his team releases plague spores and plants C-4. Court disarms the bomb one-handed; Zakharov is killed by an unknown shooter; Zoya is shot but survives. Estranged from Court, Zoya lives while Court goes solo and Hanley keeps Poison Apple running.",
