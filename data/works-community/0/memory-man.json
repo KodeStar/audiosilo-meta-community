@@ -3492,7 +3492,7 @@
             "role": "minor"
           },
           {
-            "description": "Harkel's son and head of Hellhounds Division 3, a mercenary force allied with Merconia. He is killed during an assault on a mercenary camp.",
+            "description": "Harkel's son and head of Hellhounds Division 3, a mercenary force allied with Merconia.",
             "id": "hegar",
             "name": "Hegar",
             "reveal": {
@@ -3531,7 +3531,7 @@
             "role": "minor"
           },
           {
-            "description": "Kristan and Marko's adoptive father and a Mercenary Lord who commands ghost mercenaries. He is killed by Baron Alfonse during a dungeon delve.",
+            "description": "Kristan and Marko's adoptive father and a Mercenary Lord who commands ghost mercenaries.",
             "id": "duke-harholt",
             "name": "Duke Harholt",
             "reveal": {
