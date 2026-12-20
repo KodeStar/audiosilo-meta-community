@@ -1599,6 +1599,306 @@
       }
     },
     "tom-clancys-op-center-2-mirror-image": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Minister of the Interior, a hard-line nationalist who reveres Stalin and whose father was one of Stalin's bodyguards. He plans a covert operation from the St. Petersburg Operations Center while publicly congratulating the new president and holds compromising material on the officials present.",
+            "id": "nikolai-dogin",
+            "name": "Nikolai Dogin",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Foreign Minister who won the Russian presidential election and Nikolai Dogin's political rival.",
+            "id": "kiril-zhanin",
+            "name": "Kiril Zhanin",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A heavyset official with a loud voice present at Nikolai Dogin's Kremlin meeting of seven officials. He is in the room when Dogin unveils the St. Petersburg Operations Center and raises the topic of sharing compromising material.",
+            "id": "viktor-mavik",
+            "name": "Viktor Mavik",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A British DI6 agent and Cambridge graduate in Russian literature who works under a comic book publisher cover. He retrieves microfilm in Moscow and travels to St. Petersburg to investigate covert activity at the Hermitage.",
+            "id": "keith-fields-hutton",
+            "name": "Keith Fields-Hutton",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Fields-Hutton's handler who recruited him and found Andrei, a waiter and former soldier wounded in Afghanistan who shuttles microfilm between buried operatives.",
+            "id": "peggy",
+            "name": "Peggy",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A waiter at the Rossiya Hotel in Moscow and a former soldier wounded in Afghanistan. He shuttles microfilm between buried operatives for British agent Keith Fields-Hutton and serves as his on-the-ground contact.",
+            "id": "andrei",
+            "name": "Andrei",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Op-Center staff member and press officer who interacts with both Director Hood and Deputy Director Rodgers. She has personal feelings for Hood and observes the full staff meeting when Hood returns from Los Angeles.",
+            "id": "ann-farris",
+            "name": "Ann Farris",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A senior official who directs Op-Center, a high-security operations facility near Andrews Air Force Base. A former Mayor of Los Angeles and banker, he is known for scrupulous honesty and nicknamed Pope Paul. He is departing for vacation and leaves Deputy Director Mike Rodgers in charge for the week, disagreeing with Rodgers over how aggressively Op-Center should act without congressional approval.",
+            "id": "paul-hood",
+            "name": "Paul Hood",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Deputy Director of Op-Center and a former military officer with a Ph.D. in world history. He favors aggressive unilateral action and serves as acting director while Paul Hood is on vacation. He believes Op-Center should be more assertive on the world stage and faces internal political resistance from Washington bureaucrats.",
+            "id": "mike-rodgers",
+            "name": "Mike Rodgers",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Security Director at the Operations Center, a short lean spetsnaz officer with a thick mustache and twenty years in special forces. He personally hunts the spy who planted a transmitter at the facility's reception door.",
+            "id": "leonid-rossky",
+            "name": "Leonid Rossky",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Intelligence Chief at Op-Center, a wheelchair user from Mississippi who lost his wife and legs in the 1983 Beirut Embassy bombing. He tracks Russian military buildup near Ukraine and Poland and provides satellite imagery analysis.",
+            "id": "bob-herbert",
+            "name": "Bob Herbert",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A cryptologist at Op-Center who analyzes intercepted codes and communications. She examines the bagel order intercept as a possible code.",
+            "id": "lynne-dominick",
+            "name": "Lynne Dominick",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A general and former cosmonaut who commands the St. Petersburg Operations Center. He distrusts his subordinate Colonel Rossky's rogue activities and confronts him over them.",
+            "id": "sergei-orlov",
+            "name": "Sergei Orlov",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A six-foot-four Cossack general and twice world champion and Olympic pistol shooter who commands forces at the Belgorod base near the Russia-Ukraine border. He is allied with Dogin and Shovich to provoke conflict in Eastern Europe.",
+            "id": "mikhail-kosigan",
+            "name": "Mikhail Kosigan",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A mobster and pilot of the PS-89 monoplane at the Belgorod base, allied with Dogin and Kosigan. He proposes a terrorist attack on an American civilian target to keep the United States out of Eastern Europe while Russian forces move into the region.",
+            "id": "dmitri-shovich",
+            "name": "Dmitri Shovich",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Grozny cell operative, a tall white-haired white-bearded Russian native who detonates the Queens-Midtown Tunnel bomb, killing over 200 people. He escapes to a safe house, then surrenders and demands the United States take no action in Eastern Europe.",
+            "id": "eival-ekdol",
+            "name": "Eival Ekdol",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Striker team member from Lubbock, Texas, who is blond and beaming. He was previously bumped from a mission when Rodgers took his place and now prepares for a seven-person mission to Helsinki and St. Petersburg.",
+            "id": "david-george",
+            "name": "David George",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A new Striker recruit recently seconded from SEAL training to replace a man lost in North Korea. She joins the seven-person mission to Helsinki and St. Petersburg and receives leadership advice from Lieutenant Colonel Squires before deployment.",
+            "id": "sondra-devonne",
+            "name": "Sondra DeVonne",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lieutenant Colonel and Striker team leader, a Jamaican-born soccer enthusiast after whom the team is named. He leads six Striker team members to Quantico for transport to Helsinki and St. Petersburg and is married with a young son named Billy.",
+            "id": "charlie-squires",
+            "name": "Charlie Squires",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Paul Hood's wife, who tells him he needs to be more present for their children Alexander and Harleigh. She challenges his absence from family life and pushes him to prioritize family over work.",
+            "id": "sharon-hood",
+            "name": "Sharon Hood",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sergei Orlov's son, a twenty-three-year-old Junior Lieutenant and spetsnaz officer on Sakhalin Island. He is called by his father to lead a unit for a mission in Vladivostok and resents his father's legacy of protecting the Orlov name.",
+            "id": "nikita-orlov",
+            "name": "Nikita Orlov",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Sergeant and Striker team member who helps inventory gear aboard the C-141B StarLifter as the team deploys to Helsinki for its mission to intercept the train.",
+            "id": "chick-grey",
+            "name": "Chick Grey",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young Ministry of Security interrogator who arrests Andrei Volko in Moscow and confronts him with evidence of his work for a British spy. He offers Volko a deal to work as a double agent and plans to escort him to St. Petersburg.",
+            "id": "pogodin",
+            "name": "Pogodin",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A spetsnaz intelligence operative who surveils Helsinki with her dog Ruthie and reports to Colonel Rossky. She watches American operatives at the Presidential Palace and tracks their movements in St. Petersburg.",
+            "id": "valya-saparov",
+            "name": "Valya Saparov",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Striker radio operator and veteran with a judo black belt, a Hawaiian mother and Japanese father. He handles mission communications, reporting train position via TAC-Sat during the mission.",
+            "id": "ishi-honda",
+            "name": "Ishi Honda",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Private and Striker team member who descends the cliff with Squires and helps rig the train with C-4.",
+            "id": "terrence-newmeyer",
+            "name": "Terrence Newmeyer",
+            "reveal": {
+              "chapter": 49
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Private and Striker team member who gets stuck to the cliff ice during the descent and is freed by his teammates. He is nicknamed Pups.",
+            "id": "walter-pupshaw",
+            "name": "Walter Pupshaw",
+            "reveal": {
+              "chapter": 49
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Russian mafia operative working at the Bestonia Bagel Shop in Brighton Beach. He receives a special order from the shop's owner and retrieves equipment from a locker with a false back in preparation for an operation.",
+            "id": "herman-josef",
+            "name": "Herman Josef",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A general based in Berlin who controls a stored Il-76T transport aircraft. The jet was bought by the Shah of Iran, sold clandestinely to the United States, and gutted for spy-plane use. This is the first time it will carry American troops and spend eight hours over Russian airspace.",
+            "id": "david-perel",
+            "name": "David Perel",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An attorney who handles congressional and political clearances for Op-Center. He reveals that Striker has been sent to Russia and that the captured bomber Eival Ekdol was not acting alone. He works to secure congressional approval for the Striker mission.",
+            "id": "lowell-coffey",
+            "name": "Lowell Coffey",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A JSDF Sergeant and FBI agent Simon Lee's partner in Tokyo.",
+            "id": "ken-sawara",
+            "name": "Ken Sawara",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A sixty-four-year-old general who commands the Mosquito unit. The Mosquito is a stealth aircraft being transported to Hokkaido to support the Striker extraction.",
+            "id": "donald-robertson",
+            "name": "Donald Robertson",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0050E3S5A",
+            "type": "community"
+          }
+        ],
+        "work": "tom-clancys-op-center-2-mirror-image"
+      },
       "recaps": {
         "ending": "Dogin is dead by suicide, the money train is destroyed at the Obernaya Gorge, and Generals Kosigan and Mavik are court-martialed. President Zhanin remains in power and Russian troops have entered Ukraine without NATO entering Poland. Lieutenant Colonel Charlie Squires is dead; Sergeant Chick Grey and Privates Sondra DeVonne, Ishi Honda, Terrence Newmeyer, and Walter Pupshaw survive. Junior Lieutenant Nikita Orlov survives, is wounded, extracted to Hokkaido, and returned to Russia, where his father General Sergei Orlov plans to assign him to a special force hunting Shovich. Peggy James kills Valya Saparov and Colonel Rossky at the Hermitage, and escapes to Helsinki. David George escapes St. Petersburg and reunites with Peggy at the Finnish National Theater. Op-Center's covert operation in Russia remains concealed from CIA Director Larry Rachlin. Paul Hood vacations in St. Petersburg with his wife Sharon and children Alexander and Harleigh, walking in a park with General Orlov to establish post-book cooperation. Mike Rodgers attends Squires's funeral, salutes Hood, and prepares to recommend a new Striker commander. Shovich remains at large on a fake passport, and Peggy James's departure plans from Helsinki are undecided.",
         "in_short": "Interior Minister Nikolai Dogin, allied with General Kosigan and mobster Dmitri Shovich, plots to rebuild the Soviet empire by provoking war in Eastern Europe and terrorizing America into staying out. Op-Center Director Paul Hood sends the Striker team to intercept a train carrying six billion dollars in American currency from Vladivostok. The train is destroyed in a gorge, killing Striker commander Charlie Squires, and Dogin commits suicide as his coup collapses. Kosigan and Mavik are court-martialed, Shovich escapes, and Hood establishes cooperation with General Sergei Orlov to hunt the remaining conspirators.",
