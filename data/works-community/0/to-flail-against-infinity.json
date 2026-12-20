@@ -1598,6 +1598,88 @@
         "work": "tolstoy-the-death-of-ivan-ilyich-master-and-man"
       }
     },
+    "tom-clancys-op-center-2-mirror-image": {
+      "recaps": {
+        "ending": "Dogin is dead by suicide, the money train is destroyed at the Obernaya Gorge, and Generals Kosigan and Mavik are court-martialed. President Zhanin remains in power and Russian troops have entered Ukraine without NATO entering Poland. Lieutenant Colonel Charlie Squires is dead; Sergeant Chick Grey and Privates Sondra DeVonne, Ishi Honda, Terrence Newmeyer, and Walter Pupshaw survive. Junior Lieutenant Nikita Orlov survives, is wounded, extracted to Hokkaido, and returned to Russia, where his father General Sergei Orlov plans to assign him to a special force hunting Shovich. Peggy James kills Valya Saparov and Colonel Rossky at the Hermitage, and escapes to Helsinki. David George escapes St. Petersburg and reunites with Peggy at the Finnish National Theater. Op-Center's covert operation in Russia remains concealed from CIA Director Larry Rachlin. Paul Hood vacations in St. Petersburg with his wife Sharon and children Alexander and Harleigh, walking in a park with General Orlov to establish post-book cooperation. Mike Rodgers attends Squires's funeral, salutes Hood, and prepares to recommend a new Striker commander. Shovich remains at large on a fake passport, and Peggy James's departure plans from Helsinki are undecided.",
+        "in_short": "Interior Minister Nikolai Dogin, allied with General Kosigan and mobster Dmitri Shovich, plots to rebuild the Soviet empire by provoking war in Eastern Europe and terrorizing America into staying out. Op-Center Director Paul Hood sends the Striker team to intercept a train carrying six billion dollars in American currency from Vladivostok. The train is destroyed in a gorge, killing Striker commander Charlie Squires, and Dogin commits suicide as his coup collapses. Kosigan and Mavik are court-martialed, Shovich escapes, and Hood establishes cooperation with General Sergei Orlov to hunt the remaining conspirators.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Op-Center is a high-security operations facility near Andrews Air Force Base directed by Paul Hood. It commands Striker, a twelve-person tactical strike team based at Quantico.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "text": "Minister of the Interior Nikolai Dogin meets with seven officials in his Kremlin office and reveals the St. Petersburg Operations Center, a reconnaissance and communications facility hidden behind a TV studio front at the Hermitage, scheduled to go online Monday night. Dogin says he has collected compromising information on potential allies and rivals for six months and will share it with the group. Foreign Minister Kiril Zhanin has won the Russian presidential election and is Dogin's rival. Dogin leaves to meet President Zhanin and place a call that will set world-changing events in motion, preparing a covert operation while publicly congratulating the new president.",
+            "through": {
+              "chapter": 1
+            }
+          },
+          {
+            "text": "British DI6 agent Keith Fields-Hutton travels to St. Petersburg to investigate covert activity at the Hermitage and finds a keypad-secured door marked as the future home of an Arts for Children TV service. He places a peso transmitter under the door to probe for motion detection, but Operations Center Security Director Colonel Rossky finds the transmitter and concludes a spy is nearby. Fields-Hutton is then assassinated by VX nerve agent administered by an unidentified woman who approaches him with a Jack Russell terrier, pours contaminated water on a dog-bite wound, and watches him die. His murder removes the only Western observer inside the Hermitage operation.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "text": "Russian mafia operative Herman Josef delivers explosives to multiple locations in New York, and Grozny cell operative Eival Ekdol detonates a bomb at the Queens-Midtown Tunnel, killing over 200 people and collapsing the tunnel roof. President Lawrence agrees to Ekdol's demand that the United States take no action in Eastern Europe, and Ekdol surrenders. Op-Center decodes a bagel order as a map linking St. Petersburg to the New York attack and concludes Fields-Hutton was murdered.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "text": "Op-Center Director Paul Hood returns from vacation and authorizes the Striker mission to St. Petersburg to dismantle the covert operation. The Operations Center beneath the Hermitage goes online under General Sergei Orlov, a former cosmonaut who distrusts his subordinate Colonel Rossky's rogue activities. Dogin orders Orlov to monitor a Gulfstream jet flying from the South Pacific to Tokyo and then Vladivostok, personally controlling the cargo operation and bypassing normal chains of command.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "text": "The Gulfstream's cargo is unloaded by spetsnaz troops at Vladivostok and loaded onto a train guarded by Junior Lieutenant Nikita Orlov, General Sergei Orlov's son, who is ordered to move the train north toward Bira and protect the cargo at all costs. Op-Center concludes Dogin built a sophisticated intelligence operation in St. Petersburg and authorizes Striker to reconnoiter the train pending presidential approval. A DI6 agent named Andrei Volko travels to St. Petersburg under threat after his British contact is killed, but is confronted at gunpoint on the Red Arrow Express. Striker deploys to Helsinki with a truncated seven-person roster due to congressional limits.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Dogin and Kosigan drive the incursion while Zhanin reacts. A pipe bomb explodes at a Polish Communist Party newspaper office in Przemysl, killing two editors, and 150,000 Russian troops enter Ukraine under Kosigan while President Zhanin is caught off guard. Congress denies any change to the Striker mandate, and Op-Center's charter leaves the team reporting to Deputy Director Mike Rodgers.",
+            "through": {
+              "chapter": 37
+            }
+          },
+          {
+            "text": "The full Dogin-Kosigan plot is exposed: blow up a Polish Communist newspaper office, provoke counterattacks, revive Solidarity, create a refugee crisis, and use Russian troops to occupy Poland and then other nations. The crates on Nikita Orlov's train contain six billion dollars in American currency. Colonel Rossky has betrayed Orlov, monitoring Center communications through a system installed by the late Pavel Odina and reporting directly to Dogin. Rossky begins planning to assume control of the Operations Center, and Orlov must choose between stopping the money train and protecting his son.",
+            "through": {
+              "chapter": 44
+            }
+          },
+          {
+            "text": "Sergeant Chick Grey captures the locomotive, knocks out the engineer, and accelerates the train away from the Strikers' position. General Sergei Orlov proposes to Hood that the train guards stand down so Striker can seize the money cargo as evidence of corruption by a few powerful Russians rather than the legal government. Op-Center debates whether to trust Orlov's offer.",
+            "through": {
+              "chapter": 56
+            }
+          },
+          {
+            "text": "Squires stays aboard while Grey, Newmeyer, and Nikita are extracted. At the Hermitage, Peggy James is cornered by operative Valya Saparov. Peggy shoots Rossky dead, and Peggy escapes.",
+            "through": {
+              "chapter": 71
+            }
+          },
+          {
+            "text": "Interior Minister Dogin puts a pistol to his temple and commits suicide at his desk after the train is destroyed and his coup collapses. Generals Kosigan and Mavik are court-martialed. Mobster financier Dmitri Shovich escapes on a fake passport with his money lost on the train and remains at large. Peggy James escapes St. Petersburg through the Finland Station, reaches Helsinki, and reunites with David George at the Finnish National Theater. Junior Lieutenant Nikita Orlov survives his wounds and is returned to Russia, where his father General Sergei Orlov plans to assign him to a special force hunting Shovich. Paul Hood vacations in St. Petersburg with his wife Sharon and children Alexander and Harleigh, walking in a park with General Orlov to establish post-book cooperation. Mike Rodgers attends Squires's funeral and salutes Hood.",
+            "through": {
+              "chapter": 78
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0050E3S5A",
+            "type": "community"
+          }
+        ],
+        "work": "tom-clancys-op-center-2-mirror-image"
+      }
+    },
     "tom-jones": {
       "characters": {
         "characters": [
