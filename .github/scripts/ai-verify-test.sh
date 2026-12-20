@@ -265,8 +265,10 @@ grep -qF 'cannot be given a time limit' "$WORK/notimeout/comment.md" 2>/dev/null
 # reached" error result, exit 1), `trace429` (a stack trace's ":429:" on stderr,
 # exit 1), `api429` (the CLI's "API Error: 429 {...}" with no other limit words,
 # exit 1), `usagereached` (the CLI's "Claude AI usage limit reached|<epoch>"
-# error result, exit 1) or `status429` (an error result whose only 429 is its
-# api_error_status, exit 1). It appends one `<token>|<fallback variable>` line
+# error result, exit 1), `status429` (an error result whose only 429 is its
+# api_error_status, exit 1), `hourlimit` (the CLI's "5-hour limit reached ∙
+# resets 3pm" error result, exit 1) or `weeklyreached` (the CLI's "Weekly limit
+# reached" error result, exit 1). It appends one `<token>|<fallback variable>` line
 # per call to $OUTDIR/tokens.txt, so a case reads which token reached the CLI
 # and that the fallback variable did not.
 TOKEN_BIN="$WORK/bin-token"
@@ -309,6 +311,12 @@ usagereached)
   exit 1 ;;
 status429)
   printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"API Error: request rejected","api_error_status":429}'
+  exit 1 ;;
+hourlimit)
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"5-hour limit reached ∙ resets 3pm"}'
+  exit 1 ;;
+weeklyreached)
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"Weekly limit reached"}'
   exit 1 ;;
 *) printf '%s' "$pass" ;;
 esac
@@ -358,7 +366,7 @@ fb() {
 fb limited-then-fallback "$CONTEXT" 0 "$P $F" 'AI verification: passed' "$RETRIED" \
   'log:the fallback Claude subscription answered' -- \
   CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited
-for mode in stderr429 api429 usagereached status429; do
+for mode in stderr429 api429 usagereached status429 hourlimit weeklyreached; do
   fb "$mode-is-a-limit" "$CONTEXT" 0 "$P $F" 'AI verification: passed' "$RETRIED" -- \
     CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=$mode
 done
