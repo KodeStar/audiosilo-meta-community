@@ -134,14 +134,10 @@ core's. The transport prefers the `ANTHROPIC_API_KEY` secret (billed per pull
 request) and falls back to the Claude Code CLI on `CLAUDE_CODE_OAUTH_TOKEN`, the
 subscription meta-sync's resolver shares (meta-sync#63). An optional second
 subscription's token, `CLAUDE_CODE_OAUTH_TOKEN_FALLBACK`, is tried once when the
-primary's run is refused for a usage or rate limit (`USAGE_LIMIT_RE`, meta-sync's
-`usageLimitRE` in ERE, read from the CLI's own error signal only), and nothing
-else makes it switch; alone it is simply the token. As in core, the CLI sees only
-the token it runs on, the two attempts share one 900-second limit, a skip's text
-is redacted of every credential, and a verdict the fallback answered ends with
-core's note saying so; which one answered never moves the reuse key. The
-community's own part: the limit is per chunk, and once the primary is limited
-the later chunks of the run go straight to the fallback.
+primary's run is refused for a usage or rate limit, as in core (the script's
+header has the rules); the community's own part is that the shared 900-second
+limit is per chunk, and once the primary is limited the later chunks of the run
+go straight to the fallback.
 The comment's pass note and flag lead are core's bot-origin ones for every pull
 request: the steward merges a data-only pull request on a pass and never while
 flagged, so neither calls the verdict advisory (the pass note adds that a fork's

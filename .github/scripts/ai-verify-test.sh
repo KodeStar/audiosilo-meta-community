@@ -410,8 +410,7 @@ fb chunks-both-limited "$TWO" 1 "$P $F $F" "Both Claude subscriptions hit a usag
 
 # The fallback's attempt gets the time the primary's left of the chunk's 900
 # seconds, not a fresh 900 (core's TestAIVerifyFallbackSharesTheTimeLimit).
-invoke fb-time "$CONTEXT" PATH="$TOKEN_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=p CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=f MODE_p=slowlimited \
-  || fail "fb-time: ai-verify.sh exited non-zero: $(cat "$WORK/fb-time/log.txt")"
+run fb-time "$CONTEXT" PATH="$TOKEN_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=p CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=f MODE_p=slowlimited
 LIMITS=()
 while read -r _ limit _; do LIMITS+=("$limit"); done < "$WORK/fb-time/timeout-args.txt"
 # The first is 900 less any second SECONDS ticked over between the deadline and

@@ -266,16 +266,16 @@ usage_limited() {
 }
 
 # The subscriptions to try, in order. A fallback equal to the primary is the
-# same subscription and would only be refused again. CLI_SLOT_COUNT is how many
-# were configured: judge drops a limited primary from CLI_SLOTS for the chunks
-# after it, and a limit on the fallback then still means both were limited.
-# CLI_LIMITS gathers every limit the run met, for a skip's reason.
+# same subscription and would only be refused again. CLI_LIMITS gathers every
+# limit the run met, for a skip's reason, across its chunks: a limit nothing
+# answered after ends the run, so CLI_LIMITS still set when a later chunk starts
+# means the primary was limited and the fallback answered, and judge then skips
+# the primary.
 CLI_SLOTS=()
 [ -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" ] || CLI_SLOTS+=(primary)
 if [ -n "${CLAUDE_CODE_OAUTH_TOKEN_FALLBACK:-}" ] && [ "$CLAUDE_CODE_OAUTH_TOKEN_FALLBACK" != "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
   CLI_SLOTS+=(fallback)
 fi
-CLI_SLOT_COUNT=${#CLI_SLOTS[@]}
 CLI_LIMITS=""
 
 # judge sends one request - SYSTEM plus the untrusted USER_MSG - and leaves the
@@ -372,6 +372,8 @@ judge() {
     CLI_DEADLINE=$((SECONDS + CLI_MAX_TIME))
     CLI_LIMITED=false
     for CLI_SLOT in "${CLI_SLOTS[@]}"; do
+      # A primary limited on an earlier chunk: this one goes straight to the fallback.
+      [ "$CLI_SLOT" != primary ] || [ -z "$CLI_LIMITS" ] || continue
       if [ "$CLI_SLOT" = fallback ]; then
         if [ -n "$CLI_LIMITS" ]; then
           FALLBACK_NOTE="_The primary Claude subscription hit a usage limit, so this ran on the fallback subscription._"
@@ -391,13 +393,11 @@ judge() {
       CLI_LIMITED=true
       CLI_LIMITS="${CLI_LIMITS:+${CLI_LIMITS}; }${CLI_SLOT}: $(cli_detail)"
       echo "ai-verify: the ${CLI_SLOT} Claude subscription hit a usage limit" >&2
-      # The later chunks go straight to the fallback, when there is one.
-      [ "$CLI_SLOT" != primary ] || [ "${#CLI_SLOTS[@]}" -lt 2 ] || CLI_SLOTS=(fallback)
     done
 
     if [ "$CLI_LIMITED" = true ]; then
       FALLBACK_NOTE=""
-      if [ "$CLI_SLOT_COUNT" -gt 1 ]; then
+      if [ "${#CLI_SLOTS[@]}" -gt 1 ]; then
         skip "Both Claude subscriptions hit a usage limit (${CLI_LIMITS})."
       fi
       CLI_LIMIT_REASON="The Claude subscription hit a usage limit (${CLI_LIMITS})."
