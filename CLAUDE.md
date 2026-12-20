@@ -132,15 +132,20 @@ name with a community prompt: the transport, the untrusted-data handling, the
 verdict parse and the comment render are copied and must stay in step with
 core's. The transport prefers the `ANTHROPIC_API_KEY` secret (billed per pull
 request) and falls back to the Claude Code CLI on `CLAUDE_CODE_OAUTH_TOKEN`, the
-subscription meta-sync's resolver shares (meta-sync#63).
+subscription meta-sync's resolver shares (meta-sync#63). An optional second
+subscription's token, `CLAUDE_CODE_OAUTH_TOKEN_FALLBACK`, is tried once when the
+primary's run is refused for a usage or rate limit, as in core (the script's
+header has the rules); the community's own part is that the shared 900-second
+limit is per chunk, and once the primary is limited the later chunks of the run
+go straight to the fallback.
 The comment's pass note and flag lead are core's bot-origin ones for every pull
 request: the steward merges a data-only pull request on a pass and never while
 flagged, so neither calls the verdict advisory (the pass note adds that a fork's
 pull request, which the steward only lists, is a maintainer's to merge), and the
 flag lead stays ONE line
 ending in a colon (the steward's `watcher.FindingOf` drops it as the line that
-does). `bash .github/scripts/ai-verify-test.sh` tests that transport, the note
-and the lead with stub `claude`, `curl` and `timeout` (core's
+does). `bash .github/scripts/ai-verify-test.sh` tests that transport and its
+fallback, the note and the lead with stub `claude`, `curl` and `timeout` (core's
 `scripts/aiverify_test.go` cases; this repository has no Go module), and
 check.yml's `structure` job runs it. With the key set, ai-verify.yml skips the
 CLI install. `.github/scripts/ai-verify-context.sh` renders the changed ENTRIES

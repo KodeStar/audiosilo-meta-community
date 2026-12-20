@@ -5,11 +5,14 @@
 #
 # The community repository has no Go module, so these are the shell half of core's
 # scripts/aiverify_test.go cases for the shared transport (TestAIVerifyPrefersTheAPIKey,
-# TestAIVerifyAPIRequestIsNeverAnArgument, TestAIVerifyLeavesNoTempFiles) and the
+# TestAIVerifyAPIRequestIsNeverAnArgument, TestAIVerifyLeavesNoTempFiles), the
 # comment's pass note and flag lead (TestAIVerifyCommentSaysWhatTheVerdictDoes,
-# its bot-origin case). The claude CLI, curl and timeout are stubs on PATH; nothing
-# reaches the network. Needs bash, jq and perl, as the script itself does. Runs
-# every case and exits non-zero if any failed.
+# its bot-origin case) and the fallback subscription (TestAIVerifySubscriptionFallback,
+# TestAIVerifyFallbackSharesTheTimeLimit, TestAIVerifyFallbackKeepsTheReuseKey),
+# plus the community's own chunk cases for it. The claude CLI, curl and timeout
+# are stubs on PATH; nothing reaches the network. Needs bash, jq, perl and
+# sha256sum, as the scripts themselves do. Runs every case and exits non-zero if
+# any failed.
 
 set -uo pipefail
 
@@ -54,12 +57,12 @@ EOF
 # jq behind the same argument limit.
 printf '%sexec "%s" "$@"\n' "$ARG_LIMIT" "$REAL_JQ" > "$BIN/jq"
 # The timeout stub stands in for GNU timeout, which older macOS does not ship: it
-# notes its first three arguments (the option, the duration and the command),
-# then drops the options and the duration and runs the command, as timeout does
-# when the command answers in time.
+# appends its first three arguments (the option, the duration and the command)
+# as a line, one per call, then drops the options and the duration and runs the
+# command, as timeout does when the command answers in time.
 cat > "$BIN/timeout" <<'EOF'
 #!/usr/bin/env bash
-printf '%s %s %s\n' "$1" "$2" "$3" > "$OUTDIR/timeout-args.txt"
+printf '%s %s %s\n' "$1" "$2" "$3" >> "$OUTDIR/timeout-args.txt"
 while [ "${1#-}" != "$1" ]; do shift; done
 shift
 exec "$@"
@@ -96,8 +99,12 @@ run oauth "$CONTEXT" CLAUDE_CODE_OAUTH_TOKEN=test
 [ -s "$WORK/oauth/stdin.txt" ] || fail "subscription token alone: the CLI was not called"
 # The CLI runs under timeout with the script's bound and the KILL that follows it:
 # the stub drops both, so without this neither could go missing and be noticed.
-[ "$(cat "$WORK/oauth/timeout-args.txt" 2>/dev/null)" = '--kill-after=30 900 claude' ] \
-  || fail "subscription token alone: timeout was given '$(cat "$WORK/oauth/timeout-args.txt" 2>/dev/null)', want '--kill-after=30 900 claude'"
+# The bound is what is left of the chunk's 900 seconds, so a second SECONDS
+# ticked over between the deadline and the call makes it 899.
+case "$(cat "$WORK/oauth/timeout-args.txt" 2>/dev/null)" in
+'--kill-after=30 900 claude' | '--kill-after=30 899 claude') ;;
+*) fail "subscription token alone: timeout was given '$(cat "$WORK/oauth/timeout-args.txt" 2>/dev/null)', want '--kill-after=30 900 claude'" ;;
+esac
 
 # ai-verify.yml installs no CLI when the key is set, so the key must reach a
 # verdict on a PATH with no `claude` at all: the curl and jq stubs alone, ahead
@@ -238,6 +245,226 @@ fi
 [ ! -e "$WORK/notimeout/stdin.txt" ] || fail "no timeout installed: the CLI ran with no time limit"
 grep -qF 'cannot be given a time limit' "$WORK/notimeout/comment.md" 2>/dev/null \
   || fail "no timeout installed: comment $(cat "$WORK/notimeout/comment.md" 2>/dev/null)"
+
+# The fallback subscription (core's TestAIVerifySubscriptionFallback): on the CLI
+# transport a usage-limit refusal on the primary is tried once more on the
+# fallback, and nothing else fails over. The CLI sees only the token it runs on,
+# the comment says when the fallback answered, and no token text reaches the
+# comment, the verdict or the log.
+#
+# The claude stub here answers by the token it runs on: MODE_<token> is `pass`
+# (the default), `limited` (the CLI's weekly-limit result, exit 1),
+# `slowlimited` (that result after 2 seconds), `passonce` (a pass on this
+# token's first call and `limited` after it, for the chunk cases), `stderr429`
+# (a 429 on stderr and nothing on stdout, exit 1), `broken` (a server error,
+# exit 1), `warnpass` (a rate-limit warning on stderr, then a pass), `killed` (a
+# rate-limit warning on stderr, then exit 137, timeout's KILL after the time
+# limit), `echo` (an error on stderr quoting the token it ran on, exit 1),
+# `longecho` (that error after 270 bytes of padding, so the token straddles the
+# 300-byte cut of the skip's detail), `contextlimit` (the CLI's "Context limit
+# reached" error result, exit 1), `trace429` (a stack trace's ":429:" on stderr,
+# exit 1), `api429` (the CLI's "API Error: 429 {...}" with no other limit words,
+# exit 1), `usagereached` (the CLI's "Claude AI usage limit reached|<epoch>"
+# error result, exit 1) or `status429` (an error result whose only 429 is its
+# api_error_status, exit 1). It appends one `<token>|<fallback variable>` line
+# per call to $OUTDIR/tokens.txt, so a case reads which token reached the CLI
+# and that the fallback variable did not.
+TOKEN_BIN="$WORK/bin-token"
+mkdir -p "$TOKEN_BIN"
+cat > "$TOKEN_BIN/claude" <<'EOF'
+#!/usr/bin/env bash
+cat > "$OUTDIR/stdin.txt"
+printf '%s|%s\n' "$CLAUDE_CODE_OAUTH_TOKEN" "${CLAUDE_CODE_OAUTH_TOKEN_FALLBACK-unset}" >> "$OUTDIR/tokens.txt"
+mode_var="MODE_$CLAUDE_CODE_OAUTH_TOKEN"
+mode="${!mode_var:-pass}"
+if [ "$mode" = passonce ]; then
+  calls="$OUTDIR/calls-$CLAUDE_CODE_OAUTH_TOKEN"
+  if [ -e "$calls" ]; then mode=limited; else mode=pass; touch "$calls"; fi
+fi
+pass='{"type":"result","subtype":"success","is_error":false,"result":"{\"verdict\":\"pass\",\"findings\":[]}"}'
+case "$mode" in
+limited|slowlimited)
+  [ "$mode" = limited ] || sleep 2
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"You'"'"'ve hit your weekly limit · resets Dec 21, 7pm (UTC)"}'
+  exit 1 ;;
+stderr429) echo "API Error: 429 Too Many Requests" >&2; exit 1 ;;
+broken)
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"API Error: 500 Internal server error"}'
+  exit 1 ;;
+warnpass) echo "rate limit reached, retrying in 2s" >&2; printf '%s' "$pass" ;;
+killed) echo "rate limit reached, retrying in 2s" >&2; exit 137 ;;
+echo) echo "Invalid OAuth token: $CLAUDE_CODE_OAUTH_TOKEN" >&2; exit 1 ;;
+longecho)
+  head -c 270 /dev/zero | tr '\0' x >&2
+  echo "Invalid OAuth token: $CLAUDE_CODE_OAUTH_TOKEN" >&2; exit 1 ;;
+contextlimit)
+  printf '%s' '{"type":"result","subtype":"error_during_execution","is_error":true,"result":"Context limit reached"}'
+  exit 1 ;;
+trace429)
+  printf '%s\n' "TypeError: boom" "    at Zx (/usr/lib/node_modules/@anthropic-ai/claude-code/cli.js:429:17)" >&2
+  exit 1 ;;
+api429) echo 'API Error: 429 {"type":"error","error":{"type":"overloaded","message":"try later"}}' >&2; exit 1 ;;
+usagereached)
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"Claude AI usage limit reached|1766343600"}'
+  exit 1 ;;
+status429)
+  printf '%s' '{"type":"result","subtype":"success","is_error":true,"result":"API Error: request rejected","api_error_status":429}'
+  exit 1 ;;
+*) printf '%s' "$pass" ;;
+esac
+EOF
+chmod +x "$TOKEN_BIN/claude"
+
+P=primarysecret F=fallbacksecret
+LIMIT="You've hit your weekly limit · resets Dec 21, 7pm (UTC)"
+RETRIED="_The primary Claude subscription hit a usage limit, so this ran on the fallback subscription._"
+
+# TWO is a context of two entries too large to share one request, so ai-verify.sh
+# judges it in two chunks, one CLI call each.
+TWO="$WORK/two.txt"
+{ cat "$BIG"; sed 's/^=== ENTRY a-long-work /=== ENTRY b-long-work /' "$BIG"; } > "$TWO"
+
+# fb <name> <context> <want exit 0|1> <want tokens, space-separated> <want>... -- [VAR=value ...]
+#   A <want> is text the comment must hold, `!text` text it must not, and
+#   `log:text` text the log must hold.
+fb() {
+  local name="fb-$1" context="$2" want_exit="$3" want_tokens="$4" out status=0 w ran="" line comment
+  local wants=()
+  shift 4
+  while [ "$#" -gt 0 ] && [ "$1" != -- ]; do wants+=("$1"); shift; done
+  shift
+  out="$WORK/$name"
+  invoke "$name" "$context" PATH="$TOKEN_BIN:$BIN:$PATH" "$@" || status=1
+  [ "$status" = "$want_exit" ] || fail "$name: exit $status, want $want_exit: $(cat "$out/log.txt")"
+  while IFS= read -r line; do
+    ran="${ran:+$ran }${line%%|*}"
+    [ "${line#*|}" = unset ] || fail "$name: the CLI on ${line%%|*} saw CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=${line#*|}, want it unset"
+  done < <(cat "$out/tokens.txt" 2>/dev/null)
+  [ "$ran" = "$want_tokens" ] || fail "$name: the CLI ran on '$ran', want '$want_tokens'"
+  comment="$(cat "$out/comment.md" 2>/dev/null)"
+  for w in "${wants[@]}"; do
+    case "$w" in
+    log:*) grep -qF -- "${w#log:}" "$out/log.txt" || fail "$name: log lacks '${w#log:}': $(cat "$out/log.txt")" ;;
+    !*) [[ "$comment" != *"${w#!}"* ]] || fail "$name: comment holds '${w#!}': $comment" ;;
+    *) [[ "$comment" == *"$w"* ]] || fail "$name: comment lacks '$w': $comment" ;;
+    esac
+  done
+  for w in "$P" "$F"; do
+    ! cat "$out/comment.md" "$out/verdict.json" "$out/log.txt" 2>/dev/null | grep -qF -- "$w" \
+      || fail "$name: token text '$w' reached the comment, verdict or log"
+  done
+}
+
+fb limited-then-fallback "$CONTEXT" 0 "$P $F" 'AI verification: passed' "$RETRIED" \
+  'log:the fallback Claude subscription answered' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited
+for mode in stderr429 api429 usagereached status429; do
+  fb "$mode-is-a-limit" "$CONTEXT" 0 "$P $F" 'AI verification: passed' "$RETRIED" -- \
+    CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=$mode
+done
+fb primary-answers "$CONTEXT" 0 "$P" 'AI verification: passed' '!fallback' \
+  'log:the primary Claude subscription answered' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F
+fb warning-on-an-answer "$CONTEXT" 0 "$P" 'AI verification: passed' '!fallback' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=warnpass
+fb limited-no-fallback "$CONTEXT" 1 "$P" "The Claude subscription hit a usage limit (primary: $LIMIT)." \
+  '`CLAUDE_CODE_OAUTH_TOKEN_FALLBACK` is unset or the same token' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P MODE_$P=limited
+fb fallback-same-as-primary "$CONTEXT" 1 "$P" "The Claude subscription hit a usage limit (primary: $LIMIT)." -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$P MODE_$P=limited
+fb both-limited "$CONTEXT" 1 "$P $F" "Both Claude subscriptions hit a usage limit (primary: $LIMIT; fallback: $LIMIT)." \
+  '!ran on the fallback' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited MODE_$F=limited
+fb other-failure "$CONTEXT" 1 "$P" 'The Claude Code CLI invocation failed (exit 1): API Error: 500 Internal server error' '!fallback' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=broken
+fb killed "$CONTEXT" 1 "$P" 'The Claude Code CLI invocation failed (exit 137)' '!fallback' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=killed
+fb echoed-token "$CONTEXT" 1 "$P" 'invocation failed (exit 1): Invalid OAuth token: [redacted]' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=echo
+fb cut-token "$CONTEXT" 1 "$P" 'Invalid OAuth token: [redacted' "!${P:0:8}" -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=longecho
+fb context-limit "$CONTEXT" 1 "$P" 'The Claude Code CLI invocation failed (exit 1): Context limit reached' \
+  '!fallback' '!usage limit' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=contextlimit
+fb trace-429 "$CONTEXT" 1 "$P" 'The Claude Code CLI invocation failed (exit 1): TypeError: boom' \
+  '!fallback' '!usage limit' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=trace429
+fb fallback-fails "$CONTEXT" 1 "$P $F" $'invocation failed (exit 1): API Error: 500 Internal server error\n\n'"$RETRIED" -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited MODE_$F=broken
+fb fallback-alone "$CONTEXT" 0 "$F" 'AI verification: passed' '(no primary token is configured)' \
+  'log:the fallback Claude subscription answered' -- \
+  CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F
+fb fallback-alone-limited "$CONTEXT" 1 "$F" "The Claude subscription hit a usage limit (fallback: $LIMIT)." \
+  '!There is no second subscription' -- \
+  CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$F=limited
+# The community's chunks: once the primary is refused for a limit, the later
+# chunks go straight to the fallback, a limit on any chunk counts, and a limit on
+# the fallback after one on the primary is both, whichever chunk met each.
+fb chunks-stay-on-fallback "$TWO" 0 "$P $F $F" 'AI verification: passed' "$RETRIED" -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited
+fb chunks-later-limit "$TWO" 0 "$P $P $F" 'AI verification: passed' "$RETRIED" -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=passonce
+fb chunks-both-limited "$TWO" 1 "$P $F $F" "Both Claude subscriptions hit a usage limit (primary: $LIMIT; fallback: $LIMIT)." \
+  '!ran on the fallback' -- \
+  CLAUDE_CODE_OAUTH_TOKEN=$P CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=$F MODE_$P=limited MODE_$F=passonce
+
+# The fallback's attempt gets the time the primary's left of the chunk's 900
+# seconds, not a fresh 900 (core's TestAIVerifyFallbackSharesTheTimeLimit).
+run fb-time "$CONTEXT" PATH="$TOKEN_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=p CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=f MODE_p=slowlimited
+LIMITS=()
+while read -r _ limit _; do LIMITS+=("$limit"); done < "$WORK/fb-time/timeout-args.txt"
+# The first is 900 less any second SECONDS ticked over between the deadline and
+# the call; the second is at least 2 seconds below the first.
+if [ "${#LIMITS[@]}" -ne 2 ] || [ "${LIMITS[0]}" -lt 899 ] || [ "${LIMITS[0]}" -gt 900 ] \
+  || [ "${LIMITS[1]}" -gt $((LIMITS[0] - 2)) ] || [ "${LIMITS[1]}" -lt 1 ]; then
+  fail "fb-time: the CLI ran under time limits '${LIMITS[*]}', want about 900 then at least 2 seconds less"
+fi
+# The shared limit is one chunk's: the next chunk's call starts a fresh 900,
+# not what the first chunk's two attempts left of theirs.
+run fb-chunk-time "$TWO" PATH="$TOKEN_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=p CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=f MODE_p=slowlimited
+LIMITS=()
+while read -r _ limit _; do LIMITS+=("$limit"); done < "$WORK/fb-chunk-time/timeout-args.txt"
+if [ "${#LIMITS[@]}" -ne 3 ] || [ "${LIMITS[1]}" -gt $((LIMITS[0] - 2)) ] || [ "${LIMITS[2]}" -lt 899 ]; then
+  fail "fb-chunk-time: the CLI ran under time limits '${LIMITS[*]}', want about 900, then at least 2 seconds less, then about 900 again"
+fi
+
+# Which subscription answered is not part of the reuse key (core's
+# TestAIVerifyFallbackKeepsTheReuseKey): the reuse step is handed no secret, its
+# key is the same whatever tokens are in the environment, and a verdict the
+# fallback answered, once the post step has added its key line, is reused on the
+# next run over the same content.
+YML="$HERE/../workflows/ai-verify.yml"
+REUSE_STEP="$(sed -n '/id: reuse/,/run:/p' "$YML")"
+[ -n "$REUSE_STEP" ] || fail "ai-verify.yml: no reuse step"
+case "$REUSE_STEP" in *secrets.*) fail "the reuse step is handed a secret: $REUSE_STEP" ;; esac
+grep -qF 'CLAUDE_CODE_OAUTH_TOKEN_FALLBACK: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_FALLBACK }}' "$YML" \
+  && grep -qF "secrets.CLAUDE_CODE_OAUTH_TOKEN_FALLBACK != ''" "$YML" \
+  || fail "ai-verify.yml does not hand the fallback secret to the run step, or HAS_OAUTH ignores it"
+# reuse <name> <comments.json> [VAR=value ...]: ai-verify-reuse.sh over CONTEXT
+# with ai-verify.sh as the judging file; leaves its outputs in $WORK/<name>.out.
+reuse() {
+  local name="$1" comments="$2"
+  shift 2
+  env -i PATH="$PATH" COMMENTS_FILE="$comments" GITHUB_OUTPUT="$WORK/$name.out" "$@" \
+    bash "$HERE/ai-verify-reuse.sh" "$CONTEXT" 3189 "$SCRIPT" > /dev/null 2>&1 \
+    || fail "$name: ai-verify-reuse.sh exited non-zero"
+}
+printf '[]' > "$WORK/none.json"
+reuse reuse-a "$WORK/none.json" CLAUDE_CODE_OAUTH_TOKEN=a
+reuse reuse-b "$WORK/none.json" CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=b
+KEY="$(sed -n 's/^key=//p' "$WORK/reuse-a.out")"
+[ -n "$KEY" ] && [ "$KEY" = "$(sed -n 's/^key=//p' "$WORK/reuse-b.out")" ] \
+  || fail "the reuse key moved with the tokens: $(cat "$WORK/reuse-a.out" "$WORK/reuse-b.out")"
+# fb-limited-then-fallback's comment, as the post step's own key line leaves it.
+POST_LINE="$(grep -F "printf '\\n<!-- ai-verify-key:" "$YML" | sed 's/^[[:space:]]*//')"
+[ -n "$POST_LINE" ] || fail "ai-verify.yml: no key line in the post step"
+cp "$WORK/fb-limited-then-fallback/comment.md" "$WORK/posted.md"
+(cd "$WORK" && KEY="$KEY" verdict=pass bash -c "${POST_LINE//comment.md/posted.md}") || fail "the post step's key line failed"
+"$REAL_JQ" -n --rawfile body "$WORK/posted.md" \
+  '[{user: {login: "github-actions[bot]"}, created_at: "2026-01-01T00:00:00Z", body: $body}]' > "$WORK/posted.json"
+reuse reuse-posted "$WORK/posted.json"
+grep -qx 'reuse=true' "$WORK/reuse-posted.out" && grep -qx 'verdict=pass' "$WORK/reuse-posted.out" \
+  || fail "a verdict the fallback answered was not reused on the same content: $(cat "$WORK/reuse-posted.out")"
 
 if [ "$FAILED" -ne 0 ]; then
   exit 1
