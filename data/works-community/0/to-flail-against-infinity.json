@@ -1782,18 +1782,6 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "Peggy"
-            ],
-            "description": "British DI6 agent and Keith Fields-Hutton's handler, previously encountered as Peggy. She joins Striker under Lieutenant Colonel Squires's command, with Commander Hubbard as her superior. Her credentials are verified by Rodgers as the team prepares to deploy to Helsinki and St. Petersburg.",
-            "id": "peggy-james",
-            "name": "Peggy James",
-            "reveal": {
-              "chapter": 18
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Sergei Orlov's son, a twenty-three-year-old Junior Lieutenant and spetsnaz officer on Sakhalin Island. He is called by his father to lead a unit for a mission in Vladivostok and resents his father's legacy of protecting the Orlov name.",
             "id": "nikita-orlov",
             "name": "Nikita Orlov",
@@ -1810,18 +1798,6 @@
               "chapter": 25
             },
             "role": "minor"
-          },
-          {
-            "aliases": [
-              "Andrei"
-            ],
-            "description": "A DI6 agent and former Soviet soldier in Afghanistan with a broken back, previously encountered as Andrei, a waiter in Moscow. He travels to St. Petersburg under threat after his British contact is killed, carrying U.S. and German currency, and feels abandoned by his country.",
-            "id": "andrei-volko",
-            "name": "Andrei Volko",
-            "reveal": {
-              "chapter": 28
-            },
-            "role": "supporting"
           },
           {
             "description": "A young Ministry of Security interrogator who arrests Andrei Volko in Moscow and confronts him with evidence of his work for a British spy. He offers Volko a deal to work as a double agent and plans to escort him to St. Petersburg.",
@@ -1896,7 +1872,7 @@
             "role": "minor"
           },
           {
-            "description": "A JSDF Sergeant and FBI agent Simon Lee's partner in Tokyo. He turns traitor, shooting Lee at the airfield before Lee shoots him in return. Both men die on the tarmac.",
+            "description": "A JSDF Sergeant and FBI agent Simon Lee's partner in Tokyo.",
             "id": "ken-sawara",
             "name": "Ken Sawara",
             "reveal": {
