@@ -2945,6 +2945,62 @@
           }
         ],
         "work": "on-target"
+      },
+      "recaps": {
+        "ending": "Court Gentry escapes Sudan with the wounded Zack Hightower aboard a hidden mini-submarine after their yacht is disabled by a Sudanese gunboat. They pilot the submarine into international waters and are rescued by the tanker LaurentGroup Cherbourg, then reach Alexandria four days later, where Court slips ashore unseen. In Caracas, Sir Donald Fitzroy warns Court that the CIA, Russian and American governments, and Sidorenko's network are all hunting him and advises him to run and stay off-grid. Ellen Walsh, an ICC investigator, travels from The Hague to Caracas to meet Court, and they plan to have a drink. Zack's condition is unknown to Court after the rescue, and Court's destination after Alexandria is unknown. President Bakri Ali Abboud is dead, and the CIA rendition mission has failed.",
+        "in_short": "Court Gentry, an American assassin and former CIA operative, takes his first contract for Russian mob boss Gregor Sidorenko in Dublin. The target, Dougal Slattery, reveals that Sidorenko lied about the job, so Court kills him anyway and arranges a trust fund for Slattery's son. Court is then captured by his former CIA team led by Zack Hightower, who offers him a deal: render Sudanese President Bakri Ali Abboud to the International Criminal Court in exchange for clearing his sanctions. Court agrees. The operation in Suakin goes wrong when Court is betrayed by both Sidorenko's Russian interests and the CIA. Court snatches Abboud, but the CIA disavows the team and Zack kills Abboud rather than let him be delivered alive. Court escapes with the wounded Zack through the Sudanese desert and Red Sea, using a hidden mini-submarine to reach international waters. They are rescued and reach Alexandria, but Court remains a hunted fugitive with no safe contacts or finances. Ellen Walsh travels to Caracas to meet him as the book ends.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Court Gentry, an American assassin and former CIA operative, is in Dublin recovering from wounds and detoxing from narcotics. He takes his first contract for Russian mob boss Gregor Sidorenko to kill Dougal Slattery, a former boxer and nightclub bouncer. Court tracks Slattery to a pub and then to his flat, where Slattery reveals that Sidorenko lied about the contract existing at all and that Court was sent as an audition to replace him. Court spares Slattery initially, then kills him after Slattery attacks him. Court arranges a trust fund for Slattery's son in Galway and travels to Saint Petersburg to confront Sidorenko.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "Sidorenko offers Court a contract to kill Sudanese President Bakri Ali Abboud, funded by the Russian government to expel Chinese oil interests from Darfur. Court agrees to work with his former CIA team leader Zack Hightower instead, who captures Court in Dublin and proposes Operation Nocturne Sapphire: detain Abboud and render him to the International Criminal Court in exchange for dropping all sanctions against Court. Court accepts the deal aboard a ship after speaking with CIA official Denny Carmichael, who appears on a monitor and confirms the rendition plan. Court returns to Saint Petersburg to prepare for the Sudan operation.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "text": "Court enters Sudan under the cover of an aid convoy operated by Mario Bianchi of Speranza Internazionale. He travels with Ellen Walsh, an ICC investigator who has been detained by Sudanese secret police and threatened with transfer to a secret prison. Court rescues Walsh from an NSS sedan outside the Ghost House and the two flee through the Sahel. They flag down a Bianchi-led convoy, but Bianchi's radio disclosure exposes the group, and Janjaweed fighters ambush and destroy it. Bianchi and a young Darfuri tribesman named Bishara are killed. Court and Walsh escape on horseback, though Walsh now condemns Court as a killer after he executes two wounded men to prevent their slow deaths.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "text": "Walsh reaches the Dirra IDP camp under UNAMID protection while Court continues alone toward Suakin. Court arranges a flight from Belarus to Al Fashir and parachutes into Sudan near Suakin, adopting a Bosnian pilgrim cover story. He meets his CIA team at Echo, a ruined treasury building, and finalizes the plan to snatch President Abboud at dawn on Sunday. Whiskey Sierra team members Zack Hightower, Brad, Spencer, Milo, and Dan are in position. The operation depends on Sudanese Liberation Army rebels to create a diversion, though Court's intelligence source warns the plan is compromised. Command receives a go-ahead after midnight and the dawn snatch proceeds.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "The snatch operation goes loud after the Sudanese Liberation Army rebels fail to appear. Court enters the bank, incapacitates the guards with a stun device, and fireman-carries the drugged and unconscious President Abboud out. He is shot in the back with a poisoned arrow during the flight but continues to a safe house outside Suakin. At the safe house, a Beja policeman named Mohammed recognizes Abboud and Court kills him. Abboud helps Court remove the arrow from his back. Meanwhile, Whiskey Sierra retreats into Mall Alpha under helicopter attack. Spencer diverts a Mi-17 helicopter and is captured at a bus station; Zack shoots him to prevent interrogation under torture. Brad is killed during the team's escape from Suakin. The surviving members flee in a stolen Skoda toward extraction.",
+            "through": {
+              "chapter": 41
+            }
+          },
+          {
+            "text": "The CIA disavows Operation Nocturne Sapphire after Whiskey Sierra kills Chinese personnel, ordering an immediate exfiltration to protect a pending trade deal with China. Zack Hightower orders Court to kill Abboud; Court refuses and insists on delivering him alive to the ICC. Zack threatens to hunt Court himself, and Court's code name reverts to Violator. Denny Carmichael reinstates the shoot-on-sight order and deploys hunter-killer assets against Court. Ellen Walsh, back at The Hague, agrees to arrange an ICC pickup for Court and Abboud from the Red Sea coast. Court and Abboud travel to a Dutch diving resort near the Egyptian border, where Zack, positioned 690 meters away, fires a .308 sniper shot that decapitates Abboud, destroying Court's mission.",
+            "through": {
+              "chapter": 47
+            }
+          },
+          {
+            "text": "With Abboud dead, Court escapes Sudan alone and wounded. He ties up the Dutch resort owners, takes a small rigid inflatable boat, and swims to the yacht Fatima, where he finds Zack gravely wounded with a sucking chest wound. Court stabilizes Zack and learns that Zack scuttled the mini-submarine on Denny Carmichael's orders but kept a second one as a secret escape plan attached to the yacht's hull. A Sudanese Navy gunboat approaches and disables the yacht. Court and Zack use the mini-submarine to escape into international waters, with Zack coaching Court through piloting. They surface and are rescued by the tanker LaurentGroup Cherbourg. Four days later they reach Alexandria, where Court slips ashore unseen. In Caracas, Sir Donald Fitzroy warns Court that the CIA, Russian and American governments, and Sidorenko's network are all hunting him and advises permanent flight. Ellen Walsh travels from The Hague to Caracas to meet Court.",
+            "through": {
+              "chapter": 52
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0043BUG3I",
+            "type": "community"
+          }
+        ],
+        "work": "on-target"
       }
     },
     "on-the-beach": {
