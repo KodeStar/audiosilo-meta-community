@@ -2741,6 +2741,212 @@
         "work": "on-her-majestys-secret-service"
       }
     },
+    "on-target": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An American assassin and former CIA operative recovering from a bullet wound to the thigh and a knife wound to the gut. He is detoxing from narcotics in Dublin while carrying out his first contract for Russian mob boss Gregor Sidorenko. Court trusts no one, especially not his former handler Sir Donald Fitzroy.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A fifty-four-year-old Irish former boxer and nightclub bouncer who works as a syndicate enforcer. He plays bodhran in a traditional band and limps from bad knees. Court Gentry has been sent to kill him in Dublin.",
+            "id": "dougal-slattery",
+            "name": "Dougal Slattery",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sid"
+            ],
+            "description": "A Russian mob overboss in Saint Petersburg who controls illegal gambling, drugs, prostitution, and hit men. He now manages Court Gentry's contracts and has hired him for an assassination operation in Ireland.",
+            "id": "gregor-sidorenko",
+            "name": "Gregor Ivanovic Sidorenko",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Court Gentry's former CIA handler who turned against him. Court no longer trusts him and believes he is connected to the shoot-on-sight order that has been in place since 2006.",
+            "id": "sir-donald-fitzroy",
+            "name": "Sir Donald Fitzroy",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A banker who agrees to manage a trust fund for Dougal Slattery's son in Galway. Court Gentry arranges the account and warns him that Sir Donald Fitzroy must not touch the funds.",
+            "id": "paulus",
+            "name": "Paulus",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The president of the Republic of Sudan, targeted by a Russian-funded assassination contract.",
+            "id": "bakri-ali-abboud",
+            "name": "Bakri Ali Abboud",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Sierra One"
+            ],
+            "description": "A Texas-born ex-SEAL Team Six operative and CIA SAD officer who leads the team that captures Court Gentry in Dublin. He now calls himself Sierra One and commands the Whiskey Sierra unit.",
+            "id": "zack-hightower",
+            "name": "Zack Hightower",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Director of the U.S. National Clandestine Service and former head of the Special Activities Division. He appears on a monitor aboard a ship and explains Operation Nocturne Sapphire, offering Court clemency in exchange for rendering a target to the International Criminal Court.",
+            "id": "denny-carmichael",
+            "name": "Denny Carmichael",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Canadian ICC investigator stranded at Al Fashir airport in Sudan after recognizing an illegal Russian arms flight. She is detained by Sudanese secret police and threatened with transfer to a secret prison.",
+            "id": "ellen-walsh",
+            "name": "Ellen Walsh",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Signor Bianchi"
+            ],
+            "description": "The sixty-year-old Italian head of Speranza Internazionale, an aid organization operating in Darfur. He pays bribes to warlords and militias, including the Janjaweed, and coordinates relief convoys through the region.",
+            "id": "mario-bianchi",
+            "name": "Mario Bianchi",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young Darfuri tribesman who rides in an aid convoy truck with Court Gentry and Ellen Walsh. He aids Court during the journey through hostile territory and confirms local Janjaweed affiliations.",
+            "id": "bishara",
+            "name": "Bishara",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sierra Two"
+            ],
+            "description": "A member of Zack Hightower's Whiskey Sierra team known as Sierra Two. He participates in Operation Nocturne Sapphire, traveling in the team van during the Suakin snatch.",
+            "id": "brad",
+            "name": "Brad",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sierra Three"
+            ],
+            "description": "A member of Zack Hightower's Whiskey Sierra team known as Sierra Three. He is positioned on a northwest rooftop with an RPG during the Suakin snatch operation.",
+            "id": "dan",
+            "name": "Dan",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sierra Four"
+            ],
+            "description": "A Croatian SAD operator known as Sierra Four on Zack Hightower's Whiskey Sierra team. He participates in Operation Nocturne Sapphire in Suakin as part of the assault unit.",
+            "id": "milo",
+            "name": "Milo",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sierra Five"
+            ],
+            "description": "A Black ex-Army Special Forces sergeant in CIA black ops, known as Sierra Five on the Whiskey Sierra team. He maintains third-floor overwatch from the Suakin Palace hotel during the snatch operation.",
+            "id": "spencer",
+            "name": "Spencer",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Beja local policeman paid by Russian intelligence through Gregor Sidorenko. He drives Court Gentry toward Suakin and provides intelligence on President Abboud's security arrangements.",
+            "id": "mohammed",
+            "name": "Mohammed",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A twelve-year-old Nubian boy from Suakin who takes his dead father's bamboo longbow and shoots Court Gentry in the back with a poisoned arrow during the president's exfiltration.",
+            "id": "adnan",
+            "name": "Adnan",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Russian Il-76 senior pilot involved in the Darfur arms flight. Court Gentry finds him in Caracas and coerces him into cooperation by threatening his family.",
+            "id": "gennady-orloff",
+            "name": "Gennady Orloff",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Gennady Orloff's companion in Caracas. She is found bound and gagged during Court Gentry's confrontation with Orloff at the Gran Meliá hotel, where Court turns the tables on the pilot.",
+            "id": "tanya-del-cid",
+            "name": "Tanya del Cid",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0043BUG3I",
+            "type": "community"
+          }
+        ],
+        "work": "on-target"
+      }
+    },
     "on-the-beach": {
       "characters": {
         "characters": [
