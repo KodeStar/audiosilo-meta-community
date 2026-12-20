@@ -371,6 +371,9 @@ judge() {
     CLI_MAX_TIME=900
     CLI_DEADLINE=$((SECONDS + CLI_MAX_TIME))
     CLI_LIMITED=false
+    # An earlier chunk's answer is never read as this one's: should the loop
+    # below ever run no slot, this chunk ends as an empty response, not a pass.
+    CLI_OUT="" CLI_STATUS=0
     for CLI_SLOT in "${CLI_SLOTS[@]}"; do
       # A primary limited on an earlier chunk: this one goes straight to the fallback.
       [ "$CLI_SLOT" != primary ] || [ -z "$CLI_LIMITS" ] || continue
