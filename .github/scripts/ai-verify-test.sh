@@ -419,6 +419,14 @@ if [ "${#LIMITS[@]}" -ne 2 ] || [ "${LIMITS[0]}" -lt 899 ] || [ "${LIMITS[0]}" -
   || [ "${LIMITS[1]}" -gt $((LIMITS[0] - 2)) ] || [ "${LIMITS[1]}" -lt 1 ]; then
   fail "fb-time: the CLI ran under time limits '${LIMITS[*]}', want about 900 then at least 2 seconds less"
 fi
+# The shared limit is one chunk's: the next chunk's call starts a fresh 900,
+# not what the first chunk's two attempts left of theirs.
+run fb-chunk-time "$TWO" PATH="$TOKEN_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=p CLAUDE_CODE_OAUTH_TOKEN_FALLBACK=f MODE_p=slowlimited
+LIMITS=()
+while read -r _ limit _; do LIMITS+=("$limit"); done < "$WORK/fb-chunk-time/timeout-args.txt"
+if [ "${#LIMITS[@]}" -ne 3 ] || [ "${LIMITS[1]}" -gt $((LIMITS[0] - 2)) ] || [ "${LIMITS[2]}" -lt 899 ]; then
+  fail "fb-chunk-time: the CLI ran under time limits '${LIMITS[*]}', want about 900, then at least 2 seconds less, then about 900 again"
+fi
 
 # Which subscription answered is not part of the reuse key (core's
 # TestAIVerifyFallbackKeepsTheReuseKey): the reuse step is handed no secret, its
