@@ -53,9 +53,10 @@ jobs:
     timeout-minutes: 120
     # HAS_OAUTH and HAS_API_KEY gate the CLI install below: a step `if:` reads
     # the `env` context, so each secret's presence is resolved here, where job
-    # `env` may reference `secrets`.
+    # `env` may reference `secrets`. HAS_OAUTH is either subscription token: the
+    # fallback alone also runs the CLI.
     env:
-      HAS_OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      HAS_OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' || secrets.CLAUDE_CODE_OAUTH_TOKEN_FALLBACK != '' }}
       HAS_API_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     # Same-repo branches or a manual dispatch; a `labeled` event only for the
     # opt-in `ai-verify` label, never for the two outcome labels this job applies
@@ -140,10 +141,11 @@ jobs:
           .github/scripts/ai-verify.sh .github/scripts/ai-verify-context.sh .github/scripts/ai-verify-reuse.sh
           .github/workflows/ai-verify.yml
 
-      # Only for the CLAUDE_CODE_OAUTH_TOKEN transport: ai-verify.sh prefers
+      # Only for the subscription-token transport: ai-verify.sh prefers
       # ANTHROPIC_API_KEY, over curl, whenever it is set (meta-sync#63), so this
-      # runs only when the subscription token is the one credential there is, and
-      # no npm download runs beside the secrets for nothing.
+      # runs only when a subscription token (the primary, the fallback or both)
+      # is the only credential there is, and no npm download runs beside the
+      # secrets for nothing.
       # Pinned, and bumped by hand after checking the flags ai-verify.sh passes
       # still mean the same thing, that the result object still carries the
       # fields it reads (`result`, `is_error`, `stop_reason`) and that the CLI
@@ -159,6 +161,9 @@ jobs:
         if: steps.gather.outputs.has_changes == 'true' && steps.reuse.outputs.reuse != 'true'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Optional: tried once when the primary is refused for a usage limit
+          # (the script's header).
+          CLAUDE_CODE_OAUTH_TOKEN_FALLBACK: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_FALLBACK }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: bash .github/scripts/ai-verify.sh context.txt verdict.json comment.md
 
