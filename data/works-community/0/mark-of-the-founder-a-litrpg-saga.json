@@ -4512,6 +4512,81 @@
         "work": "memoirs-of-a-geisha"
       }
     },
+    "memorial-day": {
+      "recaps": {
+        "ending": "Rapp discovers that Mustafa al-Yamani has brought a second nuclear weapon into America. The first weapon has already been intercepted in Charleston, but Rapp refuses to accept that the threat is over. He locates the terrorists approaching Washington and eliminates them. However, the second device has already been activated. Rapp takes it to a secure underground location, where it explodes without causing widespread destruction. Washington survives the planned attack.",
+        "in_short": "Mitch Rapp returns to field operations after spending months away from active assignments. An American intelligence raid uncovers evidence of a nuclear attack against the United States. Authorities intercept one weapon in Charleston, but Rapp believes another remains undiscovered. He races to identify the terrorists and prevent an attack during Memorial Day celebrations in Washington.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Rapp returns to active CIA duty after spending months in an advisory position. Intelligence reports indicate unusual financial activity associated with terrorist organizations. Kennedy assigns him to examine the threat. Rapp travels to Afghanistan and joins an American commando team preparing to raid an al-Qaeda base.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "Rapp and the American team reach the terrorist compound in Pakistan. They discover documents, financial records and shipping papers indicating that nuclear weapons may have entered an international transport network. The evidence is sent to Washington. American authorities begin searching for the suspected weapons and their intended destinations.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "text": "American intelligence identifies a freighter carrying a nuclear weapon toward Charleston, South Carolina. A military team intercepts the shipment and secures the device. President Hayes and his advisers believe the threat has been stopped. Rapp, however, is dissatisfied with the ease of the operation and suspects another weapon may be missing.",
+            "through": {
+              "chapter": 15
+            }
+          },
+          {
+            "text": "Rapp continues examining the documents recovered in Pakistan. He becomes convinced that al-Qaeda leader Mustafa al-Yamani has arranged another attack. The administration begins preparations for the Memorial Day celebrations in Washington. Rapp warns Kennedy that the first successful interception does not mean the country is safe.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "text": "Rapp follows financial and travel records connected to the missing nuclear scientist. Investigators discover that the scientist traveled through Los Angeles before continuing toward Atlanta. A truck driver also dies after suffering symptoms associated with radiation exposure. These discoveries strengthen Rapp's belief that another nuclear weapon is inside America.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "text": "The CIA increases its efforts to locate al-Yamani and the missing scientist. Rapp questions people connected to the transportation network and attempts to establish the location of the second weapon. The approaching Memorial Day celebrations place additional pressure on the investigation. President Hayes receives regular updates from Kennedy.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "Rapp discovers further evidence connecting al-Yamani to the second nuclear device. The terrorist organization prepares to carry out its plan while American authorities continue searching for the weapon. Rapp refuses to accept the administration's earlier assurances that the danger has passed. His investigation turns toward Washington.",
+            "through": {
+              "chapter": 37
+            }
+          },
+          {
+            "text": "Rapp identifies the remaining terrorist group and discovers that the second weapon is approaching the capital. American forces locate the attackers and prevent them from completing their mission. The terrorists are killed, but the nuclear device has already been activated. Rapp learns that conventional efforts cannot stop its countdown.",
+            "through": {
+              "chapter": 43
+            }
+          },
+          {
+            "text": "The discovery of the activated nuclear device creates an emergency. Rapp refuses to abandon the effort to protect Washington. Officials examine the remaining possibilities, but there is no way to deactivate the weapon safely. Rapp decides to take responsibility for moving it away from the population.",
+            "through": {
+              "chapter": 47
+            }
+          },
+          {
+            "text": "Rapp transports the activated nuclear device to a secure underground facility. It explodes there, limiting the damage and preventing the planned destruction of Washington. The Memorial Day celebrations and the lives of countless Americans are saved. Rapp completes the mission and returns to his work with the CIA.",
+            "through": {
+              "chapter": 53
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "memorial-day"
+      }
+    },
     "memory": {
       "characters": {
         "characters": [
