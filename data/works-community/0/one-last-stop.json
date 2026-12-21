@@ -160,6 +160,181 @@
       }
     },
     "one-minute-out": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Harry"
+            ],
+            "description": "A first-person sniper positioned at a Bosnian farm, watching a retired Serbian general he plans to kill up close instead of taking a clean long-range shot. He goes by the alias Harry and was trained by a deceased mentor named Maurice.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A Romanian Europol junior criminal analyst and forensic accountant with dyed red hair. She is searching for her younger half-sister Roxana, believed dead, and partners with Court to reach a corrupt police chief in Mostar. She offers her knowledge of sex trafficking finances.",
+            "id": "talyssa-corbu",
+            "name": "Talyssa Corbu",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Talyssa Corbu's younger half-sister, six years her junior. A brunette actress and university student from Bucharest who disappeared and is believed dead after a Serbian caller claimed to have shot her and dumped her in a river. Talyssa believes she is dead.",
+            "id": "roxana-vaduva",
+            "name": "Roxana Vaduva",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A seventy-five-year-old retired Serbian general and war criminal who ordered the mass execution of thousands of men and boys in 1995. He lives on a protected farm near Gornji Crnač in Bosnia under a Belgrade security detail.",
+            "id": "ratko-babic",
+            "name": "Ratko Babic",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A South African enforcer who executes two young women at a roadside ravine near Los Angeles. He recognizes Courtland Gentry as the Gray Man and becomes motivated to hunt him. He works for a trafficking enterprise led by a regional director.",
+            "id": "jaco-verdoorn",
+            "name": "Jaco Verdoorn",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The police chief of Mostar, identified by a trafficking survivor as complicit with the retired Serbian general killed at the farm. He is shown arriving at the police station with bodyguards.",
+            "id": "niko-vukovic",
+            "name": "Niko Vukovic",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A seventy-two-year-old Greek who serves as the regional director of a transnational trafficking enterprise in the Balkans. He oversees smuggling from Turkey and Ukraine into Western Europe and reports to a South African director of operations.",
+            "id": "kostas-kostopoulos",
+            "name": "Kostas Kostopoulos",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An American Consortium leader and senior partner in a Hollywood production company and hedge fund. He kidnaps and sexually exploits young women at a ranch north of Los Angeles, selecting them from source locations in Eastern Europe.",
+            "id": "kenneth-cage",
+            "name": "Kenneth Cage",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A former Navy SEAL and former LAPD SWAT officer who leads the security detail. He is a former military and law enforcement operative with a protective role.",
+            "id": "sean-hall",
+            "name": "Sean Hall",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Dr. Claudia"
+            ],
+            "description": "An American psychologist aboard the yacht La Primarosa who questions a captive recruit called Maja. She states that real names are not used within the organization and that its day-to-day operator reports to a Director.",
+            "id": "claudia-riesling",
+            "name": "Dr. Claudia Riesling",
+            "reveal": {
+              "chapter": 24
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Romantic",
+              "Sierra One"
+            ],
+            "description": "Court Gentry's former Ground Branch team leader, known as Sierra One to Court's Sierra Six. He is aboard a CIA jet at Treviso airport and is a denied asset run by CIA deputy director Matthew Hanley.",
+            "id": "zack-hightower",
+            "name": "Zack Hightower",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The CIA deputy director for operations who takes Court's call at three a.m. from Langley. He confirms he knows Court killed the Serbian general and says the Balkan desk ran interference by placing the Gray Man in Santiago, Chile at the time.",
+            "id": "matt-hanley",
+            "name": "Matt Hanley",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA Programs and Plans officer who serves as Court's handler and go-between. She transfers Court's call to Matthew Hanley at Langley in the middle of the night.",
+            "id": "suzanne-brewer",
+            "name": "Suzanne Brewer",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Dutch black-hat hacker living near Amsterdam. A former private banker at ING Group, he was fired for embezzlement but never prosecuted, and is suspected of data theft at ABN AMRO. He is not aligned with any mafia group.",
+            "id": "maarten-meyer",
+            "name": "Maarten Meyer",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A former Delta Force operator and former Ground Branch agent recommended by Zack Hightower. He ran a child rescue operation in the Philippines and now lives in Las Vegas. Court knows him personally.",
+            "id": "shep-duvall",
+            "name": "Shep Duvall",
+            "reveal": {
+              "chapter": 43
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A former team member from a child rescue operation in the Philippines and a skilled marksman. He joins Court's ad hoc rescue team for the ranch raid.",
+            "id": "a-j",
+            "name": "A.J.",
+            "reveal": {
+              "chapter": 44
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Moldovan captive held in the farm's cellar who escapes with Court to Mostar. She agrees to help him identify corrupt police and points out the police chief complicit with the murdered general.",
+            "id": "liliana-brinza",
+            "name": "Liliana Brinza",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B083L91MGM",
+            "type": "community"
+          }
+        ],
+        "work": "one-minute-out"
+      },
       "recaps": {
         "ending": "Court is in CIA custody after being flown from LAX to Andrews with his wounds treated. Hanley promises to funnel Talyssa's Consortium intelligence to federal agencies to shut down the trafficking pipeline and assigns Court a larger future job. Roxana Vaduva is rescued and reunited with her sister Talyssa. Sean Hall surrenders and is released by Court. Dr. Claudia Riesling is intercepted by Talyssa at knifepoint; her fate is unresolved. Ken Cage survives, shot in the testicles but left alive as leverage against his government connections, and his prosecution remains open. Shep Duvall and A.J. are killed. Jaco Verdoorn is dead. The trafficking pipeline is to be dismantled through intelligence sharing rather than prosecution.",
         "in_short": "Court Gentry, known as the Gray Man, assassinates a Serbian war criminal in Bosnia and disrupts a human trafficking pipeline run by the Consortium. He partners with Europol analyst Talyssa Corbu to find her missing sister Roxana, who has been trafficked aboard a yacht to Venice. Court follows the operation to Los Angeles, where Consortium head Ken Cage is exposed as a CIA walk-in asset. Court leads a private raid on Cage's ranch and mansion, freeing the captives and killing Cage's enforcer Jaco Verdoorn, but is then taken into CIA custody. Hanley arranges to shut down the pipeline using Talyssa's intelligence and assigns Court a new job, while Cage survives under Court's leverage.",
