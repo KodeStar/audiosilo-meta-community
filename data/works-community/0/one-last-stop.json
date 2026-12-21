@@ -1269,18 +1269,6 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "Silt"
-            ],
-            "description": "Damian's best friend Silt, revealed as Sofia Black. A Mid-Three Earthshaker who shaped dirt ramparts and walls at Baker's defense.",
-            "id": "sofia-black",
-            "name": "Sofia Black",
-            "reveal": {
-              "chapter": 12
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A little girl rescued from the wolf attack at Baker, now an amputee below the knee. Her family comes to trust Damian despite their fear of Crow madness.",
             "id": "daisy",
             "name": "Daisy",
@@ -1342,15 +1330,6 @@
             "description": "An unnamed Weather Witch stronger than Winter who works for Tyrant. She fights Supersonic in the sky.",
             "id": "weather-witch",
             "name": "Weather Witch",
-            "reveal": {
-              "chapter": 50
-            },
-            "role": "minor"
-          },
-          {
-            "description": "A former fragment of Dr. Nowhere's dream made real, she is a wanted mercenary who arrived in Columbus on her motorcycle. Bound by rules of balance, she wants Peter Goodwind to fix her.",
-            "id": "queen-of-smiles",
-            "name": "Queen of Smiles",
             "reveal": {
               "chapter": 50
             },
