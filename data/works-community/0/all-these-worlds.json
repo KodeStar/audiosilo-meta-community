@@ -1078,6 +1078,81 @@
         "work": "alls-well-that-ends-well"
       }
     },
+    "american-assassin": {
+      "recaps": {
+        "ending": "Mitch Rapp frees Stan Hurley after Robert Richards dies in Beirut. He escapes with Hurley and captures Assef Sayyed. Thomas Stansfield later meets Yevgeny Primakov in Zurich and trades evidence against Mikhail Ivanov for John Cummins's freedom. Ivanov faces removal by his own service. Rapp receives leave and chooses to remain in Zurich, where he hopes to see Greta again.",
+        "in_short": "After losing his fiancée in a terrorist attack, Mitch Rapp joins a secret CIA unit. Under Stan Hurley's instruction, he trains for overseas assignments. His first missions take him across Europe before a rescue attempt in Beirut puts him in grave danger.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Mitch Rapp arrives at a secluded CIA facility in Virginia. Irene Kennedy has recruited him following the death of his fiancée in the Pan Am bombing. Stan Hurley dislikes having an inexperienced college athlete assigned to his unit. Rapp refuses to back down and demands a chance to prove himself.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "Rapp begins demanding physical and mental training under Hurley. His athletic ability and determination impress the instructors. He clashes with Victor, another recruit, and defeats him after a confrontation. Dr. Lewis evaluates Rapp and learns that his desire for revenge is rooted in his personal loss.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "text": "Rapp continues his preparation while Hurley receives criticism from Thomas Stansfield over his teaching methods. The CIA program shifts toward producing covert urban operatives. Rapp and Bobby Richards complete the course. Both accept their new positions as agents without public identities or government recognition.",
+            "through": {
+              "chapter": 18
+            }
+          },
+          {
+            "text": "Rapp receives his first assignment in Istanbul: Hamdi Sharif, an arms dealer tied to the Pan Am bombing. Rather than wait for Hurley and Richards, Rapp acts alone and kills Sharif. His decision angers Hurley, but Stansfield allows him to remain with the unit.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "text": "Rapp joins Hurley and Richards in Hamburg to deal with banker Hans Dorfman. The team obtains financial records linking several accounts to terrorist groups. Dorfman dies during the operation. Their findings take them to Zurich, where Carl Ohlmeyer helps trace the missing money.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "text": "In Zurich, Ohlmeyer transfers millions from terrorist accounts to provoke communications among those affected. He also gives Rapp false identities and financial protection. Rapp meets Greta, Ohlmeyer's granddaughter. Meanwhile, Russian intelligence officer Mikhail Ivanov becomes concerned about the missing funds.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "Kennedy sends Rapp to Geneva to eliminate Libyan operative Tarik al Ismael. The assignment ends after a confrontation involving an innocent civilian. Rapp then travels to Beirut. There, he learns that American agents John Cummins, Hurley and Richards have become targets of Islamic Jihad.",
+            "through": {
+              "chapter": 38
+            }
+          },
+          {
+            "text": "Hurley and Richards are arrested in Beirut and handed over to Islamic Jihad. Rapp learns that Washington is reluctant to act. With help from local CIA contact Rob Ridley, he devises a plan to enter enemy custody and reach Hurley. Meanwhile, Sayyed prepares to use the Americans as bargaining pieces.",
+            "through": {
+              "chapter": 42
+            }
+          },
+          {
+            "text": "Rapp enters enemy custody and pretends to be Hurley's frightened son. He manages to free himself and reaches Hurley before Sayyed can execute him. Richards has already died. Rapp and Hurley attempt to escape while rival factions clash across Beirut. Their survival depends on escaping the armed groups pursuing them.",
+            "through": {
+              "chapter": 47
+            }
+          },
+          {
+            "text": "Rapp and Hurley escape during the fighting and capture Sayyed and Russian officer Nikolai Shvets. Four days later, Stansfield meets Primakov in Zurich. He offers evidence against Ivanov in return for Cummins's release. The agreement succeeds, Ivanov faces punishment, and Rapp takes leave in Zurich to visit Greta.",
+            "through": {
+              "chapter": 54
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "american-assassin"
+      }
+    },
     "american-gods": {
       "characters": {
         "characters": [
