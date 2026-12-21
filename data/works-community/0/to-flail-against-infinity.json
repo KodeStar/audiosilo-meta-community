@@ -3794,6 +3794,81 @@
         "work": "train-to-pakistan"
       }
     },
+    "transfer-of-power": {
+      "recaps": {
+        "ending": "Mitch Rapp and a Navy SEAL team rescue President Hayes and the White House hostages. Rafique Aziz escapes during the attack but Rapp later tracks him to São Paulo, Brazil. Rapp kills Aziz and his guards, ending the terrorist's campaign. President Hayes removes Baxter from authority and addresses the political damage. Anna Rielly agrees to protect Rapp's identity in return for exclusive access to future news.",
+        "in_short": "Terrorists seize the White House and take nearly one hundred people hostage. President Hayes escapes to an underground bunker while Vice President Baxter assumes authority. CIA operative Mitch Rapp enters the building to assist the hostages and uncover Aziz's intentions. A political betrayal complicates the rescue, forcing Rapp and the military to act without Baxter's support.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "CIA Director Thomas Stansfield and Irene Kennedy brief President Robert Hayes about terrorist activity involving Fara Harut and Rafique Aziz. Hayes approves a mission to capture Harut in Iran. Mitch Rapp works undercover in Bandar Abbas and joins a Navy SEAL team. They capture Harut and escape by helicopter.",
+            "through": {
+              "chapter": 3
+            }
+          },
+          {
+            "text": "Harut is questioned aboard an aircraft by CIA specialist Dr. Jane Hornig. His answers confirm that Aziz plans an attack against Washington. Meanwhile, Aziz prepares his operation in the capital using a false identity. He gains access to the White House through political contacts and prepares his men for an assault.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "text": "Aziz's men attack the White House and take control of much of the building. President Hayes reaches the underground bunker with Secret Service protection. Vice President Sherman Baxter assumes presidential authority. Aziz announces demands involving frozen Iranian funds, sanctions against Iraq and recognition of Palestine.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "text": "The administration debates whether to meet Aziz's demands. Rapp warns that partial payments will not guarantee the hostages' safety. Attorney General Margaret Tutwiler supports negotiations, but Aziz kills two hostages on camera after receiving an inadequate offer. The administration suffers a public setback.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "text": "Aziz releases some hostages after receiving money, but his men retain Anna Rielly, a young television reporter. General Flood and Stansfield begin planning a rescue without relying on Baxter. Rapp receives assistance from retired White House engineer Milt Adams, who knows a concealed route into the building.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Rapp and Adams enter the White House through the ventilation system and establish a concealed base. They install cameras and observe the terrorists. Rapp discovers that Aziz has placed explosives throughout the building. He also rescues Anna Rielly after finding her in danger from one of Aziz's men.",
+            "through": {
+              "chapter": 36
+            }
+          },
+          {
+            "text": "Rapp continues examining the building while Aziz prepares a televised address to the American public. The terrorist attempts to gain public support by presenting his demands as a peace initiative. Meanwhile, Rapp learns that Mustafa Yassin is drilling through the presidential bunker door. The President remains at risk.",
+            "through": {
+              "chapter": 42
+            }
+          },
+          {
+            "text": "Rapp restores communications with the presidential bunker and informs Stansfield about the drilling. Hayes learns what has happened and resumes command. He approves an assault on the White House. Rapp and the military prepare to rescue the hostages before Aziz can reach the bunker.",
+            "through": {
+              "chapter": 49
+            }
+          },
+          {
+            "text": "The rescue operation begins as Aziz prepares to enter the bunker. Navy SEALs arrive while Rapp disables terrorist communications. The military team enters the building and frees the hostages. Aziz escapes through the Treasury tunnel disguised as an FBI agent. Explosions damage the White House, but the hostages survive.",
+            "through": {
+              "chapter": 57
+            }
+          },
+          {
+            "text": "President Hayes removes Baxter from his position and deals with the political fallout. Rielly agrees to protect Rapp's identity in exchange for exclusive news access. Several weeks later, Rapp locates Aziz in São Paulo, Brazil. He attacks the terrorist's hideout, kills his guards and finishes Aziz. Rapp finally settles his personal account with the man who wounded him in Paris.",
+            "through": {
+              "chapter": 64
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "transfer-of-power"
+      }
+    },
     "transformation": {
       "characters": {
         "characters": [
