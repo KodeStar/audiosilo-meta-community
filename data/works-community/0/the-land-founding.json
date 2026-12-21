@@ -2245,6 +2245,81 @@
         "work": "the-last-light"
       }
     },
+    "the-last-man": {
+      "recaps": {
+        "ending": "Rapp finds Joe Rickman and learns that his old friend has betrayed the CIA. Rickman is killed, but his actions leave serious questions about compromised agents and secret operations. In the closing scene, Rapp confronts Senator Carl Ferris, whose private meeting points to another part of the betrayal.",
+        "in_short": "When CIA officer Joe Rickman vanishes in Afghanistan, Rapp is sent to find him. The search exposes a betrayal inside the Agency, while an FBI agent and hostile forces complicate Rapp's efforts to learn what happened.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Joe Rickman, who runs CIA covert operations in Afghanistan, disappears after his bodyguards are killed. The Agency fears he has been taken by hostile forces. Rapp is sent to find him, but he has doubts about the kidnapping account.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "Rapp begins examining Rickman's disappearance and the circumstances around the dead bodyguards. An FBI agent joins the hunt and treats Rapp as a suspect. Rapp's knowledge of Rickman's habits makes him wary of accepting the first explanation.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "text": "The search draws attention from several groups operating in Afghanistan. Pakistan, Iran, Russia, and the Taliban all have reasons to follow the case. Rapp must keep his own findings guarded while the FBI agent presses him for answers.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Rapp follows evidence that points away from a simple kidnapping. Rickman's long service in Afghanistan has given him access to sensitive Agency material and a wide circle of contacts. The possibility that he has chosen to disappear becomes harder to dismiss.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "The hunt puts Rapp at odds with people inside the American system as well as foreign services. He continues to test the accounts given about Rickman's disappearance, aware that a wrong conclusion could put American assets at risk.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "text": "Rapp closes in on the truth about Rickman's supposed abduction. The evidence points to a carefully staged disappearance and a betrayal that reaches beyond Afghanistan. The FBI agent remains a problem as Rapp tries to keep the case under control.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Rickman's actions begin to look like part of a plan to hand sensitive CIA material to Pakistan. Rapp and Kennedy face the prospect that the missing officer has compromised years of covert activity. The hunt becomes a race to reach Rickman before he can complete his deal.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "text": "Rapp gets closer to Rickman and the truth behind the staged kidnapping. The former CIA officer's betrayal places Rapp in a painful position: he must act against a man he once trusted. The Agency also has to consider how much Rickman may have exposed.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "text": "Rapp confronts Rickman and confirms that the disappearance was part of his betrayal. Rickman has worked with Pakistan's intelligence service and has put American assets at risk. Rapp kills him, but the threat does not end with his death.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "text": "The Rickman affair leaves the CIA facing questions about what he stole and whom he may have compromised. In the closing scene, Rapp interrupts Senator Carl Ferris during a private meeting with Darren Sickle and Joel Wilson, indicating that the betrayal has another domestic strand.",
+            "through": {
+              "chapter": 50
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "the-last-man"
+      }
+    },
     "the-last-man-mary-shelley": {
       "characters": {
         "characters": [
