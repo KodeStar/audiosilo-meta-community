@@ -3518,7 +3518,6 @@
     },
     "the-third-option": {
       "recaps": {
-        "in_short": "Mitch Rapp is sent to Germany to kill an arms dealer supplying Saddam Hussein. After completing the assignment, his CIA companions shoot him and leave him for dead. Rapp returns to America and discovers a plan involving corrupt politicians, assassins and an attempt to destroy Irene Kennedy's career. When Anna is kidnapped, he must rescue her and identify those responsible.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
@@ -3576,7 +3575,7 @@
             }
           },
           {
-            "text": "President Hayes asks Rapp to remain with the CIA and take a more recognized counterterrorism position. Clark continues working behind the scenes, having escaped direct exposure for his actions. The German assignment ends with Rapp alive.",
+            "text": "President Hayes asks Rapp to remain with the CIA and take a more recognized counterterrorism position. Clark continues working behind the scenes, having escaped direct exposure for his actions.",
             "through": {
               "chapter": 57
             }
