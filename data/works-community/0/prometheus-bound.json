@@ -2101,6 +2101,81 @@
         "work": "purple-hibiscus"
       }
     },
+    "pursuit-of-honor": {
+      "recaps": {
+        "ending": "Rapp kills Karim during the attempt to exchange Nash's daughter for her father's surrender. Nash's daughter survives, and Nash returns to his family. Rapp's plan to secure Nash a medal and promotion succeeds, leaving Nash in line to become Rapp's superior.",
+        "in_short": "After the Washington bombings, Rapp hunts the surviving attackers while helping Mike Nash recover from the trauma of the assault. A dispute over counterterrorism methods grows in Washington as the hunt puts Nash's family at risk.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Six days after the Washington bombings, Rapp is still pursuing those responsible. The attack has left the capital reeling, while officials debate the conduct of the agents who responded. Rapp returns to covert operations as the search for the surviving attackers begins.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "Rapp and his colleagues continue the hunt for the remaining al-Qaeda members. Mike Nash is struggling with memories of the attack, and Rapp sees that his friend's condition may affect both the mission and his home life.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "text": "The pursuit moves ahead as investigators follow leads on the men who escaped Washington. At the same time, Rapp faces criticism from officials who question the methods used by the counterterrorism team. Nash's distress becomes harder to ignore.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Rapp learns that the surviving attackers have found refuge away from the capital. Their differing temperaments begin to cause problems within the group. In Washington, debate over the response to the bombings continues, with Rapp refusing to let political objections halt the hunt.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "The fugitives' efforts to stay hidden falter after a violent encounter with civilians. Their mistrust grows, and the group begins to split. Rapp keeps pressure on the search while trying to prevent Nash's trauma from damaging his family life.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "text": "The remaining attackers take separate paths. Hakim looks for money and a place to hide, while Karim and Ahmed head back toward Washington. Rapp follows the trail and remains concerned that Nash is not recovering from what he witnessed.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "text": "Rapp continues to pursue the fugitives as Washington officials argue over the agents' conduct. He also arranges a public honor for Nash, hoping the award and a new post will give his friend a way to return to ordinary family life.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "text": "Karim and Ahmed return to Washington and begin planning another act of violence. Nash receives public recognition, but the danger has not passed. Rapp works to locate the fugitives before they can strike again.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "text": "Karim targets Nash through his family and takes Nash's daughter. The kidnappers demand that Nash meet them, forcing him into a desperate choice. Rapp takes charge of the response and works to keep Nash from making a fatal decision.",
+            "through": {
+              "chapter": 44
+            }
+          },
+          {
+            "text": "At the Lincoln Memorial, Nash is prepared to give himself up to save his daughter. Rapp prevents him from doing so, and his team removes Ahmed from the scene. Rapp then reaches Karim and kills him. Nash's daughter is safe, and Nash reunites with his family.",
+            "through": {
+              "chapter": 49
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "pursuit-of-honor"
+      }
+    },
     "pygmalion": {
       "characters": {
         "characters": [
