@@ -3093,6 +3093,81 @@
         "work": "abyss"
       }
     },
+    "act-of-treason": {
+      "recaps": {
+        "ending": "Rapp identifies Mark Ross as the man behind the bombing of Josh Alexander's motorcade. Ross arranged the attack to secure an election victory and eliminate Alexander's wife. Rapp kills Cy Green after obtaining access through banker Joseph Speyer. Kennedy separately ensures that Ross cannot expose the CIA's actions by poisoning him during a meeting in the Oval Office. Ross dies, while his assistant Stu Garrett remains an outstanding target. Kennedy promises Rapp that he will eventually be allowed to deal with Garrett.",
+        "in_short": "A bombing destroys presidential candidate Josh Alexander's motorcade and kills his wife. Alexander wins the election following public sympathy, but CIA director Irene Kennedy receives evidence suggesting that American officials arranged the attack. Mitch Rapp follows a trail of assassins and financial transactions from Cyprus to Washington, uncovering a conspiracy involving the incoming vice president.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "A car bomb destroys part of presidential candidate Josh Alexander's motorcade. Alexander survives, but his wife and several Secret Service agents die. His running mate Mark Ross is injured. The attack is blamed on terrorists, and Alexander subsequently wins the presidential election. Kennedy worries that the incoming administration, particularly Ross, intends to remove her from the CIA.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "text": "Kennedy and Skip McMahon receive classified evidence connecting the bombing to people inside Washington. Kennedy brings Rapp into the inquiry. Rapp begins examining the identity of the bomber and discovers that contract killers may have been hired to carry out the attack. Meanwhile, Ross prepares to take office alongside Alexander and promises a major review of the intelligence agencies.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "text": "Rapp follows the trail of the bomber through several international contacts. He discovers that the man operates under the name Alexander Deckas and travels to Cyprus. Rapp notices that another group is watching the same man. He contacts Scott Coleman and asks him to assist with the investigation.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "text": "Rapp observes Deckas killing another operative and confirms that he is dealing with a professional assassin. He enters Deckas's office and finds another man being questioned. Rapp captures Deckas and obtains information about the bombing. The evidence points toward an American financial network and individuals connected to the presidential campaign.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "text": "Rapp identifies several people involved in financing the operation. Banker Joseph Speyer becomes an important source because of his dealings with the conspirators. Rapp travels through Europe to examine the financial records. Meanwhile, Kennedy discovers that the attack was designed to influence the presidential election rather than advance a foreign terrorist organization.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "text": "Rapp identifies Mark Ross's associates and discovers that Cy Green played an important part in arranging the bombing. The investigation also exposes the involvement of Stu Garrett, Ross's assistant. Rapp confronts Speyer and forces him to cooperate with the CIA. Kennedy instructs Rapp not to kill Ross, whose position makes a direct confrontation politically dangerous.",
+            "through": {
+              "chapter": 30
+            }
+          },
+          {
+            "text": "Rapp travels to Geneva with Speyer and obtains access to Green's residence. He kills Green and removes evidence linking the CIA to the operation. Speyer agrees to continue working as a source for the agency. The inquiry now points directly toward Ross, although Kennedy remains concerned about the consequences of exposing the incoming vice president.",
+            "through": {
+              "chapter": 34
+            }
+          },
+          {
+            "text": "President Hayes helps Kennedy maintain her position during the transition between administrations. Josh Alexander begins receiving evidence about the people who arranged the bombing. Kennedy meets with the incoming president and discusses the intelligence behind the attack. Ross remains unaware of how much the CIA knows about his participation.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "text": "Kennedy meets with Alexander and explains the seriousness of the investigation. The new president agrees that she should remain CIA director. Ross attends the meeting and suddenly suffers a fatal heart attack. Kennedy has secretly administered a substance that triggers his existing heart condition, preventing him from exposing her agency's activities.",
+            "through": {
+              "chapter": 45
+            }
+          },
+          {
+            "text": "Ross's death ends the immediate threat to Kennedy and the CIA. Garrett remains the final surviving associate of the conspiracy. Rapp wants to eliminate him, but Kennedy asks him to wait until the political situation has settled. She promises that he will eventually receive permission to deal with Garrett. The events lead directly into Protect and Defend.",
+            "through": {
+              "chapter": 55
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "act-of-treason"
+      }
+    },
     "adam-bede": {
       "characters": {
         "characters": [
