@@ -5916,6 +5916,81 @@
         ],
         "work": "the-surgeons-mate"
       }
+    },
+    "the-survivor": {
+      "recaps": {
+        "ending": "Rapp and the CIA race to recover Rickman's hidden files and protect the agents named in them. Rickman's plan continues after his death, with Pakistani intelligence seeking the material and leaks putting CIA personnel at risk. The Agency works to contain the damage and prevent the files from becoming a weapon against the United States.",
+        "in_short": "After killing Joe Rickman, Rapp learns that the former CIA officer hid stolen files before his death. Pakistani intelligence and the CIA search for the data and Rickman's accomplices as leaks threaten agents around the world.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "The novel picks up after Rickman's betrayal. His stolen CIA files remain missing, and the Agency cannot know which agents have been exposed. Scott Coleman and his team monitor possible threats while Kennedy directs efforts to limit the damage.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "The scale of Rickman's theft becomes clearer. He had access to records on covert operations and CIA assets across many countries. Pakistani intelligence is also searching for the files, raising the risk that the material will be used against American personnel.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "text": "The Agency tries to identify the people Rickman may have named or exposed. One especially sensitive concern is Sitting Bull, a CIA source inside Russian intelligence. Rapp and Coleman's teams work to establish whether Rickman's knowledge has put the source at risk.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "text": "Rickman's past in Afghanistan comes under renewed scrutiny. He had worked with Pakistan's ISI and arranged a plan that continued even if he died. The CIA searches for the people who helped him and for clues to the location of the stolen records.",
+            "through": {
+              "chapter": 17
+            }
+          },
+          {
+            "text": "Leaked material begins to expose the reach of Rickman's theft. CIA teams must assess which assets need protection or extraction. Rapp is sent to pursue the people who can explain how Rickman's files are being released.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "text": "The search leads Rapp and his colleagues toward Rickman's Pakistani contacts. Each new leak increases the risk to agents whose identities may be contained in the missing files. Kennedy must balance the hunt with efforts to protect the Agency's overseas network.",
+            "through": {
+              "chapter": 28
+            }
+          },
+          {
+            "text": "Rapp presses the search for Rickman's accomplices while Coleman follows the threat to CIA sources abroad. The name Sitting Bull remains a major concern, since exposure of the Russian source could cost the Agency one of its most valuable assets.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "The Americans and Pakistanis move closer to the people holding Rickman's data. Rapp finds that killing the former officer did not end the plan; the files and the mechanism for releasing them remain active threats.",
+            "through": {
+              "chapter": 36
+            }
+          },
+          {
+            "text": "Rapp's hunt becomes a race to stop more disclosures and keep the stolen records out of Pakistani hands. The Agency works to identify the remaining accomplices, while Coleman and his team try to shield exposed sources from retaliation.",
+            "through": {
+              "chapter": 43
+            }
+          },
+          {
+            "text": "The search for Rickman's hidden data reaches its decisive stage. Rapp and the CIA seek to prevent Pakistan from using the files to compromise American operations or gain leverage over the United States. The damage from Rickman's betrayal remains a threat even after his death.",
+            "through": {
+              "chapter": 49
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "the-survivor"
+      }
     }
   }
 }
