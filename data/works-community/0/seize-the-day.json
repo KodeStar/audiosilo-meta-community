@@ -1671,6 +1671,81 @@
         "work": "separation-a-fantasy-litrpg-adventure"
       }
     },
+    "separation-of-power": {
+      "recaps": {
+        "ending": "Rapp and a Delta Force team enter Baghdad and take control of Saddam Hussein's nuclear facility. They seize the nuclear weapons and capture the North Korean scientist responsible for their construction. The operation succeeds, and President Hayes publicly confirms Rapp's service. Rapp apologizes to Anna and proposes marriage. Meanwhile, Clark's campaign against Kennedy collapses. Clark kills Rudin and later dies after Rapp and Donatella confront him in Washington.",
+        "in_short": "Irene Kennedy faces opposition during her nomination as CIA director. Senator Hank Clark works with Albert Rudin and Israeli intelligence director Ben Freidman to destroy her career. Meanwhile, Saddam Hussein obtains nuclear weapons from North Korea. President Hayes turns to Mitch Rapp, who must enter Baghdad and prevent Iraq from acquiring nuclear capability.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Thomas Stansfield dies after battling cancer, leaving Irene Kennedy as the leading candidate to become CIA director. Senator Hank Clark opposes her appointment and works with Albert Rudin to damage her reputation. Rapp is still recovering from his previous assignment and remains away from regular field operations. Kennedy discusses the political situation with him.",
+            "through": {
+              "chapter": 3
+            }
+          },
+          {
+            "text": "Kennedy informs Rapp about Peter Cameron's murder and shows him surveillance footage of the assassin. Rapp recognizes Donatella Rahn, a former lover. Kennedy asks him to meet Donatella in Italy and discover who hired her. Meanwhile, Clark works with Ben Freidman to undermine Kennedy's appointment.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "text": "Rapp travels to Milan with Anna and meets Donatella. She initially refuses to identify the person who hired her. Israeli agents attempt to kill Donatella, but Rapp helps her survive. She eventually admits that Ben Freidman hired her to kill Peter Cameron. Rapp promises to protect her, but Anna becomes upset after learning about their past relationship.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "text": "Freidman informs President Hayes that Saddam Hussein is close to obtaining three nuclear weapons from North Korea. The weapons are being assembled inside a facility beneath a Baghdad hospital. Israel threatens to act if America does not intervene. Hayes, Kennedy and General Flood begin considering military options to prevent the weapons from becoming operational.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "General Flood proposes a Delta Force operation in Baghdad. Kennedy recommends Rapp to lead the mission because of his experience and knowledge of Iraq. Meanwhile, Clark and Rudin continue their efforts to block Kennedy's confirmation. Deputy CIA Director Jonathan Brown gives classified agency material to an investigator working for Clark.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "text": "Rapp returns to Washington and receives the full briefing about the Baghdad mission. He agrees to lead the operation and develops a plan involving an identity connected to Saddam's family. Clark's associates prepare to expose the Orion Team. Rudin eventually reveals Rapp's existence during a television appearance, damaging Kennedy's confirmation process.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "President Hayes approves military action against Iraq. Rapp and the Delta operators enter Baghdad during the American bombing campaign. Their mission is to reach the nuclear facility, seize the weapons and capture the North Korean scientist. The political situation in Washington continues to deteriorate as Kennedy faces public criticism.",
+            "through": {
+              "chapter": 34
+            }
+          },
+          {
+            "text": "Rapp and the Delta team reach the facility and take possession of the nuclear weapons. They capture the scientist and destroy the installation. Iraqi forces attempt to stop their escape, but the Americans manage to leave Baghdad. The mission succeeds, preventing Saddam from obtaining nuclear weapons.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "text": "The American team returns safely. President Hayes publicly confirms Rapp's contribution to the mission, ending much of the uncertainty surrounding his identity. Rapp returns home and apologizes to Anna for keeping her away from the truth. He decides to leave his former life behind and asks her to marry him.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "text": "Clark's attempt to prevent Kennedy's appointment fails. Rudin becomes a liability, and Clark kills him while making his death appear to be suicide. During a meeting involving the Israeli prime minister, Yasser Arafat and Freidman, Rapp and Hayes question the Israeli intelligence director. Freidman admits Clark's part in the scheme. Rapp and Donatella later confront Clark in Washington, where he dies.",
+            "through": {
+              "chapter": 51
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "separation-of-power"
+      }
+    },
     "servant-of-the-empire": {
       "characters": {
         "characters": [
