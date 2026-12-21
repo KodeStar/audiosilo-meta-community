@@ -1090,6 +1090,271 @@
         "work": "one-shot"
       }
     },
+    "one-tin-soldier": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Damian's half-brother, a Crow who murdered Damian's mother when Damian was five and cut off his right hand with a cleaver during captivity in Reno. Damian killed him in Reno.",
+            "id": "jimmy-taylor",
+            "name": "Jimmy Taylor",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A wanted mercenary wearing a motorcycle helmet with a yellow smiley-face decal. She saved Damian in Reno and calls in one favor, asking him to join Mammoth's Mission into the Badlands to find Dr. Nowhere.",
+            "id": "her-majesty",
+            "name": "Her Majesty",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Baby Crow",
+              "Walker"
+            ],
+            "description": "A Crow necromancer at the Academy who lost his right hand in Reno. Bred by Mr Grey, known as Tyrant, as a disposable necromantic vessel, he volunteers for Mammoth's Mission into the Badlands to find Dr. Nowhere and settle a favor owed to Her Majesty. He dates Tessa and keeps a stashed walker near the Academy.",
+            "id": "damian-banach",
+            "name": "Damian Banach",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Tyrant"
+            ],
+            "description": "Bred necromancers as disposable vessels and is public enemy number one. He kidnapped Damian on Christmas Eve and remains at large.",
+            "id": "mr-grey",
+            "name": "Mr Grey",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A ghost Damian has spoken to; her death was shown to him rather than narrated.",
+            "id": "sally-cemetery",
+            "name": "Sally Cemetery",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A highly regarded healer of the Free States for many decades, though unable to regenerate limbs.",
+            "id": "unicorn",
+            "name": "Unicorn",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Leads a black-ops agency hunting Tyrant.",
+            "id": "alexa",
+            "name": "Alexa",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Academy authority figure who has loosened Damian's leash to allow occasional off-campus trips.",
+            "id": "bard",
+            "name": "Bard",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Poltergeist"
+            ],
+            "description": "Damian's girlfriend of about six months, a telekinetic interning with Stormwatch rather than the Mission. She is uniquely positioned to advocate for him with Cape teams as he seeks graduation.",
+            "id": "tessa",
+            "name": "Tessa",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Damian's best friend and an Earthshaker who volunteers for Mammoth's Mission. She grew up in Brownsville, Texas, and plans to return there after graduation. She rides at the rear of the wagon train.",
+            "id": "silt",
+            "name": "Silt",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Supersonic"
+            ],
+            "description": "Damian's critic and a part-Flyboy, part-Jitterbug Cape who volunteers for Mammoth's Mission on the spur of the moment. He rides with the team into the Badlands.",
+            "id": "caleb-mikkazi",
+            "name": "Caleb Mikkazi",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A huge Beast Shifter who leads Mammoth's Mission, known for conviction and sincerity. He accepts Damian onto the Mission despite knowing he is a Crow necromancer.",
+            "id": "mammoth",
+            "name": "Mammoth",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Mission member with beads in long black hair and a nose like Damian's. She rides back to report that Baker is under threat and about to be destroyed, prompting Mammoth to charge toward the town.",
+            "id": "denali",
+            "name": "Denali",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A mechanic and engineer from Los Angeles on the Mission. She teaches Damian night-watch duty and investigates electrical brownouts.",
+            "id": "lady",
+            "name": "Lady",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A scarred man who is Mammoth's second-in-command on the Mission. He recognizes Damian as the kid who killed Carnage.",
+            "id": "stark",
+            "name": "Stark",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Mission's deeply tanned quartermaster with near-white blonde hair who manages supplies and wagon loading for the journey into the Badlands.",
+            "id": "emma",
+            "name": "Emma",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A medic with the Mission caravan who tends to the wounded and provides medical care throughout the journey into the Badlands.",
+            "id": "cob",
+            "name": "Cob",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A quiet government security officer with cropped hair who accompanies Presley on the Mission as part of the security detail sent with the caravan into the Badlands.",
+            "id": "jacobs",
+            "name": "Jacobs",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A little girl rescued from the wolf attack at Baker, now an amputee below the knee. Her family comes to trust Damian despite their fear of Crow madness.",
+            "id": "daisy",
+            "name": "Daisy",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A giant spider Shifter whose territory keeps towns away and drives wildlife south.",
+            "id": "the-weaver",
+            "name": "The Weaver",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Dentist Pete",
+              "Dr Nowhere"
+            ],
+            "description": "A bald dentist in Columbus identified by Damian as Dr. Nowhere, the only Cat Six in the world who caused the Break through a dream. Immortal and unable to die, he is stuck as he was at the moment of the Break over eighty years ago.",
+            "id": "peter-goodwind",
+            "name": "Peter Goodwind",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Teleporter working with Tyrant's forces at the Columbus gate.",
+            "id": "wysteria-appleton",
+            "name": "Wysteria Appleton",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Beast Shifter and Hole escapee with pointed teeth who works for Tyrant. He fights Mammoth at the Columbus gate.",
+            "id": "jaws",
+            "name": "Jaws",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Lightbringer working for Tyrant.",
+            "id": "prism",
+            "name": "Prism",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An unnamed Weather Witch stronger than Winter who works for Tyrant. She fights Supersonic in the sky.",
+            "id": "weather-witch",
+            "name": "Weather Witch",
+            "reveal": {
+              "chapter": 50
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Two surviving triplet Stalwarts armed with sai who work for Tyrant. One brother is killed by Damian with an impalement-and-stump strike; the other escapes with Dr. Nowhere and Wysteria Appleton.",
+            "id": "triplicate",
+            "name": "Triplicate",
+            "reveal": {
+              "chapter": 51
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B09XWP6LMV",
+            "type": "community"
+          }
+        ],
+        "work": "one-tin-soldier"
+      }
+    },
     "one-true-loves-taylor-jenkins-reid": {
       "characters": {
         "characters": [
