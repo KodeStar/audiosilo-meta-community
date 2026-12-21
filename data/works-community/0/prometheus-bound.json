@@ -361,6 +361,81 @@
         "work": "promise-of-the-witch-king"
       }
     },
+    "protect-and-defend": {
+      "recaps": {
+        "ending": "Rapp rescues Irene Kennedy from Imad Mukhtar and his Hezbollah associates. The rescue prevents the disclosure of sensitive CIA identities and information. Rapp also brings an end to Mukhtar's planned attack against American interests. The Iranian government loses its opportunity to use Kennedy's kidnapping to provoke a wider confrontation with America. Rapp returns to Washington after completing the mission and dealing with the remaining consequences of the previous presidential conspiracy.",
+        "in_short": "Israel destroys Iran's secret nuclear facility, prompting the Iranian government to threaten retaliation against America. Mitch Rapp believes an Israeli intelligence operation caused the destruction and arranges for Iranian dissidents to claim responsibility. When Iran engineers an international crisis and CIA director Irene Kennedy is kidnapped during a diplomatic visit to Iraq, Rapp must rescue her before Hezbollah leader Imad Mukhtar obtains classified CIA information.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Rapp deals with Stu Garrett, the remaining associate from the conspiracy exposed in Act of Treason. He then turns his attention to the destruction of Iran's nuclear facility. The Iranian government accuses America of supporting the attack and threatens retaliation. Rapp suspects that Israel carried out the operation through an intelligence operative.",
+            "through": {
+              "chapter": 3
+            }
+          },
+          {
+            "text": "Rapp examines the Israeli operation and decides that the Iranian government must be prevented from using the destruction as justification for war. He arranges for an Iranian dissident organization to claim responsibility. The plan gives Tehran an alternative explanation while allowing America to deny direct participation. Kennedy considers the diplomatic consequences.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "text": "Iranian president Amatullah faces growing pressure to retaliate. Imad Mukhtar, a Hezbollah leader who has spent years preparing terrorist cells, sees an opportunity to attack American interests. He wants to turn the nuclear facility incident into a wider regional confrontation. Rapp studies Mukhtar's organization and the people supporting him.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "text": "Iran stages an incident involving one of its naval vessels and blames America. The accusation increases hostility between the two countries. Kennedy attempts to establish contact with moderate Iranian officials through a diplomatic meeting in Iraq. Rapp accompanies her and helps arrange the visit with Iranian representative Ashani.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "text": "Kennedy's meeting with Ashani initially appears successful. Ashani agrees to discuss improved relations with members of the Iranian leadership. However, Mukhtar's organization has prepared an operation against the American delegation. Kennedy and Rapp are caught in an ambush, and Kennedy is taken captive.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "text": "Mukhtar holds Kennedy and begins questioning her about American intelligence operations. Her extensive knowledge of CIA personnel makes her especially valuable to the terrorists. Rapp escapes the initial attack and begins searching for her. Washington receives confirmation that the CIA director has been kidnapped and that the Iranians may be involved.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "text": "Rapp learns that Mukhtar intends to obtain classified information from Kennedy through torture. He contacts his associates and begins identifying the people responsible for her captivity. President Hayes gives Rapp broad authority to act without waiting for normal approval. The CIA concentrates its resources on finding Kennedy before she is forced to disclose sensitive material.",
+            "through": {
+              "chapter": 31
+            }
+          },
+          {
+            "text": "Rapp follows Mukhtar's associates and locates the people guarding Kennedy. He discovers that the terrorist leader has support from Iranian officials who want to provoke a confrontation with America. The rescue becomes increasingly urgent as Kennedy's captors continue their questioning. Rapp prepares to enter the location where she is being held.",
+            "through": {
+              "chapter": 34
+            }
+          },
+          {
+            "text": "Rapp confronts Mukhtar's organization and reaches Kennedy's captivity location. He fights through the guards and frees the CIA director before the terrorists can obtain the information they want. Mukhtar's operation begins to collapse as Rapp eliminates the remaining threat. Kennedy survives the ordeal and is returned to American custody.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "text": "The rescue prevents Mukhtar from exposing CIA personnel and sensitive operations. The Iranian government's attempt to use Kennedy's kidnapping as leverage fails. Rapp returns to Washington after completing his mission. Kennedy resumes her duties, while the American administration works to prevent the confrontation with Iran from developing into a wider war.",
+            "through": {
+              "chapter": 42
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "protect-and-defend"
+      }
+    },
     "proven-guilty": {
       "characters": {
         "characters": [
