@@ -1037,6 +1037,45 @@
         "work": "cetaganda"
       }
     },
+    "chain-reaction": {
+      "recaps": {
+        "ending": "Turner shoots and kills Axel Brill and Saxby Cameron. Their criminal operation is brought to an end, and Julia receives the $10 million payment for herself and her daughter Amanda. Reacher and Turner survive the case, but they do not settle down together. At Moffett Field, California, they say goodbye. Turner returns to her military duties. Reacher leaves the airfield and resumes his wandering life. He checks his possessions: his passport, replacement ATM card, toothbrush and remaining cash. As usual, he has no permanent home and no intention of staying.",
+        "in_short": "Jack Reacher receives an invitation from General Susan Turner, his former lover and the head of a new military investigative unit. She wants him to examine the murder of John Bisley, one of her agents, who was killed while investigating cybercrime. Reacher travels to Summertown, Colorado, where Bisley was murdered. The town has five enormous data centres and solar farms, but very few residents. Reacher soon encounters men who were responsible for Bisley's death and deals with them. The case takes him to California, where he meets Turner again. They resume their romance while tracing the murder to a technology company called Everything Everywhere Forever (EEF). Its founders, Axel Brill and Saxby Cameron, have built their fortune by stealing computer processing and cryptocurrency-related gains from other companies. Their operation uses hidden fibre-optic cables beneath the ground. Reacher and Turner take on the men protecting EEF, including former soldier Matthew Joseph Hennessy. Their case ends with the founders dead, Bisley's widow receiving money, and Reacher returning to his solitary life.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Reacher has an expired ATM card and must visit his bank to obtain a replacement. Turner uses this opportunity to locate him. She arranges a meeting and asks him to examine the murder of John Bisley. Bisley was a young agent assigned to investigate cybercrime. He had travelled to Summertown, Colorado, and was subsequently found dead. Turner suspects that somebody inside her organisation has betrayed Bisley. She wants Reacher to investigate without involving her staff. Reacher accepts.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "Reacher arrives in Summertown and checks into the town's motel. He notices that somebody is keeping watch on him. He catches one of the men and obtains the names of two other men responsible for Bisley's murder. Reacher takes them out into the desert and kills them. He learns that the men were hired and knew little about the people who had ordered the killing. Meanwhile, Turner obtains additional leads concerning a California law firm.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "text": "Turner joins Reacher, and their old romance resumes. They travel towards Palo Alto, California, where Bisley's cybercrime research may have brought him into contact with a technology company. Turner also has concerns about her deputy, Colonel Dexter Elwood. She tests his loyalty and sends him to Colorado. Further attempts are made against Reacher and Turner. A man posing as a military intelligence agent attempts to attack Turner at her home. She recognises him, kills him and survives the attack. The people behind Bisley's murder hire Matthew Joseph Hennessy to organise a more effective security team.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "text": "Reacher and Elwood identify lawyer Hugo Blackwell as the man arranging the hired killings. They capture Blackwell and obtain the name of his wealthy client: Axel Brill. Brill and Saxby Cameron run Everything Everywhere Forever, an artificial intelligence company based in California. Blackwell also confirms that the company has been using criminal methods to protect its financial interests. Reacher recognises Hennessy from an earlier military incident. He had arrested him years before. The case returns to Summertown, where Reacher examines the physical layout of the data centres. He suspects that the answer lies beneath the gravel surrounding the facilities. A snowplow clears the gravel and exposes concealed fibre-optic cables. These cables connect EEF's data centre to neighbouring facilities, allowing the company to steal their computing resources and claim their achievements. The apparent success of EEF is therefore based on theft rather than genuine innovation.",
+            "through": {
+              "chapter": 17
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "chain-reaction"
+      }
+    },
     "chains-a-litrpg-adventure": {
       "characters": {
         "characters": [
