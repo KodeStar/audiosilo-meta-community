@@ -159,6 +159,85 @@
         "work": "one-last-stop"
       }
     },
+    "one-minute-out": {
+      "recaps": {
+        "ending": "Court is in CIA custody after being flown from LAX to Andrews with his wounds treated. Hanley promises to funnel Talyssa's Consortium intelligence to federal agencies to shut down the trafficking pipeline and assigns Court a larger future job. Roxana Vaduva is rescued and reunited with her sister Talyssa. Sean Hall surrenders and is released by Court. Dr. Claudia Riesling is intercepted by Talyssa at knifepoint; her fate is unresolved. Ken Cage survives, shot in the testicles but left alive as leverage against his government connections, and his prosecution remains open. Shep Duvall and A.J. are killed. Jaco Verdoorn is dead. The trafficking pipeline is to be dismantled through intelligence sharing rather than prosecution.",
+        "in_short": "Court Gentry, known as the Gray Man, assassinates a Serbian war criminal in Bosnia and disrupts a human trafficking pipeline run by the Consortium. He partners with Europol analyst Talyssa Corbu to find her missing sister Roxana, who has been trafficked aboard a yacht to Venice. Court follows the operation to Los Angeles, where Consortium head Ken Cage is exposed as a CIA walk-in asset. Court leads a private raid on Cage's ranch and mansion, freeing the captives and killing Cage's enforcer Jaco Verdoorn, but is then taken into CIA custody. Hanley arranges to shut down the pipeline using Talyssa's intelligence and assigns Court a new job, while Cage survives under Court's leverage.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Court Gentry, known as the Gray Man, is a CIA contract operative and assassin who operates outside the Agency's formal structure. He was trained by a deceased mentor named Maurice and works as a denied asset through CIA handler Suzanne Brewer and deputy director Matt Hanley. He has a history of independent operations that put him at odds with both criminal enterprises and his own government.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court assassinates retired Serbian general Ratko Babic at his protected farm in Bosnia and escapes with a trafficking survivor named Liliana. He identifies Mostar police chief Niko Vukovic as the corrupt official protecting Babic's trafficking operation. The transnational trafficking enterprise known as the Consortium learns that Court killed Babic and identifies him as Courtland Gentry, the Gray Man. A South African enforcer named Jaco Verdoorn begins hunting him.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court partners with Talyssa Corbu, a Romanian Europol analyst searching for her missing half-sister Roxana, believed dead. Court ambushes a woman in a black raincoat who turns out to be Corbu, and she admits she has been trailing Serbian gangsters to Mostar after seeing women board a bus driven by police chief Niko Vukovic. Court offers to snatch Vukovic himself and recruit Corbu to help with the interrogation. She agrees, offering her knowledge of sex trafficking finances and pipeline operations.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court positions himself on a roof to watch over Talyssa Corbu in Dubrovnik, but a team of South African mercenaries led by Jaco Verdoorn arrives to capture her. Men in black tracksuits approach her building, and Corbu is tackled and taken while Court watches, unable to shoot due to overpenetration risk. Court learns that Corbu's sister Roxana was targeted by an American businessman named Tom and a bald South African associate named John at a Bucharest nightclub before disappearing. Court is pinned on the roof as hostile forces close in.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court boards La Primarosa and kills Kostas Kostopoulos, the Consortium's Balkan regional director, in his stateroom aboard the yacht. The yacht continues toward Venice with twenty-three trafficked women aboard, including Roxana in a private cabin. Verdoorn's armed men begin searching the yacht for Court. Court and Corbu drive north along the Croatian coast, tracking the yacht toward the Italian border.",
+            "through": {
+              "chapter": 28
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court contacts CIA handler Suzanne Brewer and is connected to deputy director Matt Hanley, who refuses to help with the Consortium and admits the Balkan desk covered up Court's killing of Babic by claiming the Gray Man was in Santiago, Chile. Court sends Talyssa to Amsterdam to recruit a hacker named Maarten Meyer to trace Consortium finances, while he travels to Venice alone to find where the trafficking victims are being sent.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Kenneth Cage, the head of the Consortium, attends the Venice market despite warnings, and four girls are sold. Cage flees to the United States aboard a Gulfstream with two trafficking victims, including Roxana. Court attempts to hijack a CIA jet at Treviso to reach America but is stopped by a flight attendant and his former team leader Zack Hightower, and is taken into CIA custody bound for Langley.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court secures conditional sanction from Hanley to operate against the Consortium in the United States, with the Director required to remain alive. He assembles a private rescue team including Shep Duvall and travels to Rancho Esmerelda in California. During a helicopter raid at midnight, Court frees nine young women. Jaco Verdoorn escapes with Roxana as a hostage, and the Director Ken Cage flees with his security detail.",
+            "through": {
+              "chapter": 49
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court's team attacks Ken Cage's mansion in Los Angeles. Verdoorn is killed in a swimming pool knife fight with Court, and Cage is shot in the testicles but left alive as leverage against his CIA walk-in protections. A.J. is killed during the helicopter approach. Roxana is rescued and reunites with Talyssa, who intercepts Dr. Claudia Riesling at knifepoint. Court is cuffed by Zack Hightower and flown from LAX to Andrews. Hanley orders that Court not be killed, funnels Talyssa's intelligence to federal agencies to shut down the trafficking pipeline, and assigns Court a larger future job. Cage survives under Court's leverage, Hall is released, and Riesling's fate remains unresolved.",
+            "through": {
+              "chapter": 53
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B083L91MGM",
+            "type": "community"
+          }
+        ],
+        "work": "one-minute-out"
+      }
+    },
     "one-of-us-is-lying": {
       "characters": {
         "characters": [
