@@ -979,6 +979,81 @@
         "work": "kidnapped"
       }
     },
+    "kill-shot": {
+      "recaps": {
+        "ending": "Mitch Rapp learns that Paul Cooke sold his identity and family records to terrorists for two million dollars. After hearing the recorded meeting, Rapp travels to the Hotel Balzac and kills Cooke, Fournier, Max Vega and Samir Fadi. He retrieves the documents containing his identity and family details. Hurley admits his mistakes and warns Rapp to stay out of sight. Rapp enters the Paris Metro alone, uncertain of his future with the CIA.",
+        "in_short": "Mitch Rapp survives an ambush in Paris after assassinating Libya's oil minister. Wounded and abandoned by his agency, he searches for the source of the betrayal. With Greta's help, he discovers a French intelligence officer and senior CIA officials have sold him out. He must protect his identity and settle accounts with those responsible.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "CIA psychiatrist Dr. Thomas Lewis discusses Mitch Rapp with Irene Kennedy. Rapp has spent months eliminating men tied to the Lockerbie bombing. In Paris, he kills Libyan oil minister Tarek al-Magariha at his hotel. Armed men burst into the room and open fire. Rapp escapes with a shoulder wound.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "Rapp escapes through the Seine and abandons his CIA safe house. He learns that nine people died at the hotel, including innocent civilians. He suspects someone betrayed his mission and contacts Greta. French investigator Francine Neville examines the hotel deaths while DGSE officer Paul Fournier interferes with her inquiries.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "text": "At CIA headquarters, Hurley blames Rapp for the Paris incident. Kennedy defends him, but Stansfield sends Hurley and Victor to Paris. Meanwhile, Secretary of State Franklin Wilson offers Paul Cooke a promotion in return for investigating Stansfield. Fournier meets terrorist associates and admits that he helped arrange the ambush.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Greta arrives in Paris and treats Rapp's wound. Rapp suspects a leak within his CIA unit and informs Kennedy that his mission was compromised. Kennedy warns him about Victor's presence. Rapp begins watching the safe house and prepares to test whether Victor intends to arrest him or eliminate him.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "Rapp uses Luke Auclair as a decoy to test Victor. Victor kills Luke, his own colleagues and two French agents before escaping. Rapp wounds Victor but cannot catch him. Victor then blames Rapp for the deaths. Neville continues examining the Paris killings and publicly accuses Fournier of obstructing her investigation.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "text": "Stansfield travels to Paris and meets British intelligence officer Sir Roland Smith and Monsignor de Fleury. They confirm that Fournier betrayed the British and helped the terrorists. De Fleury possesses written evidence of the agreement. Dr. Lewis evaluates Victor, while Stansfield demands that Hurley accept responsibility for his poor judgment.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "text": "Hurley apologizes to Rapp. Rapp arranges a meeting with Kennedy and Stansfield after carefully checking their movements. Greta confirms his account of Victor's actions. Rapp recognizes that the CIA's internal betrayal goes beyond Fournier. He prepares to question Victor about the person receiving classified details.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "text": "Rapp questions Victor at the British Embassy. Victor names Paul Cooke as his contact. CIA surveillance confirms that Cooke has been sharing confidential records with Fournier, Max Vega and Samir Fadi. Cooke gives them Rapp's identity, photograph, family records and Kennedy's name in exchange for money.",
+            "through": {
+              "chapter": 44
+            }
+          },
+          {
+            "text": "Rapp hears the recorded conversation exposing Cooke's betrayal. He learns that his family has also been placed at risk. Hurley takes him to the hotel where Cooke and the others are meeting. Rapp enters the building to confront the men responsible for the betrayal.",
+            "through": {
+              "chapter": 49
+            }
+          },
+          {
+            "text": "Rapp kills Cooke, Fournier, Max Vega and Samir Fadi, then retrieves the documents containing his identity. Hurley discovers that Cooke also intended to expose him. He apologizes for his earlier treatment of Rapp. Rapp leaves alone through the Metro, considering his future and his bond with Greta.",
+            "through": {
+              "chapter": 56
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "kill-shot"
+      }
+    },
     "killing-floor": {
       "characters": {
         "characters": [
