@@ -3516,6 +3516,81 @@
         "work": "the-third-man"
       }
     },
+    "the-third-option": {
+      "recaps": {
+        "ending": "Mitch Rapp survives the German assignment and learns that Jane and Tom Hoffman attempted to kill him under orders from Senator Hank Clark. Clark had arranged the attack to damage President Hayes and prevent Irene Kennedy from becoming CIA director. Rapp joins Scott Coleman to rescue Anna Rielly from Peter Cameron's men. Cameron dies before Rapp can question him, and Italian assassin Donatella Rahn is revealed as his killer. President Hayes confronts the politicians behind the scheme and asks Rapp to remain with the CIA.",
+        "in_short": "Mitch Rapp is sent to Germany to kill an arms dealer supplying Saddam Hussein. After completing the assignment, his CIA companions shoot him and leave him for dead. Rapp returns to America and discovers a plan involving corrupt politicians, assassins and an attempt to destroy Irene Kennedy's career. When Anna is kidnapped, he must rescue her and identify those responsible.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Mitch Rapp travels to Germany with Jane and Tom Hoffman to kill Count Heinrich Hagenmiller V, an arms dealer supplying Saddam Hussein. Rapp completes the assignment, but Jane shoots him twice. The Hoffmans leave him behind and arrange the scene to make his death appear legitimate. Rapp survives and escapes the burning residence.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "News of the German incident reaches Washington. Senator Hank Clark uses the situation to attack President Hayes and Irene Kennedy. Rapp hides in France and attempts to understand why his colleagues betrayed him. He eventually returns to America and confronts Kennedy and CIA Director Thomas Stansfield. He learns that neither authorized his death.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "text": "Rapp discovers that several CIA associates have been murdered. Peter Cameron, known as the Professor, is responsible for eliminating people who could expose Clark. Rapp contacts Scott Coleman and begins searching for the Hoffmans. Meanwhile, Clark continues his campaign against Kennedy's appointment as CIA director.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "text": "Rapp discovers that Anna Rielly has been kidnapped. Cameron intends to use her as bait to lure Rapp into a trap. Rapp contacts Kennedy and requests assistance. Coleman joins him, and the two begin searching for Anna. The Hoffmans also become targets after Cameron decides they have outlived their usefulness.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "text": "The Hoffmans are killed by Cameron's men. Rapp and Coleman continue searching for Anna and locate the house where she is being held. They discover that several armed men are guarding her. Rapp prepares to enter the residence and rescue her before Cameron can carry out his plan.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "text": "Rapp and Coleman rescue Anna after killing Cameron's men. Anna is reunited with Rapp, and the two discuss what happened. Cameron learns that his operation has failed and prepares to leave the country. Rapp contacts him and demands the name of the person who hired him.",
+            "through": {
+              "chapter": 31
+            }
+          },
+          {
+            "text": "Cameron refuses to identify his employer. Rapp searches for him but arrives too late. Donatella Rahn, an Italian assassin hired by Clark, kills Cameron. The connection between Clark and the German attack becomes clearer. Meanwhile, President Hayes learns that members of his own party have worked against Kennedy.",
+            "through": {
+              "chapter": 37
+            }
+          },
+          {
+            "text": "President Hayes questions Congressman Albert Rudin and Secretary of State Charles Middleton about their campaign against Kennedy. Both men attempt to distance themselves from the German incident. Hayes makes it clear that their conduct has damaged his administration. Rapp continues examining the evidence against Cameron's employer.",
+            "through": {
+              "chapter": 45
+            }
+          },
+          {
+            "text": "Hayes confronts the officials responsible for the attempted attack on Rapp and the CIA. Middleton loses his position, while Rudin suffers a political defeat. Clark avoids direct punishment and begins changing his public position on Kennedy's appointment. Rapp receives an offer to continue serving the CIA.",
+            "through": {
+              "chapter": 50
+            }
+          },
+          {
+            "text": "President Hayes asks Rapp to remain with the CIA and take a more recognized counterterrorism position. Rapp considers his future with Anna and his responsibilities to Kennedy. Clark continues working behind the scenes, having escaped direct exposure for his actions. The German assignment ends with Rapp alive and his loyalty to the CIA tested.",
+            "through": {
+              "chapter": 57
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "the-third-option"
+      }
+    },
     "the-third-policeman": {
       "characters": {
         "characters": [
