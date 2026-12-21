@@ -3518,7 +3518,6 @@
     },
     "the-third-option": {
       "recaps": {
-        "ending": "Mitch Rapp survives the German assignment and learns that Jane and Tom Hoffman attempted to kill him under orders from Senator Hank Clark. Clark had arranged the attack to damage President Hayes and prevent Irene Kennedy from becoming CIA director. Rapp joins Scott Coleman to rescue Anna Rielly from Peter Cameron's men. Cameron dies before Rapp can question him, and Italian assassin Donatella Rahn is revealed as his killer. President Hayes confronts the politicians behind the scheme and asks Rapp to remain with the CIA.",
         "in_short": "Mitch Rapp is sent to Germany to kill an arms dealer supplying Saddam Hussein. After completing the assignment, his CIA companions shoot him and leave him for dead. Rapp returns to America and discovers a plan involving corrupt politicians, assassins and an attempt to destroy Irene Kennedy's career. When Anna is kidnapped, he must rescue her and identify those responsible.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
@@ -3577,7 +3576,7 @@
             }
           },
           {
-            "text": "President Hayes asks Rapp to remain with the CIA and take a more recognized counterterrorism position. Rapp considers his future with Anna and his responsibilities to Kennedy. Clark continues working behind the scenes, having escaped direct exposure for his actions. The German assignment ends with Rapp alive and his loyalty to the CIA tested.",
+            "text": "President Hayes asks Rapp to remain with the CIA and take a more recognized counterterrorism position. Clark continues working behind the scenes, having escaped direct exposure for his actions. The German assignment ends with Rapp alive.",
             "through": {
               "chapter": 57
             }
