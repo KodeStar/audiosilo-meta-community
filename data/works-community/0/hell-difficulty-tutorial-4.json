@@ -1712,6 +1712,226 @@
       }
     },
     "hellbent": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Orphan X",
+              "Nowhere Man"
+            ],
+            "description": "Evan Smoak lives at the Castle Heights penthouse under a cover as an industrial cleaning supplies importer. A former top asset of the Orphan Program, he now works as a pro bono fixer known as the Nowhere Man. After his former handler Jack Johns is killed, Evan begins a personal mission against Charles Van Sciver and the reactivated program.",
+            "id": "evan-smoak",
+            "name": "Evan Smoak",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Charles Van Sciver leads the reactivated Orphan Program and is hunting former Orphans including Evan Smoak. He operates a network of operatives to eliminate his targets and believes Evan knows too much to live.",
+            "id": "charles-van-sciver",
+            "name": "Charles Van Sciver",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Jack Johns was Evan Smoak's former handler and trainer in the Orphan Program. Believed dead, he contacts Evan by phone before the connection is cut. Evan learns Jack has been killed, setting him on a path of revenge against Charles Van Sciver.",
+            "id": "jack-johns",
+            "name": "Jack Johns",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Mia Hall is Evan Smoak's neighbor in apartment 12B at Castle Heights. She is a district attorney and single mother to her son Peter. Evan shares a quiet but complicated connection with her, though he keeps his true life concealed.",
+            "id": "mia-hall",
+            "name": "Mia Hall",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Peter Hall is Mia Hall's nine-year-old son. He lives with his mother at Castle Heights and shares a friendly rapport with Evan Smoak.",
+            "id": "peter-hall",
+            "name": "Peter Hall",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jordan Thornhill is an associate of Charles Van Sciver. He accompanies Van Sciver into the Amazon to recover a submerged corpse containing Orphan Program data and assists in operations against former Orphans.",
+            "id": "jordan-thornhill",
+            "name": "Jordan Thornhill",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jim Harville, also Orphan J, is a former Orphan Program asset killed by an assassin working for Charles Van Sciver while fleeing through flooded streets in Venice.",
+            "id": "jim-harville",
+            "name": "Jim Harville",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lorilee Smithson is a resident of apartment 3F at Castle Heights. Recently divorced, she bears visible bruises on her arm that Evan notices, suggesting she is in an abusive relationship.",
+            "id": "lorilee-smithson",
+            "name": "Lorilee Smithson",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Tommy Stojack is a nine-fingered armorer who supplies weapons to Evan Smoak. Operating off the Vegas Strip, he fabricates a concealed 1911 pistol for Evan's personal mission.",
+            "id": "tommy-stojack",
+            "name": "Tommy Stojack",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Joey is a teenage girl trained by the Orphan Program who is hostile toward Evan Smoak. Evan retrieves her from an apartment complex in Hillsboro, Oregon after Van Sciver's men raid the building.",
+            "id": "joey",
+            "name": "Joey",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "M is Joey's late mother, who sent yearly birthday cards with pressed irises. The cards are Joey's only remaining link to her past and her childhood before the Orphan Program.",
+            "id": "m",
+            "name": "M",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Mystery Man recruited Joey at age fourteen from a group home and took her to a marine base obstacle course.",
+            "id": "mystery-man",
+            "name": "Mystery Man",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Benito Orellana is an undocumented worker from El Salvador working three jobs. His wife died of lung cancer and his son Xavier dropped out of college. Evan investigates him as a prospective Nowhere Man client in the Vault.",
+            "id": "benito-orellana",
+            "name": "Benito Orellana",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Orphan V"
+            ],
+            "description": "Candy McClure, also known as Orphan V, is a female operative working for Charles Van Sciver. She abducts Tim Draker from a recovery center and confirms the package is in hand.",
+            "id": "candy-mcclure",
+            "name": "Candy McClure",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Orphan L"
+            ],
+            "description": "Tim Draker, also Orphan L, is a former Orphan who broke with Van Sciver and hid in treatment facilities. Jack Johns taught him how to fake addiction treatment. Van Sciver kidnaps him for interrogation about David Smith.",
+            "id": "tim-draker",
+            "name": "Tim Draker",
+            "reveal": {
+              "chapter": 35
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Orphan C is a homeless former Orphan with traumatic brain injury and PTSD, found beneath a Birmingham freeway overpass. Van Sciver and Jordan Thornhill interrogate him about Jack Johns and Orphan X before Thornhill executes him.",
+            "id": "orphan-c",
+            "name": "Orphan C",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Xavier Orellana is Benito's son who has become involved with MS-13. Evan spots him at the gang's church headquarters in Los Angeles, where he helps collect money while watching the gang's violence with discomfort.",
+            "id": "xavier-orellana",
+            "name": "Xavier Orellana",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Freeway is a high-ranking MS-13 member with black tattooed eyes and a crucifix tattoo down his nose. He leads the gang's church headquarters and slashes a woman's face with a straight razor while Xavier watches.",
+            "id": "freeway",
+            "name": "Freeway",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "David Smith is a thirteen-year-old boy once handled by Tim Draker and hidden by Jack Johns at McClair Children's Mental Health Center. Van Sciver believes David Smith can be used as bait to draw Evan Smoak out of hiding.",
+            "id": "david-smith",
+            "name": "David Smith",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Melinda Truong is a forger who restores vintage movie posters by day and produces false identities by night. Evan commissions her to create complete forged papers for Joey, giving her a new identity as an eighteen-year-old.",
+            "id": "melinda-truong",
+            "name": "Melinda Truong",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jonathan Bennett is the President of the United States. He personally calls Van Sciver from the Oval Office and orders the elimination of Orphan X, describing Evan as connective tissue who could implicate higher powers.",
+            "id": "jonathan-bennett",
+            "name": "Jonathan Bennett",
+            "reveal": {
+              "chapter": 61
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Nemma is Joey's former foster mother, now seriously ill with diabetes and infection. She previously groomed foster girls for exploitation and lost her foster-care license. Joey confronts her but chooses not to harm her.",
+            "id": "nemma",
+            "name": "Nemma",
+            "reveal": {
+              "chapter": 67
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B078X15P2P",
+            "type": "community"
+          }
+        ],
+        "work": "hellbent"
+      },
       "recaps": {
         "ending": "Evan Smoak survives at Castle Heights, alone and toasting Jack Johns. Charles Van Sciver is dead, killed in a UCLA ICU. Joey Morales is safe in Switzerland as Ms. Vera, funded by Evan, but they can never see each other again. David Smith was rescued, made public through social media for protection, and left behind angry and refusing help. Xavier Orellana has left MS-13 and will pass the Nowhere number to someone desperate. Benito Orellana's debts are settled. Mia Hall's relationship with Evan is over; she must protect Peter at all costs, and Peter is unharmed. Candy McClure has turned against Van Sciver and her whereabouts are unknown. Jordan Thornhill's fate is unresolved. Freeway is wounded and alive. Lorilee Smithson's abusive boyfriend had his nose broken by Evan but her situation remains open. The central open thread is President Jonathan Bennett, revealed as Dark Road, who greenlit Evan's 1997 mission and ordered Orphan X's elimination; Evan tells Bennett he is greenlighting his death.",
         "in_short": "Evan Smoak, a former Orphan Program asset who now works as the pro bono fixer known as the Nowhere Man, learns his old handler Jack Johns is dead at the hands of Charles Van Sciver, who is hunting every former Orphan. Evan retrieves a teenage trainee named Joey, the package Jack left behind, and they hunt Van Sciver together. Along the way Evan takes on a Nowhere Man case to keep Benito Orellana's son Xavier out of MS-13, and races to rescue David Smith, a thirteen-year-old boy Van Sciver is using as bait. The President, Jonathan Bennett, is revealed as the hidden force behind the hunt, and Van Sciver is killed. Joey escapes to a new life in Switzerland under a forged identity, Evan's relationship with Mia Hall ends, and Evan declares war on President Bennett.",
