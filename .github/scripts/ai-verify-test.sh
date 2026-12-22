@@ -584,6 +584,12 @@ want_verdict na-string '.needs_author == ["a-work ending: never states the outco
 # note passing on a concern the model gave.
 verdicts na-object "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":{"a-work ending":"never states the outcome"},"existing":["a-work description: no ref"]}'
 want_verdict na-object '.verdict == "flag" and .needs_author == ["{\"a-work ending\":\"never states the outcome\"}"]'
+# A blank or null entry is no concern: it does not turn the model's pass into a
+# flag with an empty quote the steward finds nothing in.
+verdicts na-blank "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":["", " ", null]}'
+want_verdict na-blank '.verdict == "pass" and .needs_author == []'
+verdicts na-blank-string "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":""}'
+want_verdict na-blank-string '.verdict == "pass" and .needs_author == []'
 
 # Across chunks: one chunk's needs_author flags the run though the other
 # passed, and the lists gather in chunk order.
