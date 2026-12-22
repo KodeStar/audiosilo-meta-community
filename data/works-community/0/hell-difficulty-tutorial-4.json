@@ -1818,7 +1818,7 @@
             "role": "minor"
           },
           {
-            "description": "The Mystery Man recruited Joey at age fourteen from a group home and took her to a marine base obstacle course. His identity is never established.",
+            "description": "The Mystery Man recruited Joey at age fourteen from a group home and took her to a marine base obstacle course.",
             "id": "mystery-man",
             "name": "Mystery Man",
             "reveal": {
@@ -1921,19 +1921,6 @@
               "chapter": 67
             },
             "role": "minor"
-          },
-          {
-            "aliases": [
-              "Josephine",
-              "Ms. Vera"
-            ],
-            "description": "Joey Morales is a teenage Orphan trainee who became Evan Smoak's companion. Also known as Josephine and Ms. Vera, she now lives under a forged identity at an international school by Lake Lugano in Switzerland, funded by Evan, though they can never see each other again.",
-            "id": "joey-morales",
-            "name": "Joey Morales",
-            "reveal": {
-              "chapter": 77
-            },
-            "role": "supporting"
           }
         ],
         "license": "CC-BY-SA-4.0",
