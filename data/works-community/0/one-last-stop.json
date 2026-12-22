@@ -2503,22 +2503,13 @@
             "role": "minor"
           },
           {
-            "description": "A gambler in her late thirties who owes two point one million dollars from a Vegas gambling circuit. Her father Sam White is held hostage as leverage while she works to pay her marker.",
+            "description": "A gambler in her late thirties who owes two point one million dollars from a Vegas gambling circuit.",
             "id": "katrin-white",
             "name": "Katrin White",
             "reveal": {
               "chapter": 10
             },
             "role": "supporting"
-          },
-          {
-            "description": "Katrin White's father, a construction manager held captive by the Vegas gambling operation as leverage against his daughter.",
-            "id": "sam-white",
-            "name": "Sam White",
-            "reveal": {
-              "chapter": 10
-            },
-            "role": "minor"
           },
           {
             "description": "A middle-manager type who is lethal when action starts. He calls Candy McClure about a job that went sideways and reports a man down.",
@@ -2578,18 +2569,6 @@
             "role": "minor"
           },
           {
-            "aliases": [
-              "Katrin White"
-            ],
-            "description": "The true name of the woman first known as Katrin White, a Caesars high roller whose gambling marker was purchased to draw Evan in. She is the mother of Samantha White and was forced by Slatcher's crew to betray Evan.",
-            "id": "danika-white",
-            "name": "Danika White",
-            "reveal": {
-              "chapter": 52
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Danika White's twenty-year-old daughter and a UCLA student who is used as leverage to force her mother's cooperation.",
             "id": "samantha-white",
             "name": "Samantha White",
@@ -2597,18 +2576,6 @@
               "chapter": 52
             },
             "role": "minor"
-          },
-          {
-            "aliases": [
-              "Charles Van Sciver"
-            ],
-            "description": "The unseen handler contacted by Danny Slatcher through a contact-lens display, later revealed as Charles Van Sciver, a government-sanctioned leader of the continuing Orphan Program who kills rogue Orphans.",
-            "id": "top-dog",
-            "name": "Top Dog",
-            "reveal": {
-              "chapter": 56
-            },
-            "role": "antagonist"
           }
         ],
         "license": "CC-BY-SA-4.0",
