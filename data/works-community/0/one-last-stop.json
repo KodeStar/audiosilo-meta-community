@@ -2379,6 +2379,247 @@
       }
     },
     "orphan-x": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Orphan X",
+              "the Nowhere Man"
+            ],
+            "description": "A mid-thirties man of unremarkable appearance who lives in penthouse 21A at Castle Heights and runs a hidden Vault armory. Between missions and wounded, he awaits a call on his RoamZone phone while hiding his skills behind a bland neighbor persona.",
+            "id": "evan-smoak",
+            "name": "Evan Smoak",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A single mother who lives in apartment 12B with her son Peter. She works as a district attorney and brings her son into the elevator where she meets her neighbor Evan.",
+            "id": "mia-hall",
+            "name": "Mia Hall",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Mia Hall's eight-year-old son who helps Evan retrieve a dropped suppressor from the lobby floor during an HOA gathering.",
+            "id": "peter-hall",
+            "name": "Peter Hall",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Castle Heights resident of apartment 6G who is imperious and loud, pressing Evan to attend HOA meetings.",
+            "id": "ida-rosenbaum",
+            "name": "Ida Rosenbaum",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The HOA president and condo building manager who pushes a morning-beverage measure and is supercilious with neighbors.",
+            "id": "hugh-walters",
+            "name": "Hugh Walters",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A resident of apartment 8E with hair plugs who talks incessantly about mixed martial arts.",
+            "id": "johnny-middleton",
+            "name": "Johnny Middleton",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Evan's mentor and handler in the Orphan Program, the only person who knows Evan's identity. He teaches sayings such as Ball bearings within ball bearings and the Cherokee legend of the two wolves.",
+            "id": "jack-johns",
+            "name": "Jack Johns",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A low-level accountant who lives in apartment 19H across the street from Evan. His Wi-Fi access point carries Evan's RoamZone calls.",
+            "id": "joey-delarosa",
+            "name": "Joey Delarosa",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A seventeen-year-old Salvadoran girl coerced by a man who controls Boyle Heights. She bears a brand on her inner forearm and protects her younger sister Carmen, who contacts Evan through the Nowhere number.",
+            "id": "morena-aguilar",
+            "name": "Morena Aguilar",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Morena Aguilar's eleven-year-old sister who is still in school and targeted by the man who coerces Morena.",
+            "id": "carmen-aguilar",
+            "name": "Carmen Aguilar",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A man with a graying beard and a broken arm in a sling who is held captive with his daughter by a meth gang in Chatsworth and gives Morena the Nowhere number.",
+            "id": "clarence-john-baptiste",
+            "name": "Clarence John-Baptiste",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A man who coerces Morena Aguilar and targets her younger sister Carmen.",
+            "id": "william-chambers",
+            "name": "William S. Chambers",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A nine-fingered armorer in Las Vegas who builds Evan's sterilized weapons from virgin-stock frames that have no serial numbers.",
+            "id": "tommy-stojack",
+            "name": "Tommy Stojack",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A gambler in her late thirties who owes two point one million dollars from a Vegas gambling circuit. Her father Sam White is held hostage as leverage while she works to pay her marker.",
+            "id": "katrin-white",
+            "name": "Katrin White",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Katrin White's father, a construction manager held captive by the Vegas gambling operation as leverage against his daughter.",
+            "id": "sam-white",
+            "name": "Sam White",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A middle-manager type who is lethal when action starts. He calls Candy McClure about a job that went sideways and reports a man down.",
+            "id": "danny-slatcher",
+            "name": "Danny Slatcher",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A cleaner and disposer who grew up in Charlotte under a different name. She binds Assemblyman Dan Reynolds at a B&B near Lake Arrowhead with a rubber sheet, ball gag, blender, hacksaw, hand ax, and jugs of hydrofluoric acid.",
+            "id": "candy-mcclure",
+            "name": "Candy McClure",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Orphan Y"
+            ],
+            "description": "A fellow Orphan with ginger hair and a ruddy complexion who meets Evan at the Ice Bar in Oslo after seventeen years.",
+            "id": "charles-van-sciver",
+            "name": "Charles Van Sciver",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An operator of the CraftFirst Poster Restoration front who wears orange sneakers with a paintbrush behind her ear. She verifies Katrin's passport is genuine.",
+            "id": "melinda-truong",
+            "name": "Melinda Truong",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A caller referred by Morena Aguilar who says his daughter Isa is at risk and asks Evan for help. He claims illegal status and arranges to meet Evan at an address in Elysium Park.",
+            "id": "memo-vasquez",
+            "name": "Memo Vasquez",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Memo Vasquez's daughter, described as being at risk from drug men who threaten to sell her organs.",
+            "id": "isa",
+            "name": "Isa",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Katrin White"
+            ],
+            "description": "The true name of the woman first known as Katrin White, a Caesars high roller whose gambling marker was purchased to draw Evan in. She is the mother of Samantha White and was forced by Slatcher's crew to betray Evan.",
+            "id": "danika-white",
+            "name": "Danika White",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Danika White's twenty-year-old daughter and a UCLA student who is used as leverage to force her mother's cooperation.",
+            "id": "samantha-white",
+            "name": "Samantha White",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Charles Van Sciver"
+            ],
+            "description": "The unseen handler contacted by Danny Slatcher through a contact-lens display, later revealed as Charles Van Sciver, a government-sanctioned leader of the continuing Orphan Program who kills rogue Orphans.",
+            "id": "top-dog",
+            "name": "Top Dog",
+            "reveal": {
+              "chapter": 56
+            },
+            "role": "antagonist"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0198MEIOO",
+            "type": "community"
+          }
+        ],
+        "work": "orphan-x"
+      },
       "recaps": {
         "in_short": "Evan Smoak, a former Orphan Program operative living as a pro bono freelancer in Los Angeles, takes on two cases that collide. He frees Morena Aguilar and her sister Carmen from LAPD detective William S. Chambers, then accepts Katrin White as a client, only to learn her father Sam has been executed by her captors. Katrin is abducted by Danny Slatcher, a former Orphan working for an unseen handler. Evan kills Slatcher but loses Katrin, who is revealed as Danika White, a controlled asset with a daughter, Samantha. Charles Van Sciver, head of the continuing Orphan Program, remains at large. Evan survives, Castle Heights is burned, and on New Year's Eve Slatcher's stolen gear shows a live connection to an unknown contact.",
         "license": "CC-BY-SA-4.0",
