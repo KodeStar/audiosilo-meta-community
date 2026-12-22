@@ -2247,7 +2247,6 @@
     },
     "the-last-man": {
       "recaps": {
-        "in_short": "When CIA officer Joe Rickman vanishes in Afghanistan, Rapp is sent to find him. The search exposes a betrayal inside the Agency, while an FBI agent and hostile forces complicate Rapp's efforts to learn what happened.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
@@ -2293,21 +2292,15 @@
             }
           },
           {
-            "text": "Rapp gets closer to Rickman and the truth behind the staged kidnapping. The former CIA officer's betrayal places Rapp in a painful position: he must act against a man he once trusted. The Agency also has to consider how much Rickman may have exposed.",
+            "text": "The former CIA officer's betrayal places Rapp in a painful position: he must act against a man he once trusted.",
             "through": {
               "chapter": 39
             }
           },
           {
-            "text": "Rapp confronts Rickman and confirms that the disappearance was part of his betrayal. Rickman has worked with Pakistan's intelligence service and has put American assets at risk. Rapp kills him, but the threat does not end with his death.",
+            "text": "Rapp confronts Rickman and confirms that the disappearance was part of his betrayal. Rickman has worked with Pakistan's intelligence service and has put American assets at risk. Rapp kills him.",
             "through": {
               "chapter": 46
-            }
-          },
-          {
-            "text": "The Rickman affair leaves the CIA facing questions about what he stole and whom he may have compromised. In the closing scene, Rapp interrupts Senator Carl Ferris during a private meeting with Darren Sickle and Joel Wilson.",
-            "through": {
-              "chapter": 50
             }
           }
         ],
