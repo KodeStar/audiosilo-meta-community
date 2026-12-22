@@ -517,6 +517,14 @@ FLAG_LEAD="The steward (audiosilo-meta-sync) does not merge a pull request while
 # "Needs an author". It does not end in a colon, so a steward reading the flag
 # by its prose lines (FLAG_LEAD says why) takes it as the finding.
 NEEDS_AUTHOR_NOTE="None of these concerns can be fixed by cutting text; each needs an author to add what is missing (see Needs an author below)."
+# quote_section <key> <heading> prints the verdict's <key> list under "####
+# <heading>", one `> ` line per entry, or nothing when the list is empty. A
+# quote, never list items: the steward reads a flag's findings from the
+# comment's list items, and these sections are not findings.
+quote_section() {
+  printf '%s' "$VERDICT_JSON" | jq -r --arg key "$1" --arg heading "$2" '
+    .[$key] | select(length > 0) | "", "#### " + $heading, "", (.[] | "> " + gsub("[\r\n]+"; " "))'
+}
 
 {
   if [ "$VERDICT" = "pass" ]; then
@@ -538,17 +546,8 @@ NEEDS_AUTHOR_NOTE="None of these concerns can be fixed by cutting text; each nee
   fi
   # Concerns only an author can answer by ADDING text (an ending never stated).
   # The heading is a CONTRACT with audiosilo-meta-sync's steward, which parks
-  # a pull request whose newest verdict on its head has this section for a
-  # person at once rather than send it to its delete-only resolver (CLAUDE.md,
-  # "The AI review"). Rendered as a quote, never as list items, so the
-  # steward's reading of the findings list is unchanged; a verdict with no
-  # entry renders as it did before the list existed.
-  if [ "$(printf '%s' "$VERDICT_JSON" | jq '.needs_author | length')" -gt 0 ]; then
-    echo
-    echo "#### Needs an author"
-    echo
-    printf '%s' "$VERDICT_JSON" | jq -r '.needs_author[] | "> " + gsub("[\r\n]+"; " ")'
-  fi
+  # the pull request on it (CLAUDE.md, "The AI review").
+  quote_section needs_author "Needs an author"
   # Only a run on the fallback says which subscription answered: a verdict on
   # the primary reads exactly as it did before there was a fallback.
   if [ -n "$FALLBACK_NOTE" ]; then
@@ -556,15 +555,8 @@ NEEDS_AUTHOR_NOTE="None of these concerns can be fixed by cutting text; each nee
     echo "$FALLBACK_NOTE"
   fi
   # Problems in data this pull request does not change: reported so a
-  # maintainer can fix them on main, but NOT part of the verdict. Rendered as a
-  # quote, never as list items - the steward reads a flag's findings from the
-  # comment's list items, and these are not this pull request's to fix.
-  if [ "$(printf '%s' "$VERDICT_JSON" | jq '.existing | length')" -gt 0 ]; then
-    echo
-    echo "#### Already on main (not changed by this pull request; not part of the verdict)"
-    echo
-    printf '%s' "$VERDICT_JSON" | jq -r '.existing[] | "> " + gsub("[\r\n]+"; " ")'
-  fi
+  # maintainer can fix them on main, but NOT part of the verdict.
+  quote_section existing "Already on main (not changed by this pull request; not part of the verdict)"
 } > "$COMMENT_OUT"
 
 echo "ai-verify: verdict=$VERDICT"

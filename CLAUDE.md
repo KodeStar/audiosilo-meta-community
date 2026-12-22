@@ -190,8 +190,8 @@ bullet list and quotes `needs_author` (as `>` lines, each `<work-slug>
 <member>: ...`) under `#### Needs an author`, before any `#### Already on main`;
 a flag with only `needs_author` entries has a one-line note where the list would
 be, never an empty list, and a verdict with none renders byte for byte as
-before. That heading is a CONTRACT: the steward parks a pull request whose
-newest verdict on its head has the section for a person at once, with no
+before. The steward parks a pull request whose newest verdict on its head
+has the section for a person at once, with no
 delete-only resolver run (on #685 five such runs deleted a stated ending, the
 `in_short` and two recaps to dodge a missing-outcome finding).
 
