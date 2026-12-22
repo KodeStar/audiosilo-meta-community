@@ -9,10 +9,13 @@
 #                   member that changed).
 #                   Entries are keyed by work slug ACROSS the changed packs, so
 #                   an entry a pack split merely moved does not appear at all.
-#   <verdict-out>   receives a strict JSON verdict {verdict,findings,existing}
-#                   (or a {verdict:"skip"} object when verification could not
-#                   run); 'existing' notes problems in members the pull request
-#                   does not change and never decides the verdict.
+#   <verdict-out>   receives a strict JSON verdict
+#                   {verdict,findings,needs_author,existing} (or a
+#                   {verdict:"skip"} object when verification could not run);
+#                   'needs_author' holds the concerns only an author can answer,
+#                   by ADDING text (an ending never stated), and flags like a
+#                   finding; 'existing' notes problems in members the pull
+#                   request does not change and never decides the verdict.
 #   <comment-out>   receives a markdown summary to post on the PR.
 #
 # THIS IS CORE'S ai-verify.sh WITH A DIFFERENT PROMPT. The transport (the Messages
@@ -23,8 +26,9 @@
 # .github/scripts/ai-verify.sh, because the verdict comment and labels are a
 # contract with audiosilo-meta-sync's steward (CLAUDE.md, "The AI review").
 # Keep the two scripts' shared halves in step. The exceptions are the
-# community's own: the verdict's 'existing' list, its aggregation across chunks
-# and its "Already on main" section of the comment (core has none of them), and
+# community's own: the verdict's 'needs_author' and 'existing' lists, their
+# aggregation across chunks and their "Needs an author" and "Already on main"
+# sections of the comment (core has none of them), and
 # a pass note and flag lead that are always core's bot-origin ones (PASS_NOTE and
 # FLAG_LEAD below say why).
 #
@@ -77,7 +81,7 @@ MAX_INPUT_BYTES=200000 # cap the context sent to the model
 # FALLBACK_NOTE, set on the CLI path when the run is on the fallback
 # subscription (see the header), is a paragraph of its own in the comment, a
 # skip's and a verdict's alike: it ends a skip, and on a verdict it follows the
-# findings, before any "Already on main" section.
+# findings and any "Needs an author" section, before any "Already on main" one.
 FALLBACK_NOTE=""
 # redact prints its argument with every credential's text replaced. A skip's
 # reason can quote a transport's own error text (the CLI's stderr, an API error
@@ -175,7 +179,7 @@ YOU HAVE NOT READ THESE BOOKS, and many are too recent for you to know at all. Y
 
 Check the change for:
 - Spoiler placement, judged from the text alone: a character card whose description states something that reads as a later-book turn (a death, a betrayal, a secret identity, a late change of side) while its reveal is early, with no sign it is known at that point; a recap that narrates events it itself places after its own 'through' chapter (for example a recap through chapter 5 describing 'the finale' or 'the last chapter'); a 'role' of antagonist on a character the text says is only revealed as one later; ANY spoiler in 'description', which must describe only the premise and setup.
-- The final chaptered recap and the 'ending' must state the ending plainly: a teasing line ('reveals just enough to...', 'you will have to listen to find out') is a finding.
+- The final chaptered recap and the 'ending' must state the ending plainly: a teasing line ('reveals just enough to...', 'you will have to listen to find out') is a concern. It is a finding when the outcome is stated as well and cutting the tease leaves it standing; when the outcome is stated nowhere, it goes under 'needs_author' (below).
 - Voice: a neutral reference-guide register. Marketing or sales language ('gripping', 'unputdownable', 'a must-listen', 'you will love'), second-person pitch, jokes, editorializing, value judgements about the book or its characters, or profanity in the narration are findings.
 - Own words: text that reads as a retailer or publisher blurb, jacket copy, an award or review quote, or a passage lifted from the book (long verbatim-sounding dialogue, typographic quotation of the book's prose) is a finding. Plain factual narration in the reviewer's own phrasing is what is wanted.
 - Retelling: a recap that is a scene-by-scene reconstruction rather than a summary, or a 'description' that has turned into a plot summary.
@@ -183,11 +187,13 @@ Check the change for:
 - Consistency inside the entry: a character's card contradicting a recap about the same event, two recaps contradicting each other, a character with the same name listed twice. Read every text AT ITS OWN POSITION first: a card describes a character as a reader at its 'reveal' chapter knows them, and a recap covers events through its own 'through' chapter, so a later recap telling what happened after a card's reveal (help that could not come arrives after all, an ally turns) is the spoiler model working, not a contradiction. It is a contradiction only when the two disagree about the same moment.
 - A REMOVED entry is a finding only if nothing in the pull request explains it (a removal that appears together with the same content under another key is a re-key, not a loss).
 
+WHAT ONLY AN AUTHOR CAN FIX. A concern about the change that can only be answered by ADDING text goes under 'needs_author', never under 'findings'. For example: an 'ending' or 'in_short' that never says how the book comes out; the final chaptered recap breaking off before the outcome while no 'in_short' or 'ending' in the entry states it; a whole-book summary that hints at or teases the outcome without ever stating it. Cutting cannot fix these: deleting the ending, the 'in_short', a recap or a whole member to be rid of the concern would lose good text and leave the outcome still missing. What cutting or rewording the text that is there CAN fix stays under 'findings': a teaser sentence beside an outcome that is stated, a spoiler, marketing language, verbatim or blurb text, a contradiction, a retelling. Put each concern in exactly one list.
+
 Do NOT report schema, licence, a member's 'work' backref, length caps or formatting: CI enforces those. Do NOT ask for more context; there is no second turn.
 
 Respond with ONLY a JSON object, no prose, of the form:
-{\"verdict\": \"pass\" | \"flag\", \"findings\": [\"short finding\", ...], \"existing\": [\"short note\", ...]}
-Use \"pass\" with an empty findings array when nothing in the change is concerning. Use \"flag\" with one concise finding per concern about the change. Begin every finding and every existing note with the work slug and then the member it is about ('<work-slug> <member>: ...', then the character id or recap 'through' chapter). 'existing' lists problems wholly inside unchanged members; it may be empty or omitted, and it never decides the verdict."
+{\"verdict\": \"pass\" | \"flag\", \"findings\": [\"short finding\", ...], \"needs_author\": [\"what an author must add\", ...], \"existing\": [\"short note\", ...]}
+Use \"pass\" with empty findings and needs_author arrays when nothing in the change is concerning. Use \"flag\" with one concise entry per concern about the change, in 'findings' or 'needs_author'. Begin every finding, every needs_author entry and every existing note with the work slug and then the member it is about ('<work-slug> <member>: ...', then the character id or recap 'through' chapter). 'needs_author' may be empty or omitted. 'existing' lists problems wholly inside unchanged members; it may be empty or omitted, and it never decides the verdict."
 
 # run_cli <slot> runs the CLI once on that slot's subscription token, setting
 # CLI_OUT, CLI_STATUS and CLI_ERR_FILE. The token reaches the CLI as its
@@ -450,7 +456,7 @@ judge() {
   fi
 }
 
-ACC='{"flag":false,"findings":[],"existing":[]}'
+ACC='{"flag":false,"findings":[],"needs_author":[],"existing":[]}'
 # The chunks are judged one after another, each a model call of several minutes,
 # so a large pull request's review takes about chunks x minutes: the log names
 # each one's time, which is what ai-verify.yml's timeout-minutes is sized from.
@@ -466,21 +472,26 @@ $(cat "$chunk")"
   echo "ai-verify: chunk ${CHUNK_N}/${CHUNKS} judged (${VERDICT}) in $((SECONDS - CHUNK_START))s" >&2
   # One chunk's verdict folded into the run's. A flag stands unless every
   # concern the model gave is under 'existing' (data this pull request does not
-  # change): a flag with no finding but an existing note passes. A flag with
-  # neither - its concern put under some other key, or nowhere - still flags,
-  # because the steward merges on `ai-verified` and a label must never assert a
-  # pass the model did not give. A finding that is not a string is kept as JSON
-  # text, and a bare string as a list of one, so no shape of reply empties the
-  # verdict.
+  # change): a flag with no finding and no needs_author entry but an existing
+  # note passes. A flag with none of them - its concern put under some other
+  # key, or nowhere - still flags, because the steward merges on `ai-verified`
+  # and a label must never assert a pass the model did not give. A needs_author
+  # entry flags whatever the verdict word says: only an author adding text can
+  # answer it, so the change cannot pass while it stands. A finding or
+  # needs_author entry that is not a string is kept as JSON text, and a bare
+  # string as a list of one, so no shape of reply empties the verdict.
   ACC="$(printf '%s' "$VERDICT_JSON" | jq -c --argjson acc "$ACC" --arg v "$VERDICT" '
-    (.findings | if type == "array" then map(if type == "string" then . else tojson end)
-      elif type == "string" then [.] else [] end) as $f
+    def concerns: if type == "array" then map(if type == "string" then . else tojson end)
+      elif type == "string" then [.] else [] end;
+    (.findings | concerns) as $f
+    | (.needs_author | concerns) as $n
     | [.existing[]? | strings] as $e
-    | {flag: ($acc.flag or ($v == "flag" and ($f != [] or $e == []))),
-       findings: ($acc.findings + $f), existing: ($acc.existing + $e)}')"
+    | {flag: ($acc.flag or $n != [] or ($v == "flag" and ($f != [] or $e == []))),
+       findings: ($acc.findings + $f), needs_author: ($acc.needs_author + $n),
+       existing: ($acc.existing + $e)}')"
 done
 VERDICT="$(printf '%s' "$ACC" | jq -r 'if .flag then "flag" else "pass" end')"
-VERDICT_JSON="$(printf '%s' "$ACC" | jq -c --arg v "$VERDICT" '{verdict: $v, findings, existing}')"
+VERDICT_JSON="$(printf '%s' "$ACC" | jq -c --arg v "$VERDICT" '{verdict: $v, findings, needs_author, existing}')"
 
 printf '%s\n' "$VERDICT_JSON" > "$VERDICT_OUT"
 
@@ -502,6 +513,10 @@ printf '%s\n' "$VERDICT_JSON" > "$VERDICT_OUT"
 # same finding on every such flag.
 PASS_NOTE="The steward (audiosilo-meta-sync) merges a data-only pull request on this verdict once its other checks pass; a pull request from a fork is a maintainer's to merge."
 FLAG_LEAD="The steward (audiosilo-meta-sync) does not merge a pull request while it is flagged: it answers the flag or leaves the pull request for a maintainer. Claude flagged the following:"
+# NEEDS_AUTHOR_NOTE stands in for the findings list when every concern is under
+# "Needs an author". It does not end in a colon, so a steward reading the flag
+# by its prose lines (FLAG_LEAD says why) takes it as the finding.
+NEEDS_AUTHOR_NOTE="None of these concerns can be fixed by cutting text; each needs an author to add what is missing (see Needs an author below)."
 
 {
   if [ "$VERDICT" = "pass" ]; then
@@ -513,7 +528,26 @@ FLAG_LEAD="The steward (audiosilo-meta-sync) does not merge a pull request while
     echo
     echo "$FLAG_LEAD"
     echo
-    printf '%s' "$VERDICT_JSON" | jq -r '.findings[]? | "- " + .'
+    # A flag whose every concern needs an author lists no findings: a line
+    # pointing at that section stands where the list would, never an empty list.
+    if [ "$(printf '%s' "$VERDICT_JSON" | jq '(.findings | length) == 0 and (.needs_author | length) > 0')" = true ]; then
+      echo "$NEEDS_AUTHOR_NOTE"
+    else
+      printf '%s' "$VERDICT_JSON" | jq -r '.findings[]? | "- " + .'
+    fi
+  fi
+  # Concerns only an author can answer by ADDING text (an ending never stated).
+  # The heading is a CONTRACT with audiosilo-meta-sync's steward, which parks
+  # a pull request whose newest verdict on its head has this section for a
+  # person at once rather than send it to its delete-only resolver (CLAUDE.md,
+  # "The AI review"). Rendered as a quote, never as list items, so the
+  # steward's reading of the findings list is unchanged; a verdict with no
+  # entry renders as it did before the list existed.
+  if [ "$(printf '%s' "$VERDICT_JSON" | jq '.needs_author | length')" -gt 0 ]; then
+    echo
+    echo "#### Needs an author"
+    echo
+    printf '%s' "$VERDICT_JSON" | jq -r '.needs_author[] | "> " + gsub("[\r\n]+"; " ")'
   fi
   # Only a run on the fallback says which subscription answered: a verdict on
   # the primary reads exactly as it did before there was a fallback.
