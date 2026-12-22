@@ -2378,6 +2378,92 @@
         "work": "orphan-train"
       }
     },
+    "orphan-x": {
+      "recaps": {
+        "ending": "Evan Smoak survives but is wounded, Castle Heights is burned and compromised, and Mia Hall has departed permanently with Peter Hall. Evan steps back from active client work while maintaining his gear and safe houses. Charles Van Sciver, revealed as Top Dog and head of the Orphan Program that kills high-risk Orphans, survives the loft camera explosion with unconfirmed fate and remains at large. Samantha White, Danika's daughter, is alive and financially secured for her final two years of UCLA tuition by her mother's education fund, though grieving. Danny Slatcher and Candy McClure are neutralized. Morena Aguilar's fate is unresolved. On New Year's Eve, Slatcher's stolen gear shows a live green-cursor connection, an unknown new contact that is either threat or ally.",
+        "in_short": "Evan Smoak, a former Orphan Program operative living as a pro bono freelancer in Los Angeles, takes on two cases that collide. He frees Morena Aguilar and her sister Carmen from LAPD detective William S. Chambers, then accepts Katrin White as a client, only to learn her father Sam has been executed by her captors. Katrin is abducted by Danny Slatcher, a former Orphan working for an unseen handler. Evan kills Slatcher but loses Katrin, who is revealed as Danika White, a controlled asset with a daughter, Samantha. Charles Van Sciver, head of the continuing Orphan Program, kills Danika at Evan's loft and remains at large. Evan survives, Castle Heights is burned, and on New Year's Eve Slatcher's stolen gear shows a live connection to an unknown contact.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Evan Smoak lives in a fortified penthouse at Castle Heights, hiding his combat skills behind a bland neighbor persona while awaiting a call on his RoamZone phone. A new case arrives through Morena Aguilar, a seventeen-year-old coerced in Boyle Heights, whose younger sister Carmen is targeted by LAPD detective William S. Chambers. Evan confirms Chambers runs a coerced-girl racket and commits to intervening. He accepts the mission against a dirty cop, setting the hit for that night at ten.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Evan takes on a second client, Katrin White, a gambler whose father Sam is held by a Vegas gambling circuit as leverage for her two point one million dollar debt. A sniper attacks Katrin and Evan at a restaurant and Evan kills a suited shooter, playing defense for the first time professionally. Evan and Katrin escape together, and the professional enemy team remains at large with a sniper still unaccounted for.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Evan calls Sam White's captors on speaker and lets father and daughter speak. The captors no longer care about money, call Sam's death their advertising cost, and execute Sam over the phone while Katrin listens. Evan views Sam's death as his personal failure. The mission shifts from rescue to vengeance as Evan commits to holding those responsible accountable.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Grieving Sam's death, Evan rebuilds a third life in Los Angeles as a pro bono freelancer helping those who cannot help themselves. Peter Hall sends Evan a forgiveness note by balloon that breaches his ninth-floor window despite the threat against him. Evan marks yes and pops the balloon, committing to vengeance for Sam White while facing a professional assassination team that has already breached his perimeter.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Evan takes Katrin to a Downtown loft safe house five stories above Flower Street and covertly tags her with GPS microchips and a tracking patch because he does not trust her. He verifies her passport through Melinda Truong at a poster restoration front. Katrin's identity is confirmed as genuine, though Evan maintains surveillance on her. The microchips transmit location signals for several days, giving Evan a lead should she disappear.",
+            "through": {
+              "chapter": 25
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Katrin is abducted from the loft after Evan is lured away by a staged ruse involving Memo Vasquez and a supposedly endangered daughter. Danny Slatcher holds Katrin and uses Candy McClure and a field team to pressure Evan. Slatcher calls Evan through Joey Delarosa's apartment, where his team has detained Joey, and says he wants Evan, not Katrin. Evan's microchip signal will expire within a day or two as the sensors pass through Katrin's system, leaving him little time to find her.",
+            "through": {
+              "chapter": 37
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Katrin's GPS pings in Evan's pocket, giving him a lead to her location. Evan returns to Castle Heights, scrubs surveillance footage, and admits to Mia Hall that he surveilled her. Mia ends their connection, stating she and Peter cannot remain around Evan due to the danger. Castle Heights is no longer secure for Evan. He leaves to pursue Katrin actively, shifting from defense to offense.",
+            "through": {
+              "chapter": 44
+            }
+          },
+          {
+            "scope": "book",
+            "text": "An email from Tommy Stojack reveals Katrin's real name is Danika White, a Caesars high roller whose gambling debts were paid off. Evan learns she has a daughter, Samantha White, a UCLA student used as leverage to force her cooperation. Evan concludes Danika's persona was fabricated by Slatcher's crew, who traumatized her to gain his trust. The deception collapses, exposing Samantha as a new thread and shifting Evan's focus to protecting her.",
+            "through": {
+              "chapter": 52
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Evan speaks with Charles Van Sciver through the loft surveillance system. Van Sciver reveals he still works inside the government as head of the continuing Orphan Program, which assassinates high-risk Orphans. Jack Johns was killed trying to protect Evan, his death program-sanctioned rather than a defection. Evan was assigned to kill Van Sciver after Oslo but refused. Van Sciver intends to be the last Orphan standing. Evan detonates a charge in the camera, uncertain whether Van Sciver died.",
+            "through": {
+              "chapter": 57
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Danika White's body is found in Griffith Park behind the carousel. Samantha White is financially secured for her final two years of UCLA tuition by her mother's education fund in the Balearic Islands, though grieving and uncertain about her future. Evan survives but is wounded, Castle Heights is burned and compromised, and Mia Hall has departed permanently with Peter Hall. Charles Van Sciver remains at large with unconfirmed fate. On New Year's Eve, Slatcher's stolen gear shows a live green-cursor connection, an unknown new contact that is either threat or ally.",
+            "through": {
+              "chapter": 59
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0198MEIOO",
+            "type": "community"
+          }
+        ],
+        "work": "orphan-x"
+      }
+    },
     "orwell-collection": {
       "characters": {
         "characters": [
