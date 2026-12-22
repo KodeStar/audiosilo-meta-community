@@ -478,11 +478,12 @@ $(cat "$chunk")"
   # and a label must never assert a pass the model did not give. A needs_author
   # entry flags whatever the verdict word says: only an author adding text can
   # answer it, so the change cannot pass while it stands. A finding or
-  # needs_author entry that is not a string is kept as JSON text, and a bare
-  # string as a list of one, so no shape of reply empties the verdict.
+  # needs_author entry that is not a string is kept as JSON text, a bare string
+  # as a list of one and a whole object as its JSON text, so no shape of reply
+  # empties the verdict.
   ACC="$(printf '%s' "$VERDICT_JSON" | jq -c --argjson acc "$ACC" --arg v "$VERDICT" '
     def concerns: if type == "array" then map(if type == "string" then . else tojson end)
-      elif type == "string" then [.] else [] end;
+      elif type == "string" then [.] elif type == "object" and length > 0 then [tojson] else [] end;
     (.findings | concerns) as $f
     | (.needs_author | concerns) as $n
     | [.existing[]? | strings] as $e

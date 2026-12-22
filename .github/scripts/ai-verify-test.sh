@@ -580,6 +580,10 @@ verdicts na-shapes "$CONTEXT" '{"verdict":"flag","needs_author":[{"a-work":"endi
 want_verdict na-shapes '.verdict == "flag" and .needs_author == ["{\"a-work\":\"ending\"}"]'
 verdicts na-string "$CONTEXT" '{"verdict":"flag","needs_author":"a-work ending: never states the outcome"}'
 want_verdict na-string '.needs_author == ["a-work ending: never states the outcome"]'
+# A whole object is its JSON text too: dropped, it left a flag with an existing
+# note passing on a concern the model gave.
+verdicts na-object "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":{"a-work ending":"never states the outcome"},"existing":["a-work description: no ref"]}'
+want_verdict na-object '.verdict == "flag" and .needs_author == ["{\"a-work ending\":\"never states the outcome\"}"]'
 
 # Across chunks: one chunk's needs_author flags the run though the other
 # passed, and the lists gather in chunk order.
