@@ -4864,15 +4864,6 @@
       "characters": {
         "characters": [
           {
-            "description": "The Nowhere Man conducts six months of surveillance on President Bennett in Washington D.C., preparing to assassinate him. He holds Bennett responsible for ordering the deaths of Orphans, including his mentor Jack Johns. Living undercover as an industrial cleaning supplies importer, he is bound by the Commandments, chief among them never to let an innocent die.",
-            "id": "the-nowhere-man",
-            "name": "the Nowhere Man",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "protagonist"
-          },
-          {
             "aliases": [
               "Orphan X",
               "the Nowhere Man"
