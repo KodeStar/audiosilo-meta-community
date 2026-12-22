@@ -364,6 +364,130 @@
       }
     },
     "buy-a-bullet": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Orphan X",
+              "the Nowhere Man"
+            ],
+            "description": "A pro bono fixer who answers the Nowhere number for people with nowhere else to turn. Mid-thirties, fit, average-looking, about six feet tall. Operates a hidden Vault armory from his Castle Heights penthouse, unit 21A, under a cover persona as an importer of industrial cleaning supplies. Former top asset of the Orphan Program, trained by Jack Johns. Guided by the Tenth Commandment never to permit an innocent death. Has just completed the Anna Rezian mission by killing Hector Contrell.",
+            "id": "evan-smoak",
+            "name": "Evan Smoak",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Evan Smoak's former handler in the Orphan Program. Taught him the First Commandment: assume nothing. Deceased; Evan keeps his bloodstained shirt in a false drawer bottom as a memento.",
+            "id": "jack-johns",
+            "name": "Jack Johns",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A burly, bearded trafficker with an aggressive neck tattoo who runs a flesh empire from an unfinished McMansion in Chatsworth. Uses a teenage recruiter named Addison to groom underage girls at East L.A. middle schools through secret Facebook pages. Pressures Anna Rezian to upload more photos and threatens her family when she resists. Killed by Evan Smoak.",
+            "id": "hector-contrell",
+            "name": "Hector Contrell",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Seventeen-year-old recruiter for Hector Contrell's trafficking ring. Targets girls at East L.A. middle schools through secret Facebook pages, including Anna Rezian, whom he pressures to send more nude photos and whose family he threatens. He shares a rented garage with Carl, his older brother.",
+            "id": "addison",
+            "name": "Addison",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Fifteen-year-old client of Evan Smoak, coerced into sending nude photos for Hector Contrell's buyers. Sends one nude selfie, then resists; Addison threatens her family. Calls the Nowhere number after a classmate's father gives it to her. Evan rescues her and confirms she and her family are safe.",
+            "id": "anna-rezian",
+            "name": "Anna Rezian",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Head of the reactivated Orphan Program, now hunting and eliminating former Orphans including Evan Smoak. Operates from a windowless data-mining facility where most of its power is directed at locating Orphan X. Pale, avoids mirrors and windows, and denies himself pleasure and warmth. Believes Evan knows too much to live.",
+            "id": "charles-van-sciver",
+            "name": "Charles Van Sciver",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Los Angeles district attorney who shared an almost-relationship with Evan Smoak the previous year. Mother of nine-year-old Peter. Knows more about Evan than she should. Carries her sleeping son in the elevator and shares a silent ride with Evan at his Castle Heights building.",
+            "id": "mia-hall",
+            "name": "Mia Hall",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Seventeen-year-old girl Evan Smoak is attempting to rescue. Held in Container 78653-B812 and awaiting delivery to Jacksonville Port Authority buyers. Evan is concerned for her safety while imprisoned and unable to act.",
+            "id": "alison-siegler",
+            "name": "Alison Siegler",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Evan Smoak's captor, a Caucasian man in his late fifties with extensive plastic surgery and coffee-colored sloping eyes. Runs a private-sector rendition operation. Brings a room-service cart accompanied by two Sinaloa Cartel narcos and a bodyguard named Dex. Reveals Evan has been held three days and smashes his RoamZone phone, stating no help is coming. Initially does not know Evan's identity.",
+            "id": "rene",
+            "name": "René",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Sinaloa Cartel narco with Santa Muerte neck tattoos. Accompanies Rene armed with an AK-47. Killed by Evan Smoak, who drives a bamboo napkin ring sheath through his eye into his brain.",
+            "id": "chuy",
+            "name": "Chuy",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Large pale bodyguard with a shaved skull who accompanies Rene. Spins Rene out into the hall when Evan lunges during the confrontation at the holding facility.",
+            "id": "dex",
+            "name": "Dex",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A hundred-pound honey-gold dog with a reversed-fur stripe on his spine. Jack Johns's dog at the Virginia farmhouse, where he greets twelve-year-old Evan when Evan begins Orphan Program training under Jack's tutelage.",
+            "id": "strider",
+            "name": "Strider",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B01N0VO0PL",
+            "type": "community"
+          }
+        ],
+        "work": "buy-a-bullet"
+      },
       "recaps": {
         "ending": "Evan Smoak finishes the pro bono Contrell mission, killing Hector Contrell, securing Anna Rezian and her family, and forwarding Contrell's buyer data to the FBI. Returning home, he learns Charles Van Sciver has reactivated the Orphan Program to eliminate former Orphans including Evan. Evan is then abducted and imprisoned in a mountain-valley luxury suite by Rene, a surgically altered rendition operator, who smashes his RoamZone phone. While captive, Evan cannot act on behalf of Alison Siegler, a seventeen-year-old trapped in Container 78653-B812 with thirteen days until delivery to Jacksonville Port Authority buyers. The book closes with Evan weaponless and under surveillance, Alison's deadline still live, the off-premises trafficked-girls thread unresolved, and Van Sciver still at large. Surviving major players: Evan captive with fate unresolved; Alison Siegler awaiting rescue; Van Sciver at large directing the Orphan Program; Mia Hall and Peter Hall unharmed; Rene's fate unknown; the off-premises trafficked girls unaccounted for.",
         "in_short": "Evan Smoak, a pro bono fixer who answers the Nowhere number, rescues fifteen-year-old Anna Rezian from trafficker Hector Contrell by killing Contrell and forwarding his buyer data to the FBI. Returning to his Castle Heights penthouse, Evan learns Charles Van Sciver has reactivated the Orphan Program to hunt down former Orphans including Evan. Evan is then abducted and imprisoned in a mountain-valley luxury suite by Rene, who smashes his phone. While captive, Evan cannot help Alison Siegler, a seventeen-year-old trapped in a shipping container with thirteen days until delivery to buyers. The book ends with Evan captive, Alison's deadline live, and Van Sciver still at large.",
