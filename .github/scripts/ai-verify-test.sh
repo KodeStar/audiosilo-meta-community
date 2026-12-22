@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# ai-verify-test.sh - tests of ai-verify.sh's transport and its flag comment.
+# ai-verify-test.sh - tests of ai-verify.sh's transport, its flag comment and
+# the verdict's lists and their render.
 #
 # Usage: bash .github/scripts/ai-verify-test.sh
 #
@@ -9,10 +10,11 @@
 # comment's pass note and flag lead (TestAIVerifyCommentSaysWhatTheVerdictDoes,
 # its bot-origin case) and the fallback subscription (TestAIVerifySubscriptionFallback,
 # TestAIVerifyFallbackSharesTheTimeLimit, TestAIVerifyFallbackKeepsTheReuseKey),
-# plus the community's own chunk cases for it. The claude CLI, curl and timeout
-# are stubs on PATH; nothing reaches the network. Needs bash, jq, perl and
-# sha256sum, as the scripts themselves do. Runs every case and exits non-zero if
-# any failed.
+# plus the community's own chunk cases for it and for the verdict's
+# 'needs_author' and 'existing' lists and their render. The claude CLI, curl
+# and timeout are stubs on PATH; nothing reaches the network. Needs bash, jq,
+# perl and sha256sum, as the scripts themselves do. Runs every case and exits
+# non-zero if any failed.
 
 set -uo pipefail
 
@@ -37,10 +39,18 @@ done
 BIN="$WORK/bin"
 mkdir -p "$BIN"
 # The claude stub records that it ran and its stdin, and answers a pass or, with
-# REPLY_FILE set, that file's contents.
+# REPLY_FILE set, that file's contents. Given $OUTDIR/reply-1 (a model reply,
+# written by 'verdicts' below) it answers its Nth call with $OUTDIR/reply-N,
+# wrapped as the CLI's result object, so each chunk can get its own verdict.
 cat > "$BIN/claude" <<'EOF'
 #!/usr/bin/env bash
 cat > "$OUTDIR/stdin.txt"
+if [ -e "$OUTDIR/reply-1" ]; then
+  n=$(($(cat "$OUTDIR/calls" 2>/dev/null || echo 0) + 1))
+  echo "$n" > "$OUTDIR/calls"
+  jq -n --rawfile r "$OUTDIR/reply-$n" '{type: "result", subtype: "success", is_error: false, result: $r}'
+  exit 0
+fi
 if [ -n "${REPLY_FILE:-}" ]; then cat "$REPLY_FILE"; exit 0; fi
 printf '%s' '{"result":"{\"verdict\":\"pass\",\"findings\":[]}"}'
 EOF
@@ -473,6 +483,121 @@ cp "$WORK/fb-limited-then-fallback/comment.md" "$WORK/posted.md"
 reuse reuse-posted "$WORK/posted.json"
 grep -qx 'reuse=true' "$WORK/reuse-posted.out" && grep -qx 'verdict=pass' "$WORK/reuse-posted.out" \
   || fail "a verdict the fallback answered was not reused on the same content: $(cat "$WORK/reuse-posted.out")"
+
+# The verdict's lists and their render, the community's own (core has neither
+# 'needs_author' nor 'existing'). A concern only an author can answer by ADDING
+# text goes under 'needs_author': it flags, and the comment quotes it under
+# "#### Needs an author", the heading audiosilo-meta-sync's steward parks on, as
+# `> ` lines, so the steward's reading of the findings list is untouched. A
+# verdict with no needs_author entry renders byte for byte as it did before the
+# list existed.
+# verdicts <name> <context> <reply>...: ai-verify.sh over <context> with each
+# chunk answered by the next <reply>, which must exit zero.
+verdicts() {
+  local name="$1" context="$2" i=0 reply
+  shift 2
+  mkdir -p "$WORK/$name"
+  for reply in "$@"; do
+    i=$((i + 1))
+    printf '%s' "$reply" > "$WORK/$name/reply-$i"
+  done
+  run "$name" "$context" CLAUDE_CODE_OAUTH_TOKEN=test
+}
+# want_comment <name> <expected comment>: the comment, byte for byte.
+want_comment() {
+  printf '%s\n' "$2" > "$WORK/$1/want.md"
+  diff -u "$WORK/$1/want.md" "$WORK/$1/comment.md" > "$WORK/$1/diff.txt" \
+    || fail "$1: the comment is not what was wanted: $(cat "$WORK/$1/diff.txt")"
+}
+# want_verdict <name> <jq filter>: the verdict file satisfies the filter.
+want_verdict() {
+  "$REAL_JQ" -e "$2" "$WORK/$1/verdict.json" > /dev/null \
+    || fail "$1: the verdict $(cat "$WORK/$1/verdict.json") does not satisfy $2"
+}
+LEAD="The steward (audiosilo-meta-sync) does not merge a pull request while it is flagged: it answers the flag or leaves the pull request for a maintainer. Claude flagged the following:"
+NOTE="None of these concerns can be fixed by cutting text; each needs an author to add what is missing (see Needs an author below)."
+MAIN_HEAD="#### Already on main (not changed by this pull request; not part of the verdict)"
+
+# None: a flag with findings and an existing note and no needs_author renders as
+# the script did before the list existed (this text is that script's output).
+verdicts na-none "$CONTEXT" '{"verdict":"flag","findings":["a-work characters: a spoiler"],"existing":["a-work description: no ref"]}'
+want_comment na-none "### AI verification: flagged
+
+$LEAD
+
+- a-work characters: a spoiler
+
+$MAIN_HEAD
+
+> a-work description: no ref"
+want_verdict na-none '.verdict == "flag" and .needs_author == []'
+
+# Needs an author only: the findings list is a one-line note pointing at the
+# section, never an empty list, and the section quotes each entry on one line.
+verdicts na-only "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":["a-work recaps: the ending never says\nwho survives"]}'
+want_comment na-only "### AI verification: flagged
+
+$LEAD
+
+$NOTE
+
+#### Needs an author
+
+> a-work recaps: the ending never says who survives"
+want_verdict na-only '.verdict == "flag" and .findings == [] and .needs_author == ["a-work recaps: the ending never says\nwho survives"]'
+
+# Mixed: the findings stay the bullet list, the needs_author entries go to their
+# own section between it and the existing notes.
+verdicts na-mixed "$CONTEXT" '{"verdict":"flag","findings":["a-work characters: marketing language"],"needs_author":["a-work recaps 30: stops before the outcome","a-work ending: teases the outcome"],"existing":["a-work description: no ref"]}'
+want_comment na-mixed "### AI verification: flagged
+
+$LEAD
+
+- a-work characters: marketing language
+
+#### Needs an author
+
+> a-work recaps 30: stops before the outcome
+> a-work ending: teases the outcome
+
+$MAIN_HEAD
+
+> a-work description: no ref"
+
+# A needs_author entry flags whatever the verdict word says, and beside an
+# existing note it is no "existing-only" flag; that rule is unchanged, so a flag
+# whose every concern is an existing note still passes.
+verdicts na-on-pass "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":["a-work in_short: never states the outcome"]}'
+want_verdict na-on-pass '.verdict == "flag"'
+verdicts na-with-existing "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":["a-work ending: never states the outcome"],"existing":["a-work description: no ref"]}'
+want_verdict na-with-existing '.verdict == "flag"'
+verdicts na-existing-only "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":[],"existing":["a-work description: no ref"]}'
+want_verdict na-existing-only '.verdict == "pass"'
+! grep -qF 'Needs an author' "$WORK/na-existing-only/comment.md" || fail "na-existing-only: a Needs an author section on a pass: $(cat "$WORK/na-existing-only/comment.md")"
+# A bare string is a list of one, and an entry that is not a string is kept as
+# JSON text, as findings are: no shape of reply empties the verdict.
+verdicts na-shapes "$CONTEXT" '{"verdict":"flag","needs_author":[{"a-work":"ending"}]}'
+want_verdict na-shapes '.verdict == "flag" and .needs_author == ["{\"a-work\":\"ending\"}"]'
+verdicts na-string "$CONTEXT" '{"verdict":"flag","needs_author":"a-work ending: never states the outcome"}'
+want_verdict na-string '.needs_author == ["a-work ending: never states the outcome"]'
+# A whole object is its JSON text too: dropped, it left a flag with an existing
+# note passing on a concern the model gave.
+verdicts na-object "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":{"a-work ending":"never states the outcome"},"existing":["a-work description: no ref"]}'
+want_verdict na-object '.verdict == "flag" and .needs_author == ["{\"a-work ending\":\"never states the outcome\"}"]'
+# A blank or null entry is no concern: it does not turn the model's pass into a
+# flag with an empty quote the steward finds nothing in.
+verdicts na-blank "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":["", " ", null]}'
+want_verdict na-blank '.verdict == "pass" and .needs_author == []'
+verdicts na-blank-string "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":""}'
+want_verdict na-blank-string '.verdict == "pass" and .needs_author == []'
+
+# Across chunks: one chunk's needs_author flags the run though the other
+# passed, and the lists gather in chunk order.
+verdicts na-chunks-flag "$TWO" '{"verdict":"pass","findings":[]}' '{"verdict":"flag","findings":[],"needs_author":["b-long-work ending: never states the outcome"]}'
+want_verdict na-chunks-flag '.verdict == "flag" and .findings == [] and .needs_author == ["b-long-work ending: never states the outcome"]'
+verdicts na-chunks-mixed "$TWO" '{"verdict":"flag","findings":["a-long-work characters: a spoiler"],"needs_author":["a-long-work recaps: stops early"]}' '{"verdict":"flag","findings":[],"needs_author":["b-long-work ending: never states the outcome"]}'
+want_verdict na-chunks-mixed '.findings == ["a-long-work characters: a spoiler"] and .needs_author == ["a-long-work recaps: stops early", "b-long-work ending: never states the outcome"]'
+! grep -qxF "$NOTE" "$WORK/na-chunks-mixed/comment.md" || fail "na-chunks-mixed: the note stands beside a finding: $(cat "$WORK/na-chunks-mixed/comment.md")"
 
 if [ "$FAILED" -ne 0 ]; then
   exit 1

@@ -152,10 +152,11 @@ CLI install. `.github/scripts/ai-verify-context.sh` renders the changed ENTRIES
 (keyed by work slug across the touched packs, so a pack split is invisible),
 never a raw diff.
 
-Three names are a CONTRACT with audiosilo-meta-sync's steward, which merges a
+Four names are a CONTRACT with audiosilo-meta-sync's steward, which merges a
 community data pull request only when `keys`, `structure` and `verify` concluded
 well on its exact head and `ai-verified` is on it: the job key `verify`, the
-comment heading, and the two labels. The prompt tells the model it has not read
+comment heading, the comment's `#### Needs an author` heading (below), and the
+two labels. The prompt tells the model it has not read
 the book and may never have heard of it: "I cannot verify this" is never a
 finding (core learned that on a real preorder it called fabricated four times).
 
@@ -163,10 +164,10 @@ finding (core learned that on a real preorder it called fabricated four times).
 names, for every CHANGED entry, the members the pull request changes
 (`--- this pull request changes: recaps (added), ...`); every other member is
 shown as context only. The prompt puts a problem wholly inside an unchanged
-member in the verdict's `existing` list, never in `findings`, and the script
-makes that stick: a flag whose every concern is under `existing` (no finding,
-at least one note) counts as a pass, so a concern listed there cannot flag the
-pull request - while a flag with neither still flags, since a label must never
+member in the verdict's `existing` list, never in `findings` or `needs_author`
+(below), and the script makes that stick: a flag whose every concern is under
+`existing` (no finding, at least one note) counts as a pass, so a concern
+listed there cannot flag the pull request - while a flag with neither still flags, since a label must never
 assert a pass the model did not give; the
 comment quotes those notes (as `>` lines, never list items) under `#### Already
 on main`, so a maintainer can fix them on main. Before this, #60 - a recaps pull
@@ -175,6 +176,24 @@ on that pull request could touch. Every finding and note begins `<work-slug>
 <member>: ...`: the steward reads that shape to recognise a flag about data
 outside the pull request (audiosilo-meta-sync `scope.go`). This render and
 aggregation are the community's own; core's script has no `existing` list.
+
+**A concern only an author can answer goes in a third list, `needs_author`.**
+It is content the change LACKS, so adding text is the only fix: an `ending` or
+`in_short` that never says how the book comes out, a final chaptered recap that
+breaks off before the outcome with no `in_short` or `ending` stating it, a
+whole-book summary that teases the outcome without stating it. Everything that
+cutting or rewording can fix (a teaser beside a stated outcome, a spoiler,
+blurb text, a contradiction) stays in `findings`; each concern is in exactly
+one list. A `needs_author` entry flags (whatever the verdict word says), and the
+existing-only pass rule above is unchanged. The comment keeps `findings` as its
+bullet list and quotes `needs_author` (as `>` lines, each `<work-slug>
+<member>: ...`) under `#### Needs an author`, before any `#### Already on main`;
+a flag with only `needs_author` entries has a one-line note where the list would
+be, never an empty list, and a verdict with none renders byte for byte as
+before. The steward parks a pull request whose newest verdict on its head
+has the section for a person at once, with no
+delete-only resolver run (on #685 five such runs deleted a stated ending, the
+`in_short` and two recaps to dodge a missing-outcome finding).
 
 **A rebase that leaves the judged context unchanged reuses the verdict**
 (`.github/scripts/ai-verify-reuse.sh`, core's byte for byte; the `reuse` step).
