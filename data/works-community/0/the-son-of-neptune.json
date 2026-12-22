@@ -5919,8 +5919,6 @@
     },
     "the-survivor": {
       "recaps": {
-        "ending": "Rapp and the CIA race to recover Rickman's hidden files and protect the agents named in them. Rickman's plan continues after his death, with Pakistani intelligence seeking the material and leaks putting CIA personnel at risk. The Agency works to contain the damage and prevent the files from becoming a weapon against the United States.",
-        "in_short": "After killing Joe Rickman, Rapp learns that the former CIA officer hid stolen files before his death. Pakistani intelligence and the CIA search for the data and Rickman's accomplices as leaks threaten agents around the world.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
@@ -5975,12 +5973,6 @@
             "text": "Rapp's hunt becomes a race to stop more disclosures and keep the stolen records out of Pakistani hands. The Agency works to identify the remaining accomplices, while Coleman and his team try to shield exposed sources from retaliation.",
             "through": {
               "chapter": 43
-            }
-          },
-          {
-            "text": "The search for Rickman's hidden data reaches its decisive stage. Rapp and the CIA seek to prevent Pakistan from using the files to compromise American operations or gain leverage over the United States. The damage from Rickman's betrayal remains a threat even after his death.",
-            "through": {
-              "chapter": 49
             }
           }
         ],
