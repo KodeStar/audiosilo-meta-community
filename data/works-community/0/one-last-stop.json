@@ -1809,6 +1809,81 @@
         "work": "oranges-are-not-the-only-fruit"
       }
     },
+    "order-to-kill": {
+      "recaps": {
+        "ending": "Rapp defeats Grisha Azarov and prevents Russia's plan to use stolen Pakistani nuclear material to damage Saudi oil production. He survives his time undercover and returns from the mission with his personal life altered by his bond with Laleh. The Russian scheme fails, though the cost of the operation is severe.",
+        "in_short": "Rapp and Scott Coleman investigate the theft of Pakistani nuclear weapons. Their search points to a Russian plan to disrupt the Middle East's oil supply, forcing Rapp to pose as an ISIS recruit and face Russian assassin Grisha Azarov.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Rapp and Coleman investigate reports that Pakistani nuclear weapons may be at risk. The trail is unclear, and the two men must determine whether terrorists or another state are behind the threat. Russian interests soon become part of the inquiry.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "The search takes Rapp across several countries as he follows reports of missing nuclear material. Russia appears to have its own reason for tracking the weapons. Rapp and Coleman try to separate genuine leads from deliberate misdirection.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "text": "Rapp learns that the Russian interest is not simply about acquiring nuclear weapons. The plan appears tied to a wider effort to alter the balance of power in the Middle East. He continues to pursue the Pakistani trail with Coleman.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "text": "The investigation points toward Russian President Maxim Krupin and his assassin, Grisha Azarov. Rapp begins to understand that the missing material may be part of a scheme aimed at Saudi Arabia and its oil industry.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Rapp and Coleman follow the trail to a Pakistani weapons site and try to secure a missing warhead. Their findings raise new questions about whether the material they have found is genuine. The Russian plan remains hidden from the wider world.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "The recovered device proves not to be what the Americans expected. Rapp realizes that the theft and the apparent recovery may both be part of a Russian deception. He returns to the region to find the people behind the substitution.",
+            "through": {
+              "chapter": 27
+            }
+          },
+          {
+            "text": "Rapp takes on the identity of an American ISIS recruit to get closer to the group holding the missing material. The disguise places him among people who would kill him if they learned who he was. Azarov remains a dangerous adversary in the Russian plan.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "text": "Rapp's undercover mission brings him closer to the Russian operation and its intended use of the nuclear material. He must maintain his assumed identity while looking for a way to stop the plan. Coleman continues to support the effort from outside.",
+            "through": {
+              "chapter": 36
+            }
+          },
+          {
+            "text": "The Russian scheme becomes clearer: Krupin intends to use the stolen material to damage Saudi oil production and strengthen Russia's position as an energy supplier. Rapp faces Azarov while trying to prevent the attack from going ahead.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "text": "Rapp brings the mission to an end by defeating Azarov and stopping the Russian plan. He survives the operation, though the mission has cost him dearly. His connection with Laleh leaves open the possibility of a more personal future beyond his CIA duties.",
+            "through": {
+              "chapter": 44
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "order-to-kill"
+      }
+    },
     "orlando-virginia-woolf": {
       "characters": {
         "characters": [
