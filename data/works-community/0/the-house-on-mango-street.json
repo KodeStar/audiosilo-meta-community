@@ -4860,6 +4860,43 @@
         "work": "the-institute"
       }
     },
+    "the-intern": {
+      "recaps": {
+        "ending": "At the close of chapter 7, Evan Smoak is operating from the Hay-Adams penthouse southwest corner suite with his 1997 mission rifle set up, overlooking the White House and waiting to see whom Bennett summons to run the investigation. President Bennett is alive and aware of an identified threat, deviating motorcade routes and considering Naomi Templeton malleable. Naomi has been urgently summoned to the White House as the new SAC of Protective Intelligence and Assessment. Judd Holt, Orphan A, is free from the CMU at Terre Haute, equipped with an FN M249 SAW, and en route to kill Evan under direction from an unknown proxy. Aurora Reyes survived the alley rescue, took back her stolen watch, and feels empowered, but whether she will report what she saw is unresolved. No assassination has occurred. The central conflict between Evan and Bennett remains active, with the proxy's identity and Holt's mission as immediate unknowns.",
+        "in_short": "Evan Smoak, the former Orphan Program asset known as the Nowhere Man, conducts surveillance on President Jonathan Bennett in Washington D.C. to assassinate him in retaliation for ordering the deaths of multiple Orphans, including Evan's mentor Jack Johns. Evan establishes sniper positions at an apartment overlooking Bennett's route and at the Hay-Adams hotel, but fires no shot by the close of chapter 7. Naomi Templeton, the new Special Agent in Charge of Protective Intelligence and Assessment, is urgently summoned to the White House investigation. Judd Holt, Orphan A, is released from federal prison by an unknown proxy and sent to kill Evan Smoak.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Evan Smoak was taken from foster care at age twelve into the Orphan Program, a full-deniability Department of Defense program that trained children as assassins. His handler Jack Johns, whom he viewed as a father, was killed on the order of Jonathan Bennett, then undersecretary of defense for policy. Evan fled the program about a decade ago and now operates as the Nowhere Man, a pro bono fixer who helps people with nowhere else to turn. He lives undercover in Washington D.C. as an industrial cleaning supplies importer and is bound by the Commandments, chief among them never to let an innocent die.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Evan Smoak, the former Orphan Program asset known as the Nowhere Man, spends six months conducting surveillance on President Jonathan Bennett near the White House gates. He holds Bennett responsible for ordering the deaths of multiple Orphans and of Jack Johns, his mentor. Bennett wants Evan eliminated and is obsessed with erasing all trace of Evan's first Orphan mission in 1997. Evan identifies a habit in Bennett's motorcade driver and concludes Bennett likely has a favorite driver. He decides ending Jonathan Bennett is the ultimate Nowhere Man mission.",
+            "through": {
+              "chapter": 2
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Evan Smoak operates from the Hay-Adams penthouse southwest corner suite overlooking the White House, where he has set up his 1997 mission rifle. He fires no shot by the close of chapter 7. Bennett is alive and aware of an identified threat, deviating motorcade routes before the public is informed, and considers Naomi Templeton malleable. Naomi, newly promoted SAC of Protective Intelligence and Assessment, has been urgently summoned to the White House regarding the motorcade threat; her specific assignment is unresolved. Judd Holt, Orphan A, has been released from the Communications Management Unit at Terre Haute after 1,779 days by an unknown proxy. Equipped with heavy weaponry, he is directed by flip phone to a Nissan Maxima and sent to kill Evan Smoak. Aurora Reyes survived the alley rescue by the Nowhere Man, took back her stolen Breitling watch, and feels empowered, but whether she will report what she saw is unresolved.",
+            "through": {
+              "chapter": 7
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:1721365850",
+            "type": "community"
+          }
+        ],
+        "work": "the-intern"
+      }
+    },
     "the-invention-of-wings": {
       "characters": {
         "characters": [
