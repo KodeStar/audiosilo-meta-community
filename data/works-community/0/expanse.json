@@ -1247,6 +1247,81 @@
         "work": "extras"
       }
     },
+    "extreme-measures": {
+      "recaps": {
+        "ending": "Rapp and Mike Nash prevent a group of terrorists disguised as law enforcement officers from destroying a federal building in Washington. Several attackers are killed, while others escape before the authorities can capture them. Rapp discovers that the remaining members belong to a third terrorist cell whose leader wants to replace the existing al-Qaeda leadership. Senator Barbara Lonsdale, having witnessed the destruction caused by the attacks, authorizes Rapp and Nash to continue pursuing the fugitives.",
+        "in_short": "Mitch Rapp and his associate Mike Nash discover that a third terrorist cell has escaped detection after two other groups were intercepted. Rapp's interrogation of two prisoners at Bagram Air Base leads to his arrest and a political inquiry. Meanwhile, Senator Barbara Lonsdale attempts to restrict CIA operations. A coordinated terrorist assault on Washington forces Rapp and Nash to act before the remaining attackers can carry out their plan.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Mike Nash watches two captured terrorists at Bagram Air Base in Afghanistan. Their capture has alerted American intelligence to a planned attack against the United States. Nash contacts Rapp, who believes the prisoners know about an additional terrorist cell. Rapp travels to Bagram and demands access to the detainees despite objections from the base commander.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "Rapp questions the two prisoners and uses aggressive interrogation methods to obtain information. His actions violate the base commander's instructions, resulting in his arrest. Kennedy learns what has happened and must deal with the military authorities. The interrogation reveals that two terrorist organizations have already been intercepted, but another group remains active.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "text": "Rapp is held at Bagram while the CIA attempts to secure his release. Kennedy faces criticism over his conduct and the methods used during the interrogation. Senator Barbara Lonsdale begins questioning the agency's counterterrorism practices. Rapp warns that the remaining terrorist cell is preparing an attack and that delays could cost American lives.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "text": "Rapp eventually returns to Washington after Kennedy secures his release. The political controversy continues, with Lonsdale demanding greater oversight of CIA operations. Rapp and Nash examine the evidence recovered from the prisoners. They identify a terrorist organization led by an ambitious commander who wants to become the next leader of al-Qaeda.",
+            "through": {
+              "chapter": 15
+            }
+          },
+          {
+            "text": "The CIA begins investigating the third terrorist cell. Rapp and Nash examine the group's connections and discover that its members are preparing attacks against American targets. Meanwhile, Lonsdale continues questioning Rapp's methods and attempts to restrict his authority. The growing political dispute threatens to interfere with the agency's ability to act.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "text": "Rapp and Nash identify additional members of the terrorist organization. Their investigation reveals that the group has people operating inside the United States. Kennedy attempts to persuade political leaders that the threat requires immediate attention. Lonsdale's opposition becomes more difficult after the consequences of terrorist activity reach American soil.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "text": "The terrorists begin carrying out coordinated attacks in Washington. Explosions and shootings strike civilian locations, creating widespread panic. Rapp and Nash attempt to identify the attackers and prevent additional deaths. Intelligence reports indicate that the remaining members of the organization are preparing a larger assault against a federal government building.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "Rapp and Nash discover that terrorists have disguised themselves as law enforcement personnel. The attackers enter a federal building and begin killing its occupants. Rapp and Nash reach the location and confront the attackers. They discover that the terrorists are carrying explosive devices and that the building is in immediate danger.",
+            "through": {
+              "chapter": 38
+            }
+          },
+          {
+            "text": "Rapp and Nash fight the attackers inside the federal building and prevent the explosives from destroying the structure. Several terrorists die, but some members of the organization escape. The incident causes additional deaths and leaves Washington shaken. Senator Lonsdale witnesses the consequences of the attacks and begins reconsidering her earlier opposition to Rapp.",
+            "through": {
+              "chapter": 43
+            }
+          },
+          {
+            "text": "Rapp and Nash identify the surviving members of the terrorist organization and recognize that their leader remains at large. Lonsdale agrees that the remaining terrorists must be stopped and gives the two operatives permission to continue their pursuit. The novel ends with Rapp and Nash preparing to hunt down the surviving members of the third cell.",
+            "through": {
+              "chapter": 48
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "extreme-measures"
+      }
+    },
     "extremely-loud-and-incredibly-close": {
       "characters": {
         "characters": [
