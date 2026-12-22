@@ -5335,6 +5335,81 @@
         ],
         "work": "confessions"
       }
+    },
+    "consent-to-kill": {
+      "recaps": {
+        "ending": "Mitch Rapp discovers that Saudi Prince Rashid arranged the murder of Anna and the attempt on his own life. He kills Saeed Abdullah, Waheed and their associates, then tracks down Erich Abel and forces him to identify Rashid. Rapp kills Abel and travels to Spain to confront the prince. After killing Rashid, he eventually locates Louis and Claudia in Tahiti. Learning that they named their daughter Anna, he decides not to kill them and throws his weapon into the ocean.",
+        "in_short": "A pair of professional assassins attacks Rapp at home, killing his pregnant wife Anna and leaving him badly wounded. With permission from President Hayes to avenge her death, Rapp begins hunting everyone responsible, while his grief transforms his approach to his CIA duties.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Rapp interrogates Waheed Abdullah, a captured terrorist who knows about an impending attack against Washington. To protect his source, Rapp arranges for Waheed's apparent death and sends him to an Afghan prison. Waheed's father, Saudi billionaire Saeed Abdullah, learns of his son's supposed death and demands revenge. He contacts Prince Rashid, who arranges a contract on Rapp's life.",
+            "through": {
+              "chapter": 5
+            }
+          },
+          {
+            "text": "Former East German intelligence officer Erich Abel accepts Saeed's request and recruits Louis Gould and Claudia Morrell, a married assassin team. They travel to America to kill Rapp. Claudia is pregnant and asks Louis to spare Rapp's wife. Meanwhile, Rapp injures his knee during a morning run and begins preparing for surgery.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "text": "Rapp undergoes knee surgery and returns home with Anna. The assassins place an explosive device at their residence. The explosion kills Anna and throws Rapp into the nearby water, leaving him critically wounded. A passing boater rescues him, while the CIA secretly announces his death and transfers him to a secure recovery location.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "text": "President Hayes meets Kennedy and authorizes Rapp to punish those responsible for Anna's murder. Meanwhile, National Intelligence Director Mark Ross learns that Rapp survived. Ross's disclosure of the safehouse location allows Prince Rashid's agent Nawaf Tayyib to organize another attempt. Gang leader Anibal Castillo accepts a contract to attack Rapp.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Castillo and his men attack Rapp's recovery residence. Rapp survives the assault and captures Castillo for questioning. Scott Coleman assists with the inquiry. Rapp discovers that Saeed Abdullah financed the original contract. Meanwhile, Claudia begins feeling guilty about Anna's death and secretly supplies information to the CIA.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "text": "Rapp travels to Afghanistan and arranges Waheed's release from prison. He uses the meeting between Waheed and his father to kill Saeed and his associates. Back in the United States, Tayyib searches for Abel to eliminate anyone who can identify Prince Rashid. Rapp and Coleman locate Tayyib and take him into custody.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Claudia's cooperation helps the CIA identify Abel's location in Austria. Rapp travels to Abel's mountain residence and captures him. During questioning, Abel admits that Prince Rashid arranged the contract and identifies the assassins. Rapp kills Abel rather than allowing him to escape.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "text": "Rapp learns that Rashid is staying in Spain. Coleman arranges assistance from British security personnel sympathetic to Rapp. They also use Tayyib to gain access to the prince's residence. Rapp kills Rashid's guards and confronts the prince.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "text": "Rapp kills Prince Rashid. The revenge mission is complete, but Rapp remains unable to return to his former life. He continues thinking about Anna and the child they never had. The CIA recognizes that his grief has permanently changed him.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "text": "Nine months later, Rapp locates Louis and Claudia in Tahiti. Claudia has given birth to a daughter named Anna, in memory of Rapp's murdered wife. Rapp initially considers killing Louis, but the child's name makes him reconsider. He decides that Anna would not want another family destroyed. He leaves the couple unharmed and throws his weapon into the ocean.",
+            "through": {
+              "chapter": 52
+            }
+          }
+        ],
+        "sources": [
+          {
+            "type": "community"
+          }
+        ],
+        "work": "consent-to-kill"
+      }
     }
   }
 }
