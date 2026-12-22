@@ -4861,6 +4861,88 @@
       }
     },
     "the-intern": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Orphan X",
+              "the Nowhere Man"
+            ],
+            "description": "Evan Smoak, known as the Nowhere Man, is a former Orphan Program asset. His code name is Orphan X, assigned at age twelve when he was taken from a foster home into a full-deniability Department of Defense program. He fled the program about a decade ago and now operates as a pro bono fixer helping people with nowhere else to turn. He conducts surveillance to assassinate President Jonathan Bennett, whom he holds responsible for ordering the deaths of multiple Orphans and of Jack Johns, whom he viewed as a father.",
+            "id": "evan-smoak",
+            "name": "Evan Smoak",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "President of the United States. Evan holds him responsible for ordering the deaths of multiple Orphans and of Jack Johns, Evan's mentor.",
+            "id": "jonathan-bennett",
+            "name": "Jonathan Bennett",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Evan's mentor, Jack Johns. He is deceased.",
+            "id": "jack-johns",
+            "name": "Jack Johns",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "TMN unpaid summer intern and high school student. While staking out a burned-out church with reporter Lucas, she is trapped by three neo-Nazis and rescued by the Nowhere Man. She takes back her stolen Breitling watch and feels empowered after surviving, though shaken by Lucas's betrayal.",
+            "id": "aurora-reyes",
+            "name": "Aurora Reyes",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "TMN reporter. He abandons Aurora to the neo-Nazis to save himself during the church stakeout, then waits in his Range Rover and apologizes afterward. He owns a stainless steel Breitling watch and a Range Rover, and the Nowhere Man takes his phone while it is still recording.",
+            "id": "lucas",
+            "name": "Lucas",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Special Agent in Charge at Protective Intelligence and Assessment, newly promoted. She jogs in a park near an assisted-living facility and visits her ill father at Sunrise Villa. She has a strained relationship with her brother Jason. She is urgently summoned to the White House regarding the motorcade threat.",
+            "id": "naomi-templeton",
+            "name": "Naomi Templeton",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Orphan A"
+            ],
+            "description": "Muscular man in his fifties with a Scottish-looking beard and widow's peak. Formerly imprisoned for 1,779 days in the Communications Management Unit at Terre Haute, he acquired heavy weaponry to kill Evan Smoak. He allowed himself to be caught rather than kill federal agents. Released by an unknown proxy, he is directed by flip phone to a Nissan Maxima and sent to kill Evan Smoak.",
+            "id": "judd-holt",
+            "name": "Judd Holt",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "antagonist"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:1721365850",
+            "type": "community"
+          }
+        ],
+        "work": "the-intern"
+      },
       "recaps": {
         "license": "CC-BY-SA-4.0",
         "recaps": [
