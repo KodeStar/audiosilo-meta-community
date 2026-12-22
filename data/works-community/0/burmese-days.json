@@ -363,6 +363,50 @@
         "work": "busmans-honeymoon"
       }
     },
+    "buy-a-bullet": {
+      "recaps": {
+        "ending": "Evan Smoak finishes the pro bono Contrell mission, killing Hector Contrell, securing Anna Rezian and her family, and forwarding Contrell's buyer data to the FBI. Returning home, he learns Charles Van Sciver has reactivated the Orphan Program to eliminate former Orphans including Evan. Evan is then abducted and imprisoned in a mountain-valley luxury suite by Rene, a surgically altered rendition operator, who smashes his RoamZone phone. While captive, Evan cannot act on behalf of Alison Siegler, a seventeen-year-old trapped in Container 78653-B812 with thirteen days until delivery to Jacksonville Port Authority buyers. The book closes with Evan weaponless and under surveillance, Alison's deadline still live, the off-premises trafficked-girls thread unresolved, and Van Sciver still at large. Surviving major players: Evan captive with fate unresolved; Alison Siegler awaiting rescue; Van Sciver at large directing the Orphan Program; Mia Hall and Peter Hall unharmed; Rene's fate unknown; the off-premises trafficked girls unaccounted for.",
+        "in_short": "Evan Smoak, a pro bono fixer who answers the Nowhere number, rescues fifteen-year-old Anna Rezian from trafficker Hector Contrell by killing Contrell and forwarding his buyer data to the FBI. Returning to his Castle Heights penthouse, Evan learns Charles Van Sciver has reactivated the Orphan Program to hunt down former Orphans including Evan. Evan is then abducted and imprisoned in a mountain-valley luxury suite by Rene, who smashes his phone. While captive, Evan cannot help Alison Siegler, a seventeen-year-old trapped in a shipping container with thirteen days until delivery to buyers. The book ends with Evan captive, Alison's deadline live, and Van Sciver still at large.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Evan Smoak was Orphan X, a top asset of the Orphan Program trained from age twelve by handler Jack Johns at a Virginia farmhouse. Jack died in a 2008 ambush at the Jefferson Memorial parking garage; the prior book established the death was program-sanctioned, not a defection. Evan left the program and now works as the Nowhere Man, a pro bono fixer who answers 1-855-2-NOWHERE for people with nowhere else to turn. He operates from his Castle Heights penthouse under a cover persona as an importer of industrial cleaning supplies and is bound by the Tenth Commandment never to permit an innocent death.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Evan Smoak answers a call from fifteen-year-old Anna Rezian, coerced into sending nude photos for trafficking ring leader Hector Contrell. Evan breaks recruiter Addison's face, obtains Contrell's address, infiltrates Contrell's Chatsworth McMansion, and kills him. Anna and her family are confirmed safe, and Contrell's buyer data goes to the FBI. Evan suspects kidnapped girls may be held off premises.",
+            "through": {
+              "chapter": 2
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: After finishing the Contrell case, Evan returns to his Castle Heights penthouse and confirms Van Sciver's reactivated Orphan Program is hunting him. Evan maintains his cover persona while staying vigilant. He is then abducted and wakes in a luxurious but secure holding suite in a mountain valley, bruised and bandaged, with his gun and knife gone. The room has welded furniture, bolted shelves, hidden cameras, and no weapons. Evan is concerned for Alison Siegler, a seventeen-year-old trapped in Container 78653-B812 awaiting delivery to Jacksonville Port Authority buyers. He recalls the night Jack Johns died in 2008 while Evan watched.",
+            "through": {
+              "chapter": 7
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Evan maps his captors' blind spots in the mountain-valley suite, noting custom-tailored clothes left for him and hidden cameras in the heating vent, doorframe, and caulking. Two guards with Dobermans patrol below a balcony overlooking a red barn. Rene, a surgically altered rendition operator in his late fifties, reveals Evan has been held three days since October 14 and smashes Evan's RoamZone phone, stating no help is coming. Evan kills Sinaloa Cartel narco Chuy by driving a bamboo napkin ring sheath through his eye. Alison Siegler has thirteen days until delivery to Jacksonville Port Authority buyers. A flashback shows twelve-year-old Evan arriving at Jack Johns's Virginia farmhouse to begin Orphan Program training. The book closes with Evan weaponless and under surveillance, Alison's rescue deadline live, the off-premises trafficked-girls thread unresolved, and Van Sciver still at large.",
+            "through": {
+              "chapter": 10
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B01N0VO0PL",
+            "type": "community"
+          }
+        ],
+        "work": "buy-a-bullet"
+      }
+    },
     "cabin-fever": {
       "characters": {
         "characters": [
