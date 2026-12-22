@@ -2413,7 +2413,7 @@
             "role": "minor"
           },
           {
-            "description": "A Castle Heights resident of apartment 6G who is imperious and loud, pressing Evan to attend HOA meetings.",
+            "description": "A Castle Heights resident of apartment 6G pressing Evan to attend HOA meetings.",
             "id": "ida-rosenbaum",
             "name": "Ida Rosenbaum",
             "reveal": {
@@ -2422,7 +2422,7 @@
             "role": "minor"
           },
           {
-            "description": "The HOA president and condo building manager who pushes a morning-beverage measure and is supercilious with neighbors.",
+            "description": "The HOA president and condo building manager who pushes a morning-beverage measure.",
             "id": "hugh-walters",
             "name": "Hugh Walters",
             "reveal": {
@@ -2431,7 +2431,7 @@
             "role": "minor"
           },
           {
-            "description": "A resident of apartment 8E with hair plugs who talks incessantly about mixed martial arts.",
+            "description": "A resident of apartment 8E who talks about mixed martial arts.",
             "id": "johnny-middleton",
             "name": "Johnny Middleton",
             "reveal": {
