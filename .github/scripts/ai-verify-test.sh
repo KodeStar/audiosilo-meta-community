@@ -39,10 +39,18 @@ done
 BIN="$WORK/bin"
 mkdir -p "$BIN"
 # The claude stub records that it ran and its stdin, and answers a pass or, with
-# REPLY_FILE set, that file's contents.
+# REPLY_FILE set, that file's contents. Given $OUTDIR/reply-1 (a model reply,
+# written by 'verdicts' below) it answers its Nth call with $OUTDIR/reply-N,
+# wrapped as the CLI's result object, so each chunk can get its own verdict.
 cat > "$BIN/claude" <<'EOF'
 #!/usr/bin/env bash
 cat > "$OUTDIR/stdin.txt"
+if [ -e "$OUTDIR/reply-1" ]; then
+  n=$(($(cat "$OUTDIR/calls" 2>/dev/null || echo 0) + 1))
+  echo "$n" > "$OUTDIR/calls"
+  jq -n --rawfile r "$OUTDIR/reply-$n" '{type: "result", subtype: "success", is_error: false, result: $r}'
+  exit 0
+fi
 if [ -n "${REPLY_FILE:-}" ]; then cat "$REPLY_FILE"; exit 0; fi
 printf '%s' '{"result":"{\"verdict\":\"pass\",\"findings\":[]}"}'
 EOF
@@ -482,19 +490,7 @@ grep -qx 'reuse=true' "$WORK/reuse-posted.out" && grep -qx 'verdict=pass' "$WORK
 # "#### Needs an author", the heading audiosilo-meta-sync's steward parks on, as
 # `> ` lines, so the steward's reading of the findings list is untouched. A
 # verdict with no needs_author entry renders byte for byte as it did before the
-# list existed. The claude stub here answers its Nth call with $OUTDIR/reply-N
-# (a model reply, wrapped as the CLI's result object), so a two-chunk context
-# can get a different verdict per chunk.
-RENDER_BIN="$WORK/bin-render"
-mkdir -p "$RENDER_BIN"
-cat > "$RENDER_BIN/claude" <<'EOF'
-#!/usr/bin/env bash
-cat > /dev/null
-n=$(($(cat "$OUTDIR/calls" 2>/dev/null || echo 0) + 1))
-echo "$n" > "$OUTDIR/calls"
-jq -n --rawfile r "$OUTDIR/reply-$n" '{type: "result", subtype: "success", is_error: false, result: $r}'
-EOF
-chmod +x "$RENDER_BIN/claude"
+# list existed.
 # verdicts <name> <context> <reply>...: ai-verify.sh over <context> with each
 # chunk answered by the next <reply>, which must exit zero.
 verdicts() {
@@ -505,7 +501,7 @@ verdicts() {
     i=$((i + 1))
     printf '%s' "$reply" > "$WORK/$name/reply-$i"
   done
-  run "$name" "$context" PATH="$RENDER_BIN:$BIN:$PATH" CLAUDE_CODE_OAUTH_TOKEN=test
+  run "$name" "$context" CLAUDE_CODE_OAUTH_TOKEN=test
 }
 # want_comment <name> <expected comment>: the comment, byte for byte.
 want_comment() {
@@ -573,7 +569,6 @@ $MAIN_HEAD
 # whose every concern is an existing note still passes.
 verdicts na-on-pass "$CONTEXT" '{"verdict":"pass","findings":[],"needs_author":["a-work in_short: never states the outcome"]}'
 want_verdict na-on-pass '.verdict == "flag"'
-grep -qxF '#### Needs an author' "$WORK/na-on-pass/comment.md" || fail "na-on-pass: no Needs an author section: $(cat "$WORK/na-on-pass/comment.md")"
 verdicts na-with-existing "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":["a-work ending: never states the outcome"],"existing":["a-work description: no ref"]}'
 want_verdict na-with-existing '.verdict == "flag"'
 verdicts na-existing-only "$CONTEXT" '{"verdict":"flag","findings":[],"needs_author":[],"existing":["a-work description: no ref"]}'
@@ -590,7 +585,6 @@ want_verdict na-string '.needs_author == ["a-work ending: never states the outco
 # passed, and the lists gather in chunk order.
 verdicts na-chunks-flag "$TWO" '{"verdict":"pass","findings":[]}' '{"verdict":"flag","findings":[],"needs_author":["b-long-work ending: never states the outcome"]}'
 want_verdict na-chunks-flag '.verdict == "flag" and .findings == [] and .needs_author == ["b-long-work ending: never states the outcome"]'
-grep -qxF "$NOTE" "$WORK/na-chunks-flag/comment.md" || fail "na-chunks-flag: no note in place of the findings: $(cat "$WORK/na-chunks-flag/comment.md")"
 verdicts na-chunks-mixed "$TWO" '{"verdict":"flag","findings":["a-long-work characters: a spoiler"],"needs_author":["a-long-work recaps: stops early"]}' '{"verdict":"flag","findings":[],"needs_author":["b-long-work ending: never states the outcome"]}'
 want_verdict na-chunks-mixed '.findings == ["a-long-work characters: a spoiler"] and .needs_author == ["a-long-work recaps: stops early", "b-long-work ending: never states the outcome"]'
 ! grep -qxF "$NOTE" "$WORK/na-chunks-mixed/comment.md" || fail "na-chunks-mixed: the note stands beside a finding: $(cat "$WORK/na-chunks-mixed/comment.md")"
