@@ -4730,6 +4730,64 @@
         ],
         "work": "prodigal-summer"
       }
+    },
+    "project-hail-mary": {
+      "recaps": {
+        "ending": "Grace completes the one-way Hail Mary mission to Tau Ceti and partners with Rocky, the sole Eridian survivor, to discover Taumoeba, an Astrophage predator, on Adrian. Taumoeba infests and consumes the Hail Mary's fuel, crippling the ship. Grace restores power with beetle engines and Rocky's sealed Astrophage, but Rocky's own ship, Blip-A, is derelict after Taumoeba consumed its fuel, stranding Rocky. Grace turns back to rescue Rocky despite the lethal food cost. Both survive. Grace lives on Erid sixteen years after arrival, roughly fifty-three years old while seventy-one Earth years have passed since his birth. Earth is confirmed saved by beetle-delivered Taumoeba. Rocky remains alive on Erid and maintains regular contact with Grace through a meeting room divided by a one-centimeter xenonite wall. All original Hail Mary crew - Yao, Ilyukhina, DuBois, and Shapiro - are dead. Stratt's fate, Redell's fate, Lokken's fate, Lamai's fate, Hatch's fate, and Caceres's fate remain unresolved. The source of the Hail Mary Taumoeba breach is never identified.",
+        "in_short": "Ryland Grace wakes alone aboard the Hail Mary in another star system with no memory of his name or mission and two dead crewmates. He recovers his identity as a science teacher and accepts a one-way journey to Tau Ceti, the only nearby star not infected by Astrophage. There he meets Rocky, the sole Eridian survivor of a twenty-three-person crew, and the two collaborate to save both their stars. They discover Taumoeba, an Astrophage predator, on Adrian, Tau Ceti's inhabited moon, and secure a sample to save Earth. Taumoeba then infests the Hail Mary's fuel, crippling the ship and stranding Rocky aboard his derelict vessel, Blip-A. Grace turns back to rescue Rocky at lethal personal cost. Both survive, and Grace lives on Erid for sixteen years while Earth is confirmed saved by beetle-delivered Taumoeba.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Ryland Grace wakes aboard a spacecraft unable to move or open his eyes, with no memory of his name, location, or mission. Two dead crewmates lie in adjacent beds. He calculates that local gravity is fifteen meters per second squared, confirming he is not on Earth. He recovers his name: Ryland Grace, a junior high science teacher with a doctorate in molecular biology. He is aboard the Hail Mary, decelerating toward another star system. The ship carries Astrophage fuel and four unmanned beetle probes intended to return data to Earth, since the Hail Mary cannot. Grace concludes the mission is one-way: he will die aboard the ship. Earth itself is threatened by Astrophage, an alien organism consuming solar energy.",
+            "through": {
+              "chapter": 4
+            }
+          },
+          {
+            "text": "Grace learns that Project Hail Mary is a mission to Tau Ceti, the only nearby star not dimming from Astrophage infection, and that the Hail Mary cannot return to Earth. He helps design an Astrophage breeding facility and meets the international team assembled by Stratt. Grace wakes at Tau Ceti with partial memory loss and makes first contact with Blip-A, a 139-meter alien spacecraft. He retrieves an alien cylinder containing a star map that shows the Eridians come from 40 Eridani, whose star is also infected. Grace and the Eridians establish two-way communication through physical models, and the Eridians request a meeting.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "text": "Grace contacts an Eridian he names Rocky through a tunnel divider between their ships and they build a shared language using scientific concepts and a base-six numeral system. Rocky is the sole survivor of a twenty-three-person crew whose crewmates died of radiation, a phenomenon Eridian science never discovered because Erid's thick atmosphere blocks it. On Earth, Stratt approves Redell's blackpanel plan for scalable Astrophage breeding. Rocky then physically boards the Hail Mary in a xenonite life-support ball, ending Grace's isolation, and the two collaborate to kill Astrophage and save both species.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "text": "Grace learns he carries coma-resistance genetic markers that Stratt had withheld, and the prime and backup Hail Mary crews are introduced: Yao, Ilyukhina, DuBois, and Shapiro. Rocky's surplus Astrophage solves Grace's return-fuel problem. The Hail Mary travels to Adrian, Tau Ceti e, where Grace performs an EVA and finds native life, including Taumoeba, a natural predator of Astrophage. The breeding zone is identified at ninety-one point two kilometers above Adrian's surface, offering a way to save both Earth and Erid.",
+            "through": {
+              "chapter": 17
+            }
+          },
+          {
+            "text": "During a chain-sampling operation at Adrian, the Hail Mary's engine blast breaches the hull and Astrophage streams toward the planet, spinning the ship. Rocky breaches his partition to save Grace, then collapses near death from oxygen exposure. Grace revives Rocky and contains a Taumoeba breach aboard the ship with a nitrogen purge. Taumoeba has consumed the Hail Mary's Astrophage fuel, so Grace restores power using Rocky's sealed Astrophage and mounts three beetles as engines. The ship is left in a decaying orbit around Adrian with the return trajectory still to calculate.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "text": "The primary and backup science specialists are killed in a Baikonur explosion, and Yao and Ilyukhina die en route, leaving Grace as the only remaining Hail Mary crew member. Grace is revealed to be coma-resistant and the secret tertiary science specialist; after confinement he accepts the mission. On the return journey he contains another Taumoeba threat, though its source is never identified. Grace learns that Blip-A is derelict because Taumoeba consumed its fuel, stranding Rocky. Grace faces a lethal dilemma: rescuing Rocky would cost him his own life due to insufficient food.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Grace turns back and rescues Rocky despite the lethal food cost, and both survive. Grace lives on Erid sixteen years after arrival, roughly fifty-three years old while seventy-one Earth years have passed since his birth. Earth is confirmed saved by beetle-delivered Taumoeba. Rocky remains alive on Erid and maintains regular contact with Grace through a meeting room divided by a one-centimeter xenonite wall. All original Hail Mary crew - Yao, Ilyukhina, DuBois, and Shapiro - are dead. The fates of Stratt, Redell, Lokken, Lamai, Hatch, and Caceres remain unresolved, and the source of the Hail Mary Taumoeba breach is never identified.",
+            "through": {
+              "chapter": 30
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B08G9PRS1K",
+            "type": "community"
+          }
+        ],
+        "work": "project-hail-mary"
+      }
     }
   }
 }
