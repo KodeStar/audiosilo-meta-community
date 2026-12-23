@@ -4732,6 +4732,138 @@
       }
     },
     "project-hail-mary": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A junior high science teacher with a doctorate in molecular biology who has recovered his identity aboard the Hail Mary. He is the sole survivor aboard the Hail Mary, decelerating toward another star system.",
+            "id": "ryland-grace",
+            "name": "Ryland Grace",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An Eridian engineer from the vessel Blip-A. He breathes ammonia at high pressure, communicates through musical chords, and has come to the Tau Ceti system aboard his ship.",
+            "id": "rocky",
+            "name": "Rocky",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Dutch former ESA administrator who leads the UN Petrova Taskforce with authority from all UN member nations. She recruits Grace to examine alien samples and directs the international response to the Astrophage infection of the sun.",
+            "id": "eva-stratt",
+            "name": "Eva Stratt",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Norwegian scientist previously critical of Grace's paper, recruited by Stratt to Project Hail Mary. She identifies a design flaw in the ship and proposes the centrifuge that creates artificial gravity aboard the Hail Mary.",
+            "id": "dr-lokken",
+            "name": "Dr. Lokken",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Bob"
+            ],
+            "description": "A prisoner at Auckland Prison serving life for seven counts of culpable homicide and embezzlement. He designed the blackpanel system for scalable Astrophage breeding and is recruited by Stratt for Project Hail Mary.",
+            "id": "dr-robert-redell",
+            "name": "Dr. Robert Redell",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Thai doctor and lead scientist for the company that developed coma technology, overseeing all medical matters for the Hail Mary mission. The coma procedure works on only one in seven thousand people.",
+            "id": "dr-lamai",
+            "name": "Dr. Lamai",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A deceased crew member of the Hail Mary whose mummified body Grace finds in an adjacent bed when he wakes from his coma, one of two dead crewmates aboard the ship. He is listed on the ship's mission crest alongside Grace.",
+            "id": "commander-yao",
+            "name": "Commander Yao",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A deceased crew member of the Hail Mary whose mummified body Grace finds in an adjacent bed when he wakes from his coma, one of two dead crewmates aboard the ship. She is listed on the ship's mission crest alongside Grace.",
+            "id": "ilyukhina",
+            "name": "Ilyukhina",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A prime crew member of the Hail Mary who is sexually involved with fellow crew member Annie Shapiro and is part of the crew assembled for the one-way journey to Tau Ceti.",
+            "id": "dubois",
+            "name": "DuBois",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A backup science specialist for the Hail Mary who is sexually involved with fellow crew member DuBois and is part of the crew assembled for the one-way journey to Tau Ceti.",
+            "id": "dr-annie-shapiro",
+            "name": "Dr. Annie Shapiro",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A coma-resistant Paraguayan distillery worker with a chemistry degree and a cellular biology minor who volunteered for the Hail Mary mission as Grace's potential replacement science specialist.",
+            "id": "andrea-caceres",
+            "name": "Andrea Caceres",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Russian scientist who ran an experiment demonstrating that Astrophage converts heat energy into mass, confirming mass-energy conversion, and presents at the international conference aboard a Chinese aircraft carrier.",
+            "id": "dimitri",
+            "name": "Dimitri",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A world-renowned climatologist from Paris assigned to track Astrophage climate effects, who predicts that half of humanity will die within nineteen years due to crop failure from reduced solar output.",
+            "id": "dr-francois-leclerc",
+            "name": "Dr. Francois Leclerc",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B08G9PRS1K",
+            "type": "community"
+          }
+        ],
+        "work": "project-hail-mary"
+      },
       "recaps": {
         "ending": "Grace completes the one-way Hail Mary mission to Tau Ceti and partners with Rocky, the sole Eridian survivor, to discover Taumoeba, an Astrophage predator, on Adrian. Taumoeba infests and consumes the Hail Mary's fuel, crippling the ship. Grace restores power with beetle engines and Rocky's sealed Astrophage, but Rocky's own ship, Blip-A, is derelict after Taumoeba consumed its fuel, stranding Rocky. Grace turns back to rescue Rocky despite the lethal food cost. Both survive. Grace lives on Erid sixteen years after arrival, roughly fifty-three years old while seventy-one Earth years have passed since his birth. Earth is confirmed saved by beetle-delivered Taumoeba. Rocky remains alive on Erid and maintains regular contact with Grace through a meeting room divided by a one-centimeter xenonite wall. All original Hail Mary crew - Yao, Ilyukhina, DuBois, and Shapiro - are dead. Stratt's fate, Redell's fate, Lokken's fate, Lamai's fate, Hatch's fate, and Caceres's fate remain unresolved. The source of the Hail Mary Taumoeba breach is never identified.",
         "in_short": "Ryland Grace wakes alone aboard the Hail Mary in another star system with no memory of his name or mission and two dead crewmates. He recovers his identity as a science teacher and accepts a one-way journey to Tau Ceti, the only nearby star not infected by Astrophage. There he meets Rocky, the sole Eridian survivor of a twenty-three-person crew, and the two collaborate to save both their stars. They discover Taumoeba, an Astrophage predator, on Adrian, Tau Ceti's inhabited moon, and secure a sample to save Earth. Taumoeba then infests the Hail Mary's fuel, crippling the ship and stranding Rocky aboard his derelict vessel, Blip-A. Grace turns back to rescue Rocky at lethal personal cost. Both survive, and Grace lives on Erid for sixteen years while Earth is confirmed saved by beetle-delivered Taumoeba.",
