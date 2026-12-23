@@ -4735,15 +4735,6 @@
       "characters": {
         "characters": [
           {
-            "description": "The sole survivor aboard the Hail Mary, waking from a medically induced coma with no memory of his name, location, or mission. He shares the ship with two dead crewmates and calculates that he is not on Earth.",
-            "id": "the-amnesiac-protagonist",
-            "name": "the amnesiac protagonist",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "protagonist"
-          },
-          {
             "description": "A junior high science teacher with a doctorate in molecular biology who has recovered his identity aboard the Hail Mary. He is the sole survivor aboard the Hail Mary, decelerating toward another star system.",
             "id": "ryland-grace",
             "name": "Ryland Grace",
