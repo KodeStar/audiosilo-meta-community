@@ -2563,15 +2563,6 @@
             "role": "protagonist"
           },
           {
-            "description": "The noble identity created for Azoth, the young thief apprenticed to Durzo Blint. Expected to leave his old life behind, he is to build a friendship with Logan while continuing his training.",
-            "id": "kylar-stern",
-            "name": "Kylar Stern",
-            "reveal": {
-              "chapter": 14
-            },
-            "role": "protagonist"
-          },
-          {
             "description": "The lord general and a representative of the king. He asks Durzo to undertake covert work for the crown and threatens the apprentice when Durzo refuses.",
             "id": "brant",
             "name": "Brant",
@@ -2588,15 +2579,6 @@
               "chapter": 20
             },
             "role": "minor"
-          },
-          {
-            "description": "The name given to Doll Girl by the family that takes her in. She is recovering from severe injuries, and Drake reports that a mage expects her to survive, although her scars cannot be removed.",
-            "id": "elene",
-            "name": "Elene",
-            "reveal": {
-              "chapter": 22
-            },
-            "role": "supporting"
           },
           {
             "description": "One of Rimbold Drake's daughters. She finds Kylar awake as he recovers at the Drake household after Durzo staged the apparent death of his apprentice.",
