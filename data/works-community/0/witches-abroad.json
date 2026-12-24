@@ -528,22 +528,6 @@
           },
           {
             "aliases": [
-              "John Terrence Kelly",
-              "Bill Murphy",
-              "Snake",
-              "Mr. Snake",
-              "Mr. Clark"
-            ],
-            "description": "Operating under the cover name John Clark, Kelly works as a civilian consultant for the CIA on a covert POW rescue mission. The same man once known as John Terrence Kelly, he lives aboard his boat Springer and mourns Pam Madden while preparing for the BOXWOOD GREEN operation.",
-            "id": "john-clark",
-            "name": "John Clark",
-            "reveal": {
-              "chapter": 13
-            },
-            "role": "protagonist"
-          },
-          {
-            "aliases": [
               "Sandy O-Toole",
               "Sandy"
             ],
@@ -704,7 +688,7 @@
             "role": "minor"
           },
           {
-            "description": "A CIA officer whose son Bobby died in Vietnam. He discusses BOXWOOD GREEN at Arlington Cemetery with Maxwell and Podulski and identifies Kelly as the SEAL who rescued his son.",
+            "description": "A CIA officer whose son Bobby died in Vietnam. He discusses BOXWOOD GREEN at Arlington Cemetery with Maxwell and Podulski.",
             "id": "james-greer",
             "name": "James Greer",
             "reveal": {
