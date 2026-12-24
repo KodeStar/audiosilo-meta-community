@@ -503,6 +503,338 @@
       }
     },
     "without-remorse": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A former Navy chief bosun's mate and UDT frogman and Navy Cross recipient, widowed seven months earlier when his wife Tish Patricia died in a tractor-trailer accident while pregnant. He owns a forty-foot diesel cruiser named Springer moored at Battery Island and is emerging from grief on the Chesapeake Bay.",
+            "id": "john-terrence-kelly",
+            "name": "John Terrence Kelly",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Pam"
+            ],
+            "description": "A young woman Kelly picks up hitchhiking on Memorial Day weekend. She bears scars from physical abuse and stays aboard his boat Springer. Kelly grows attached to her.",
+            "id": "pam-madden",
+            "name": "Pam Madden",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Sandy O-Toole",
+              "Sandy"
+            ],
+            "description": "A Johns Hopkins nurse who first speaks with Kelly after he wakes from shotgun wounds. She tells him Pam is missing and becomes a confidante as he recovers in the hospital.",
+            "id": "sandra-o-toole",
+            "name": "Sandra O-Toole",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Henry"
+            ],
+            "description": "A Baltimore drug dealer running a heroin operation with Tony Piaggi and Eddie. He is a primary figure in the city's drug trade.",
+            "id": "henry-tucker",
+            "name": "Henry Tucker",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An associate of Henry Tucker and a restaurant-owning drug distributor. He calls Angelo a rat and works alongside Eddie in Tucker's operation.",
+            "id": "tony-piaggi",
+            "name": "Tony Piaggi",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A violent man in Henry Tucker's crew who slaps Doris and participates in Angelo's killing. Eddie shoots Angelo with a .22 automatic while Billy looks on.",
+            "id": "billy",
+            "name": "Billy",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Eddie"
+            ],
+            "description": "An associate of Henry Tucker who shoots Angelo with a .22 automatic. He works with Tony Piaggi in Tucker's heroin distribution network.",
+            "id": "eddie-morello",
+            "name": "Eddie Morello",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A surgery professor whose yacht runs aground on a sandbar. Kelly tows it off and installs new propellers.",
+            "id": "sam-rosen",
+            "name": "Sam Rosen",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Sam Rosen's wife.",
+            "id": "sarah-rosen",
+            "name": "Sarah Rosen",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A homicide lieutenant in Baltimore's Western District. Kelly calls him to arrange a meeting to report Henry's operation.",
+            "id": "frank-allen",
+            "name": "Frank Allen",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A twenty-five-year-old pimp in New Orleans who took in Pam, became her first lover, then sold her time to other men.",
+            "id": "pierre-lamarck",
+            "name": "Pierre Lamarck",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A homicide lieutenant overseeing Pam Madden's case. He notes Kelly helped on the Gooding case and is not a suspect.",
+            "id": "emmet-ryan",
+            "name": "Emmet Ryan",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A twenty-five-year-old police officer, newly married, who discovers Kelly's shotgun-riddled Scout and finds Kelly alive but critically injured.",
+            "id": "chuck-monroe",
+            "name": "Chuck Monroe",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A USAF colonel shot down eight months earlier and reported killed with a published body photo. He is actually held at the SENDER GREEN POW camp and is being interrogated by a Soviet colonel.",
+            "id": "colonel-robin-zacharias",
+            "name": "Colonel Robin Zacharias",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A police officer directing a Coast Guard marijuana interdiction on Chesapeake Bay smugglers alongside quartermaster Oreza.",
+            "id": "mark-charon",
+            "name": "Mark Charon",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Kolya",
+              "Ivan"
+            ],
+            "description": "A Soviet air-defense colonel running interrogations of Colonel Zacharias at SENDER GREEN. He uses Zacharias's UC Berkeley thesis to psychologically break him.",
+            "id": "colonel-nikolay-grishanov",
+            "name": "Colonel Nikolay Grishanov",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Doris's pimp and abuser who serves as a sentry at the brownstone where Tucker's heroin is distributed. He is present at the I-95 handoff.",
+            "id": "rick",
+            "name": "Rick",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Doris"
+            ],
+            "description": "A woman controlled by Henry Tucker who serves as a drug mule. She is traumatized by abuse and witnessed Pam's death, remembering Pam brushing her hair after death.",
+            "id": "doris-brown",
+            "name": "Doris Brown",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA officer whose son Bobby died in Vietnam. He discusses BOXWOOD GREEN at Arlington Cemetery with Maxwell and Podulski.",
+            "id": "james-greer",
+            "name": "James Greer",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Dutch Maxwell"
+            ],
+            "description": "A Pentagon officer and Kelly's former commander. He identifies Kelly as the SEAL who rescued his son and discusses BOXWOOD GREEN.",
+            "id": "winslow-maxwell",
+            "name": "Winslow Maxwell",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Cas"
+            ],
+            "description": "Maxwell's colleague at the Pentagon whose son died over Haiphong. He advocates for rescuing the SENDER GREEN prisoners.",
+            "id": "casimir-podulski",
+            "name": "Casimir Podulski",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Marty Young"
+            ],
+            "description": "A Marine aviator at Quantico who hosts the rescue training under the BOXWOOD GREEN cover.",
+            "id": "general-martin-young",
+            "name": "General Martin Young",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA operations officer, former Station Budapest, brought in for the BOXWOOD GREEN rescue effort.",
+            "id": "bob-ritter",
+            "name": "Bob Ritter",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Senate aide and Henderson's classmate who holds Special Access clearance. He leaks information to an outside peace agency.",
+            "id": "walter-hicks",
+            "name": "Walter Hicks",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A White House staffer with Special Access clearance who leaks information to an outside peace agency against administration policy.",
+            "id": "peter-henderson",
+            "name": "Peter Henderson",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Marvin"
+            ],
+            "description": "A KGB illegal officer using the cover of an Aetna loss-control representative named Marvin Wilson. He meets Peter Henderson and passes film of the POW camp to the KGB.",
+            "id": "ivan-yegorov",
+            "name": "Ivan Yegorov",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The KGB rezident in Washington, DC. He meets Ritter at the National Zoo to propose a prisoner trade involving Colonel Grishanov.",
+            "id": "sergey-voloshin",
+            "name": "Sergey Voloshin",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Tucker's lieutenant named by Doris Brown as one of the men who killed Pam and forced her to watch.",
+            "id": "burt",
+            "name": "Burt",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Doris Brown's father, a recovering alcoholic. Sarah Rosen calls him to tell him Doris is alive after her rescue.",
+            "id": "raymond-brown",
+            "name": "Raymond Brown",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A victim examined by Lieutenant Ryan, killed by a knife through the heart. His murder is investigated by Ryan and Douglas and connects to the main drug-case thread.",
+            "id": "richard-oliver-farmer",
+            "name": "Richard Oliver Farmer",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A murder victim whose name surfaces alongside Richard Farmer in a Pittsburgh police tip received by Lieutenant Ryan, linking both to the drug-case killings.",
+            "id": "william-grayson",
+            "name": "William Grayson",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A woman found walking erratically on Postbox Road and arrested for drug possession. She tells police about a triple killing on a derelict boat and becomes a living witness.",
+            "id": "xantha-matthews",
+            "name": "Xantha Matthews",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00IO1KSDG",
+            "type": "community"
+          }
+        ],
+        "work": "without-remorse"
+      },
       "recaps": {
         "ending": "John Clark is alive aboard a sailboat recovering from his staged boating accident, serving as a CIA officer under James Greer and Bob Ritter with his identity concealed. He promises to return to Sandra O-Toole, who has left Johns Hopkins for a Virginia tidewater hospital on Sam Rosen's recommendation. Sam and Sarah Rosen remain alive and allied. Lieutenant Emmet Ryan suspects Kelly is the vigilante but cannot prove it, and considers the case closed. Colonel Grishanov has been exchanged and sent home to the USSR. Colonel Zacharias and the remaining American POWs remain captive at Hoa Lo Prison with their status restored but freedom unachieved. Peter Henderson's KGB leak remains unprosecuted; MacKenzie blocks a public trial for political reasons. Walter Hicks dies by suicide after Kelly confronts him with the SENDER GREEN death order. Henry Tucker's heroin network is dismantled with its key members dead.",
         "in_short": "John Terrence Kelly, a widowed former Navy diver living on his boat Springer on the Chesapeake Bay, takes in Pam Madden, a young woman. When Kelly is ambushed and Pam is found murdered, Kelly resolves on personal vengeance against Henry Tucker, the Baltimore heroin dealer who controlled her. Adopting the cover identity John Clark, Kelly wages a vigilante campaign against Tucker's crew while also serving as a civilian consultant on BOXWOOD GREEN, a covert mission to rescue American POWs held at the SENDER GREEN camp in North Vietnam. The rescue aborts when North Vietnamese reinforcements arrive, but Kelly exfiltrates with Soviet colonel Nikolay Grishanov as leverage. After Tucker murders Kelly's confidante Doris Brown and her father, Kelly kills Tucker and his remaining associates, then fakes his own death through substituted fingerprints and joins the CIA permanently as John Clark, vowing to return to nurse Sandra O-Toole.",
