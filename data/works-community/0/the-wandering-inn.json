@@ -2379,6 +2379,353 @@
         "work": "the-way-of-kings"
       }
     },
+    "the-way-of-shadows": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A young thief in the Warrens, close to Jarl and Doll Girl. While searching for money to pay guild dues, he witnesses Durzo Blint kill attackers and is discovered hiding beneath the floor.",
+            "id": "azoth",
+            "name": "Azoth",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A feared wet boy known for exceptional skill. After killing attackers in a tavern, he discovers Azoth hiding underneath and threatens him into keeping silent.",
+            "id": "durzo-blint",
+            "name": "Durzo Blint",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young member of the Warrens guild and a close companion of Azoth and Doll Girl. Like the other children, he lives under the pressure of the guild and its demands for dues.",
+            "id": "jarl",
+            "name": "Jarl",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young companion of Azoth and Jarl in the Warrens. The three children remain close while trying to survive the demands and violence of their guild.",
+            "id": "doll-girl",
+            "name": "Doll Girl",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The violent collector of dues for Azoth's guild. He beats children who cannot pay, making the search for money a matter of immediate concern for Azoth and his companions.",
+            "id": "rat",
+            "name": "Rat",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The head of the children's guild and Rat's superior. Ja'laliel interrupts Rat's beating of Azoth after Azoth defies the collector over his demands for Doll Girl.",
+            "id": "ja-laliel",
+            "name": "Ja'laliel",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The son of Regnus and Catrinna of House Gyre. His father is a potential rival for the throne, but refuses to pursue it because of the danger a struggle would pose to another claimant's family.",
+            "id": "logan",
+            "name": "Logan",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of House Gyre and Logan's father. Although a rival claimant to the throne, he refuses to seek it when he considers the deaths a succession struggle would bring.",
+            "id": "regnus",
+            "name": "Regnus",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Once betrothed to Regnus, she is now the prince's wife. Regnus still loves her, although he is married to Catrinna and has a son, Logan.",
+            "id": "nalia",
+            "name": "Nalia",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Regnus's wife and Logan's mother. Her husband belongs to House Gyre and has decided against advancing a rival claim to the throne.",
+            "id": "catrinna",
+            "name": "Catrinna",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Sa'kagé's Mistress of Pleasures and a member of its Nine. When Durzo reports on the succession, she proposes securing a military promotion through the incoming ruler.",
+            "id": "momma-k",
+            "name": "Momma K",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A member of the Sa'kagé Nine who oversees children's guilds and is known for cruelty. His challenge to Durzo ends with a guard disabled and Corbin uncertain about a supposed antidote.",
+            "id": "corbin-fishill",
+            "name": "Corbin Fishill",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A person whose name causes Durzo visible distress when it is mentioned during his encounter with Azoth. The reason for his reaction is not yet established.",
+            "id": "vonda",
+            "name": "Vonda",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A member of the Gyre household whom Regnus expects to teach Logan how to administer the family's affairs. Logan takes charge while his father departs for military command.",
+            "id": "wendel-north",
+            "name": "Wendel North",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The person who sent Solon to seek a Lord Gyre in connection with a prophecy. His instructions leave Solon uncertain whether the intended lord is Regnus or Logan.",
+            "id": "dorian",
+            "name": "Dorian",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A swordsman sent by Dorian to a Lord Gyre. After exposing flaws in Logan's training during a sparring match, he accepts the young lord's invitation to stay.",
+            "id": "solon-tofusin",
+            "name": "Solon Tofusin",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The supervisor of Rat's mission in Cenaria. He directs Rat to become Shinga and deliver the city to Rat's father, while urging him to break Azoth publicly.",
+            "id": "neph-dada",
+            "name": "Neph Dada",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A solicitor and nobleman who is a friend of Durzo. He agrees to establish a minor noble identity for Azoth and eventually provide him with training.",
+            "id": "rimbold-drake",
+            "name": "Rimbold Drake",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Rimbold Drake's daughter. Her father is a nobleman and solicitor who agrees to help Durzo establish a new identity for Azoth.",
+            "id": "serah",
+            "name": "Serah",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The new identity given to Azoth, Durzo Blint's apprentice. He is presented as a member of an eastern baron's family, with Rimbold Drake agreeing to help establish his position.",
+            "id": "kylar",
+            "name": "Kylar",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The lord general and a representative of the king. He asks Durzo to undertake covert work for the crown and threatens the apprentice when Durzo refuses.",
+            "id": "brant",
+            "name": "Brant",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The king's mage, who patrols the castle after a warning about Durzo. He senses a possible intruder near the stables before being incapacitated.",
+            "id": "fergund-sa-fasti",
+            "name": "Fergund Sa'fasti",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of Rimbold Drake's daughters. She finds Kylar awake as he recovers at the Drake household after Durzo staged the apparent death of his apprentice.",
+            "id": "ilena",
+            "name": "Ilena",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A daughter of Rimbold Drake and sister to Serah and Ilena. Kylar recovers in their household after his apparent death and takes up his new identity there.",
+            "id": "mags",
+            "name": "Mags",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Hu Gibbet's talented apprentice and a formidable fighter. Durzo compares her favorably with Kylar when the Nine enter him in the king's sword tournament.",
+            "id": "viridiana",
+            "name": "Viridiana",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A wet boy and the master of Viridiana. Durzo points to his talented apprentice when comparing her fighting ability with Kylar's preparations for the tournament.",
+            "id": "hu-gibbet",
+            "name": "Hu Gibbet",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A friend and former fellow student of Dorian and Solon, trained as a fighter and hoping to become a weaponsmith. He agrees to accompany Dorian and Curoch to Cenaria.",
+            "id": "feir",
+            "name": "Feir",
+            "reveal": {
+              "chapter": 28
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A guild leader seeking a place on the Nine. He threatens Momma K's niece to secure her support and demands Durzo Blint and the silver ka'kari.",
+            "id": "rising-guild-leader",
+            "name": "Rising guild leader",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The prince's younger sister. At the Jadwin party, he offers to arrange her marriage to Logan, saying she loves him and that the match could protect House Gyre.",
+            "id": "jenine",
+            "name": "Jenine",
+            "reveal": {
+              "chapter": 38
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The duchess of House Jadwin and the king's mistress. She has entrusted the king's globe to her maid and stabs the prince when he comes seeking it.",
+            "id": "trudana",
+            "name": "Trudana",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Khalidor's God-King. After learning of the prince's reported death and a bond with the ka'kari, he orders preparations accelerated and diverts ships toward Cenaria.",
+            "id": "garoth-ursuul",
+            "name": "Garoth Ursuul",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A figure directed by Garoth Ursuul to hasten a series of assassinations as Khalidor advances its plans for Cenaria.",
+            "id": "wrath",
+            "name": "Wrath",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The captain of the king's guard. He arrests Logan on a murder charge even though he believes him innocent, and his soldiers also seek Kylar.",
+            "id": "vin-arturian",
+            "name": "Vin Arturian",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A pirate piloting a transport hired by Khalidor. Witches help the vessel pass Cenarian warships by summoning a sea creature that destroys the ships.",
+            "id": "kaldrosa-wyn",
+            "name": "Kaldrosa Wyn",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A sergeant who frees trapped guards and leads resistance as the invaders attack. Kylar helps him and his men against Khalidoran soldiers.",
+            "id": "gamble",
+            "name": "Gamble",
+            "reveal": {
+              "chapter": 55
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Durzo and Momma K's daughter. Durzo knew he had a daughter but believed Vonda was her mother; Momma K concealed her own motherhood from him and the public. Uli is held in the Maw with Elene, and Kylar sets out to rescue them.",
+            "id": "uli",
+            "name": "Uli",
+            "reveal": {
+              "chapter": 61
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A figure who offers the dead Kylar a choice between passing onward and returning to life with the Night Angel's powers. The possible consequences for an afterlife remain uncertain.",
+            "id": "the-wolf",
+            "name": "The Wolf",
+            "reveal": {
+              "chapter": 67
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B002V0QKG0",
+            "type": "community"
+          }
+        ],
+        "work": "the-way-of-shadows"
+      }
+    },
     "the-way-we-live-now": {
       "characters": {
         "characters": [
