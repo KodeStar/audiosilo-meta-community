@@ -502,6 +502,58 @@
         "work": "without-fail"
       }
     },
+    "without-remorse": {
+      "recaps": {
+        "ending": "John Clark is alive aboard a sailboat recovering from his staged boating accident, serving as a CIA officer under James Greer and Bob Ritter with his identity concealed. He promises to return to Sandra O-Toole, who has left Johns Hopkins for a Virginia tidewater hospital on Sam Rosen's recommendation. Sam and Sarah Rosen remain alive and allied. Lieutenant Emmet Ryan suspects Kelly is the vigilante but cannot prove it, and considers the case closed. Colonel Grishanov has been exchanged and sent home to the USSR. Colonel Zacharias and the remaining American POWs remain captive at Hoa Lo Prison with their status restored but freedom unachieved. Peter Henderson's KGB leak remains unprosecuted; MacKenzie blocks a public trial for political reasons. Walter Hicks dies by suicide after Kelly confronts him with the SENDER GREEN death order. Henry Tucker's heroin network is dismantled with its key members dead.",
+        "in_short": "John Terrence Kelly, a widowed former Navy diver living on his boat Springer on the Chesapeake Bay, takes in Pam Madden, a young woman. When Kelly is ambushed and Pam is found murdered, Kelly resolves on personal vengeance against Henry Tucker, the Baltimore heroin dealer who controlled her. Adopting the cover identity John Clark, Kelly wages a vigilante campaign against Tucker's crew while also serving as a civilian consultant on BOXWOOD GREEN, a covert mission to rescue American POWs held at the SENDER GREEN camp in North Vietnam. The rescue aborts when North Vietnamese reinforcements arrive, but Kelly exfiltrates with Soviet colonel Nikolay Grishanov as leverage. After Tucker murders Kelly's confidante Doris Brown and her father, Kelly kills Tucker and his remaining associates, then fakes his own death through substituted fingerprints and joins the CIA permanently as John Clark, vowing to return to nurse Sandra O-Toole.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "John Terrence Kelly, a widowed former Navy diver living aboard his boat Springer on the Chesapeake Bay, takes in Pam Madden, a young woman. Kelly learns Pam was controlled by a Baltimore dealer named Henry, who killed another girl named Helen. Before Kelly can bring Pam to the police, he is ambushed and knocked unconscious, and Pam vanishes. Her body is later found in Druid Lake fountain, confirmed by fingerprints as Pam Madden. Kelly concludes Henry's people killed her, not random robbers as police believe, and resolves on personal vengeance.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "text": "Kelly recovers from shotgun wounds at Johns Hopkins under nurse Sandra O-Toole's care and returns to his island determined to hunt Pam's killers. Vice Admiral Maxwell recruits Kelly as a civilian consultant under the cover name John Clark for BOXWOOD GREEN, a covert rescue mission for American POWs held at SENDER GREEN in North Vietnam, including Colonel Robin Zacharias, officially listed as dead. Kelly fabricates weapons and, while building his case against Henry Tucker's network, confronts and kills Pierre Lamarck, a New Orleans pimp who exploited Pam, staging the death as a robbery.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "text": "Kelly wages a vigilante campaign against Tucker's drug crew, killing dealers including Archie, Jughead, Big Bob, Little Bob, and a street pusher known as Bandanna. He captures Rick, Tucker's sentry, killing him with a Ka-Bar knife, and rescues Doris Brown, an abused woman who witnessed Pam's death. Kelly takes Billy, Tucker's enforcer, to his boat and interrogates him in a recompression chamber, extracting details of Tucker's operation before leaving Billy brain-damaged. Baltimore police find no solid leads on the vigilante killings. Doris is placed in the care of Sandra O-Toole and Doctors Sam and Sarah Rosen.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "text": "Doris identifies Rick, Billy, Burt, and Henry as the men who killed Pam, tying Tucker to the murders. The Recon Marine team trains at Quantico under General Martin Young, and Kelly passes an infiltration test, joining the team as Mr. Clark. BOXWOOD GREEN is briefed as a mission to rescue twenty POWs from SENDER GREEN southwest of Haiphong, with medical evacuation via USS Ogden to Subic Bay. Air support comes from carriers Constellation and Enterprise plus Newport News shelling. Bob Ritter commits CIA support and briefs White House aide Roger MacKenzie. In London, White House staffer Peter Henderson meets KGB officer George Glazov and agrees to pass sensitive information to the Soviets.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "text": "The BOXWOOD GREEN team deploys aboard USS Ogden and Kelly inserts alone by sea sled to reconnoiter SENDER GREEN. He finds forty-four guards, four officers, and one Russian, plus roughly fifty newly arrived North Vietnamese troops digging in. Kelly aborts the mission, judging twenty-five Marines against a reinforced platoon without surprise hopeless, and exfiltrates alone while Colonel Grishanov, the Soviet officer interrogating Zacharias, is taken into NVA custody. Eddie Morello is killed in a staged drug bust protecting Tucker's organization. Baltimore Lieutenant Emmet Ryan receives a Pittsburgh tip linking the murders to a witness and begins to suspect Kelly is the vigilante.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "text": "Kelly returns to Baltimore after Doris Brown and her father Raymond are murdered in Pittsburgh by Tucker's crew. Grishanov is held at a CIA safe house near Winchester as leverage for the American POWs, and Ritter arranges an exchange through KGB rezident Sergey Voloshin. Kelly tracks down and kills Henry Tucker's remaining lieutenant Burt, then confronts Walter Hicks, the BOXWOOD GREEN leak, who dies by suicide. Kelly handcuffs Officer Chuck Monroe and leaves three rescued women, Paula, Maria, and Roberta, as witnesses. At the east Baltimore drug lab, Kelly kills Tucker, Tony Piaggi, and Mark Charon in a gun battle. Kelly capsizes his cruiser into a freighter's bow wave, survives with an air tank, and is hauled aboard a sailboat by Maxwell. His death is faked through substituted fingerprints and reported as a boating accident. Grishanov is exchanged and sent home. Kelly joins the CIA permanently as John Clark, aboard a sailboat recovering, vowing to return to Sandra O-Toole. Zacharias and the remaining POWs remain captive at Hoa Lo Prison with status restored but not freed.",
+            "through": {
+              "chapter": 37
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B00IO1KSDG",
+            "type": "community"
+          }
+        ],
+        "work": "without-remorse"
+      }
+    },
     "wives-and-daughters": {
       "characters": {
         "characters": [
