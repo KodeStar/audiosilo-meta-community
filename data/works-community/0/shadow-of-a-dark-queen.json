@@ -589,15 +589,6 @@
             "role": "supporting"
           },
           {
-            "description": "Logan's wife is alive in Garoth's custody, though others have believed her dead since the coup. Garoth refuses a request to surrender her for sacrifice.",
-            "id": "jenine-in-custody",
-            "name": "Jenine",
-            "reveal": {
-              "chapter": 48
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Logan's wife appears in his dream of their interrupted wedding night. He recalls believing that he could love her.",
             "id": "jenine",
             "name": "Jenine",
@@ -657,15 +648,6 @@
             "name": "The Wolf",
             "reveal": {
               "chapter": 46
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Jarl recognizes Viridiana as Vi, his former love, when she appears at the window. She shoots him, then takes Uli and removes Kylar's message and wedding earrings from the house.",
-            "id": "viridiana",
-            "name": "Viridiana",
-            "reveal": {
-              "chapter": 26
             },
             "role": "supporting"
           }
