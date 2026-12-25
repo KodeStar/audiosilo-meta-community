@@ -397,6 +397,288 @@
       }
     },
     "shadows-edge-brent-weeks": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Durzo Blint's former apprentice carries the black ka'kari. With Cenaria under occupation, he wants to leave with Elene and Uli and find a life away from killing.",
+            "id": "kylar-stern",
+            "name": "Kylar Stern",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A leader within the Sa'kagé, Momma K offers Kylar work against Garoth Ursuul after the coup. She has resources and connections in the occupied city.",
+            "id": "momma-k",
+            "name": "Momma K",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The God-King of Khalidor rules occupied Cenaria through fear and punishment. After an attempt on his life, he orders an inquiry into the black ka'kari and its possible bearer.",
+            "id": "garoth-ursuul",
+            "name": "Garoth Ursuul",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A servant of Garoth Ursuul, Neph Dada investigates the ka'kari. He suspects that a hidden seventh one, capable of negating magic, belongs to the Night Angel.",
+            "id": "neph-dada",
+            "name": "Neph Dada",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A baron whom Kylar watches while preparing for a job in occupied Cenaria.",
+            "id": "baron-kirof",
+            "name": "Baron Kirof",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A deadly agent of Garoth Ursuul who stops an assassination attempt against the God-King. His intervention leaves Garoth alive and the attackers dead.",
+            "id": "hu-gibbet",
+            "name": "Hu Gibbet",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Kylar's partner shares shelter with him and Uli after the coup. She wants them to leave together and asks Kylar to give up killing and violence as a condition of their new life.",
+            "id": "elene",
+            "name": "Elene",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A girl in Kylar and Elene's care, Uli grew up believing herself an orphan. She is the daughter of Durzo Blint and Momma K, and Kylar promised Durzo he would look after her.",
+            "id": "uli",
+            "name": "Uli",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Kylar's former master is believed dead. His training shaped Kylar's life as an assassin, and Kylar has promised him that Uli will be cared for.",
+            "id": "durzo-blint",
+            "name": "Durzo Blint",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Logan survives in the lowest pit of the Maw, surrounded by starving prisoners. He calls himself King but must conceal his humanity to endure the dangers of confinement.",
+            "id": "logan",
+            "name": "Logan",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A prisoner in the Maw's lowest pit, Lily advises Logan on how to survive among the other desperate inmates. The conditions leave both of them exposed to hunger and violence.",
+            "id": "lily",
+            "name": "Lily",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A healing mage and prophet, Dorian travels with Solon and Feir. His visions show possible futures, while his immersion in them is accompanied by worsening madness.",
+            "id": "dorian",
+            "name": "Dorian",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A mage and swordsman traveling with Dorian and Feir. His use of Curoch has left his hair growing white, and Dorian says the two of them must go north to the Screaming Winds.",
+            "id": "solon",
+            "name": "Solon",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A powerful fighter and mage traveling with Dorian and Solon. After raiders attack the group, Dorian tells Feir to follow Curoch south while the others head north.",
+            "id": "feir",
+            "name": "Feir",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Kylar's friend arranges a paid deception in occupied Cenaria and bribes guards to help Kylar's household leave. The plan calls for Kylar to impersonate Baron Kirof.",
+            "id": "jarl",
+            "name": "Jarl",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Hu Gibbet's apprentice failed to kill Kylar on her intended final contract. Garoth orders her to identify and kill the true leader of the Sa'kagé, promising training if she succeeds.",
+            "id": "vi",
+            "name": "Vi",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former pirate seeking work to support her injured husband, Kaldrosa applies to a brothel in the occupied city. She survived the sinking of a transport she piloted during the invasion.",
+            "id": "kaldrosa-wyn",
+            "name": "Kaldrosa Wyn",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A wounded former lord general, Brant offers Jarl and Momma K his military experience against Khalidor. He believes Logan and Jenine are dead and does not know what happened to his wife.",
+            "id": "brant",
+            "name": "Brant",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A gifted practitioner at the Chantry, Ariel has a strained relationship with her half-sister, the Speaker. She is sent to find a promising sister or another suitable married woman.",
+            "id": "ariel",
+            "name": "Ariel",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Dorian warns Solon that Kali is approaching the Screaming Winds. He fears that her arrival in Cenaria would help Garoth's sons create creatures for use against the resistance.",
+            "id": "kali",
+            "name": "Kali",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A nobleman at the resistance's country base, Drake knows Kylar and has worked with Jarl on plans for an uprising. He speaks with Kylar about rescuing Logan and his own missing daughter.",
+            "id": "rimbold-drake",
+            "name": "Rimbold Drake",
+            "reveal": {
+              "chapter": 42
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Logan's wife is alive in Garoth's custody, though others have believed her dead since the coup. Garoth refuses a request to surrender her for sacrifice.",
+            "id": "jenine-in-custody",
+            "name": "Jenine",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Logan's wife appears in his dream of their interrupted wedding night. He recalls believing that he could love her.",
+            "id": "jenine",
+            "name": "Jenine",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A rebel noblewoman seeking the throne, Logan's aunt offers a disguised Kylar payment to let Logan die. She then hires an assassin to kill the man she believes is Durzo.",
+            "id": "logans-aunt",
+            "name": "Logan's aunt",
+            "reveal": {
+              "chapter": 43
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A concubine of Garoth says that Kylar is her brother. She attacks Garoth on a balcony and falls to her death when his magic saves him.",
+            "id": "garoths-concubine",
+            "name": "Garoth's concubine",
+            "reveal": {
+              "chapter": 43
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A prisoner loyal to Logan, Nasher remains with him in the depths of the Maw. Kylar finds them both and returns for Nasher at Logan's insistence during their escape.",
+            "id": "nasher",
+            "name": "Nasher",
+            "reveal": {
+              "chapter": 53
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A renowned general and duelist, Garuwashi commands an army near the mountains. Feir finds himself exposed to its approaching horsemen after recovering Curoch.",
+            "id": "lantano-garuwashi",
+            "name": "Lantano Garuwashi",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The leader who assembled the rebel army claims the crown. Logan's return divides the nobles between rival claims just as the army prepares to face Garoth's forces.",
+            "id": "tara-grayson",
+            "name": "Tara Grayson",
+            "reveal": {
+              "chapter": 59
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A figure Kylar encounters after death, the Wolf warns him that his returns have a cost. He challenges Kylar's willingness to treat his repeated deaths lightly.",
+            "id": "the-wolf",
+            "name": "The Wolf",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jarl recognizes Viridiana as Vi, his former love, when she appears at the window. She shoots him, then takes Uli and removes Kylar's message and wedding earrings from the house.",
+            "id": "viridiana",
+            "name": "Viridiana",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B002V8DLIM",
+            "type": "community"
+          }
+        ],
+        "work": "shadows-edge-brent-weeks"
+      },
       "recaps": {
         "ending": "Garoth is dead, and Logan's forces have defeated his army with Lily's help. Logan is acclaimed king after having yielded his claim to Tara to prevent civil war; the political settlement remains uncertain. Lily goes toward the mountains, fearful of her hunger. Brant, Momma K and Rimbold Drake survive, but Jarl is dead. Kylar has lost an arm and is bound to Vi, who fled after his angry reaction. He intends to recover Curoch to fulfill his oath to the Wolf. Garuwashi holds the sword and plans to take Cenaria, with Feir in his service. At Durzo's grave, Kylar finds a letter showing that his master survived and warning him about the Wolf. Uli is headed to the Chantry; Elene was taken captive, and her final whereabouts are uncertain. Jenine travels toward Khalidor with Dorian following her. Dorian's prophetic gift is disabled, Solon's fate is unknown, and Neph Dada's plans remain unresolved.",
         "in_short": "Kylar tries to leave assassination behind with Elene and Uli, but Jarl's appeal to rescue Logan draws him back to occupied Cenaria. Vi kills Jarl and abducts Uli under Garoth's compulsion; Ariel takes Uli toward the Chantry, while Elene is captured during her search. Kylar rescues Logan, then joins Vi against Garoth. Vi breaks his control by binding herself to Kylar, and together they kill him. Lily turns against Khalidor's army, securing victory, and Logan is acclaimed king. Kylar has lost an arm and owes the Wolf Curoch, now held by Garuwashi, who plans to seize Cenaria. At Durzo's grave, Kylar finds a letter revealing that his master survived. Dorian follows the captive Jenine toward Khalidor.",
