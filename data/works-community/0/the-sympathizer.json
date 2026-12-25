@@ -1725,6 +1725,64 @@
         "work": "the-tenth-muse"
       }
     },
+    "the-terminal-list": {
+      "recaps": {
+        "ending": "James Reece completes his personal war against the conspiracy behind the RD4895 drug trial, the Afghanistan ambush, and the murders of his wife Lauren, daughter Lucy, and troop chief Boozer. The principals responsible - including Holder, Boykin, Agnon, Horn, Masood, Howard, Pilsner, Tedesco, J.D. Hartley, and Secretary Hartley - are all eliminated, along with the CJNG contract crew at the Tijuana house. At the Fishers Island house, Reece confronts the final trio: Ben Edwards, revealed as the inside co-conspirator who used Reece to kill loose ends for RD4895 profit; Steve Horn; and Secretary Lorraine Hartley. He kills all three, frees Katie Buranek from det-cord bondage, and burns the house. Katie escapes with Liz Riley, carrying a minicassette recorder and thumb drive containing the conspirators' admissions and Ben's emails and intelligence, tasked with setting the record straight for Reece's men and family. Liz Riley survives and waits at the airfield. Reece refuses to board the plane, tells Katie they killed him before his last deployment, and runs toward the marina for a secondary extraction; his ultimate fate is left unresolved. Secretary Hartley's Domestic Security Act and presidential ambitions remain unresolved following her death.",
+        "in_short": "Navy SEAL commander James Reece survives an ambush in Khost Province, Afghanistan, that kills his entire team, only to return home to Coronado and find his wife Lauren and daughter Lucy murdered in a home invasion. Convinced the ambush, the murders, the staged suicide of his troop chief Boozer, and the rare brain tumors afflicting his dead teammates are all connected, Reece launches a private war against the conspiracy behind them. Working through a kill list that includes defense officials, contractors, and intelligence figures, he eliminates each principal responsible for the RD4895 drug trial, the ambush, and his family's deaths. At a final confrontation on Fishers Island, he kills the last conspirators, frees journalist Katie Buranek, and sends her and pilot Liz Riley away with evidence of the conspiracy. Reece himself declines to escape and runs toward a marina, his fate unresolved.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Navy SEAL commander James Reece leads a team into Khost Province, Afghanistan, where an IED detonates and an ambush wipes out his unit. Reece survives with undiagnosed headaches and returns to Bagram Air Base under NCIS investigation. A neurosurgeon reveals that two deceased teammates had rare oligodendroglioma brain tumors and that Reece's own scan shows a similar mass. Secretary of Defense Lorraine Hartley orders Reece scapegoated for the ambush. Reece returns home to Coronado to surprise his wife Lauren and daughter Lucy, but finds the house surrounded by emergency vehicles. Lauren and Lucy have been killed in a home invasion, and Reece is taken into police custody, beaten and unable to learn his family's fate.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece concludes that Boozer's staged suicide was murder and begins investigating the conspiracy connecting the ambush, the tumors, and his family's murders. He establishes secure communications with investigative reporter Katie Buranek, whom he met at Bagram, using burner phones and Signal. Recovering data from an agent's hard drive, Reece identifies RD4895 as the drug behind the tumors and writes four names - Josh Holder, Marcus Boykin, Saul Agnon, and Steve Horn - on his daughter's crayon drawing as his kill list. A radicalized taxi driver named Humza Kamir ambushes Reece and Katie outside a Chinatown restaurant, and Reece kills him in self-defense. Katie reveals that Reece's late father was her family's CIA case officer who helped them escape Czechoslovakia, and Reece sends her to her brother's home in Angels Camp for safety.",
+            "through": {
+              "chapter": 34
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece begins eliminating his targets, killing Marcus Boykin in Wyoming and staging the death as a hunting accident. He travels to Palm Springs, captures Saul Agnon at a resort conference, tortures him for information, and kills him, staging the scene as a drug overdose. Under interrogation, Agnon reveals the full conspiracy: RD4895 was tested on Reece's SEAL troop through B12 shots in a Tactical Performance Study, and names Admiral Pilsner, Secretary Hartley, Mike Tedesco, and Josh Holder as participants. Agnon also identifies the next president as Secretary Hartley and names CJNG as contract labor. Reece updates his kill list to nine names and accepts Marco del Toro's offer of support for operations in Mexico.",
+            "through": {
+              "chapter": 43
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece leads a raid on a CJNG target house in Tijuana with Marco del Toro's support, killing nine targets. He then kills Imam Hammadi Masood at his mosque with a tomahawk, decapitating him and displaying the head on a gate spike as a message. Josh Holder is killed in his apartment and the death is staged as suicide. Mike Tedesco is lured to Admiral Pilsner's WARCOM office wearing a suicide vest; Reece detonates it remotely, killing both Tedesco and Pilsner. Reece leaves California by air with pilot Liz Riley, heading toward East Texas to lay low at her employer's ranch.",
+            "through": {
+              "chapter": 53
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece tracks Leonard Howard to the Florida Keys, kidnaps him, and kills him in a mangrove swamp in a ritualistic execution meant to send a message to remaining conspirators. Secretary Hartley holds a prime-time press conference, publicly labeling Reece a domestic terrorist responsible for the WARCOM bombing and other murders, and calls for the Domestic Security Act. She suspends Posse Comitatus by executive order and orders a SEAL team to apprehend Reece in New Hampshire. Katie Buranek watches the speech and is disgusted by the allegations against Reece.",
+            "through": {
+              "chapter": 62
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece travels to Fishers Island, New York, where he confronts the final conspirators: Ben Edwards, Steve Horn, and Secretary Lorraine Hartley. Edwards is revealed as the inside co-conspirator who used Reece to eliminate loose ends for RD4895 profit, holding Katie Buranek captive with det cord around her neck. Reece kills Edwards, Horn, and Hartley, frees Katie, and burns the house. Katie and Liz Riley escape in a borrowed aircraft with a minicassette recorder and thumb drive containing the conspirators' admissions and Ben's emails and intelligence. Reece refuses to board the plane, telling Katie they killed him before his last deployment, and runs toward a marina for a secondary extraction. His ultimate fate is left unresolved.",
+            "through": {
+              "chapter": 75
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B078SG5VPQ",
+            "type": "community"
+          }
+        ],
+        "work": "the-terminal-list"
+      }
+    },
     "the-terror-booktrack-edition": {
       "characters": {
         "characters": [
