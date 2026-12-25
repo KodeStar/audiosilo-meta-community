@@ -891,6 +891,275 @@
         "work": "rodrick-rules"
       }
     },
+    "rogue-lawyer": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A rogue criminal defense lawyer who carries a gun legally and lives in a rotating series of weekly motels reimbursed by the state. He takes the cases no other lawyer will, beginning with a capital murder trial in Milo, and relies on Partner, his armed driver, bodyguard, paralegal, and only friend.",
+            "id": "sebastian-rudd",
+            "name": "Sebastian Rudd",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Rudd's heavily armed driver, bodyguard, confidant, paralegal, and only friend. Partner wears black suits and earned Rudd's loyalty after a jury acquitted him of killing an undercover narcotics officer; off-duty police officers have tried to kill him twice.",
+            "id": "partner",
+            "name": "Partner",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An eighteen-year-old brain-damaged dropout charged with the capital murder of two young girls in Milo. Rudd's client, he maintains his innocence while the town, the prosecutor, and the media press for a conviction and execution.",
+            "id": "gardy-baker",
+            "name": "Gardy Baker",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The former boyfriend of the Fentress girls' mother and the last person seen near the girls before they were killed. Rudd suspects him of the murders as an act of revenge, though the charge has not yet been proven in court.",
+            "id": "jack-peeley",
+            "name": "Jack Peeley",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "George Scanlon"
+            ],
+            "description": "A wealthy death-row inmate whose execution is scheduled for the evening. Convicted of arranging the killing of Judge Nagy, he has run his businesses from behind bars for six years. Rudd has represented him for six years.",
+            "id": "link-scanlon",
+            "name": "Link Scanlon",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A career hitman who carried out the killing of Judge Nagy on Link Scanlon's order. He talked too much and the police had a wire, and he was later found dead on death row.",
+            "id": "knuckles",
+            "name": "Knuckles",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A tough law-and-order judge who hated drugs and was about to sentence two of Link Scanlon's henchmen, one his cousin, to long prison terms. Link arranged his killing through a hitman.",
+            "id": "judge-nagy",
+            "name": "Judge Nagy",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A cage-fight referee who is beaten unconscious by Tadeo Zapate immediately after a bout decision goes against the fighter. King is rushed to the hospital and Tadeo is jailed for the attack.",
+            "id": "sean-king",
+            "name": "Sean King",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A bantamweight cage fighter on an eleven-win streak and Rudd's client, in whom Rudd owns a quarter share of career earnings. His brother Miguel, manager Norberto, and trainer Oscar make up his team.",
+            "id": "tadeo-zapate",
+            "name": "Tadeo Zapate",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Tadeo Zapate's brother and sparring partner, part of the fighter's training team and inner circle.",
+            "id": "miguel-zapate",
+            "name": "Miguel Zapate",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Tadeo Zapate's mother, who emigrated from El Salvador decades ago. She attends her son's first court appearance with relatives.",
+            "id": "mrs-zapate",
+            "name": "Mrs. Zapate",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The prosecutor in Gardy Baker's capital murder trial in Milo. Up for reelection, he is eager to secure a conviction and keep the satanic-cult narrative alive in the case.",
+            "id": "dan-huver",
+            "name": "Dan Huver",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The presiding judge in Gardy Baker's capital murder trial in Milo. He tolerates Gardy's refusal to stand after Rudd warns of appeal issues.",
+            "id": "judge-kaufman",
+            "name": "Judge Kaufman",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Army veteran and Rudd's client who fired his registered gun at a SWAT team during a predawn raid on the wrong house, believing the officers were criminals. His wife Kitty was killed in the raid and he faces an attempted-murder charge.",
+            "id": "doug-renfro",
+            "name": "Doug Renfro",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Doug Renfro's wife, killed during a predawn SWAT raid on the wrong house. She was shot multiple times while wearing white pajamas and died at the scene.",
+            "id": "kitty-renfro",
+            "name": "Kitty Renfro",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Domestic Relations Court judge who hears Judith's petition to terminate Rudd's visitation rights.",
+            "id": "judge-leef",
+            "name": "Judge Stanley Leef",
+            "reveal": {
+              "chapter": 44
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A thirty-year veteran police officer who serves as a source for Rudd, providing information during the trial.",
+            "id": "nate-spurio",
+            "name": "Nate Spurio",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Rudd's ex-wife and a lawyer who is the custodial parent of their son Starcher. She left Rudd for another woman and now runs a monthly drinks ritual with him while litigating their parental dispute.",
+            "id": "judith-whitly",
+            "name": "Judith Whitly",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Rudd and Judith's eight-year-old son, a second grader reading well above grade level. He splits his time between Judith and Rudd under a custody arrangement, with Rudd named as his father on the birth certificate.",
+            "id": "starcher-whitly",
+            "name": "Starcher Whitly",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Starcher's second-grade teacher. Rudd asks her to dinner and she declines.",
+            "id": "naomi-tarrant",
+            "name": "Naomi Tarrant",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The judge presiding over Tadeo Zapate's murder trial. She oversees jury selection and denies a change of venue, earning the nickname Go Slow.",
+            "id": "janet-fabineau",
+            "name": "Janet Fabineau",
+            "reveal": {
+              "chapter": 98
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The City's chief prosecutor, overseeing high-profile cases including Link Scanlon's execution. He is eager for publicity and protective of his conviction record.",
+            "id": "max-mancini",
+            "name": "Max Mancini",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A thirty-one-year-old drifter and petty thief named as the prime suspect in the abduction of Jiliana Kemp. He selects Rudd as his lawyer during police questioning.",
+            "id": "arch-swanger",
+            "name": "Arch Swanger",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The pregnant daughter of Assistant Chief Roy Kemp, abducted while leaving a hospital nine months earlier and never heard from again. Her fate drives much of the police investigation.",
+            "id": "jiliana-kemp",
+            "name": "Jiliana Kemp",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The City's assistant chief of police and father of abducted Jiliana Kemp. He leads the family's push to find his missing daughter.",
+            "id": "roy-kemp",
+            "name": "Roy Kemp",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A homicide detective nearing retirement who has never charged the wrong suspect. He leads the investigation into the abduction of Jiliana Kemp and concludes there is not yet enough evidence to indict Arch Swanger.",
+            "id": "landy-reardon",
+            "name": "Landy Reardon",
+            "reveal": {
+              "chapter": 55
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A thug working for the escaped death-row inmate Link Scanlon. He confronts Rudd at the courthouse demanding a hundred-thousand-dollar refund and gives him thirty days to raise the cash.",
+            "id": "fango",
+            "name": "Fango",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of Link Scanlon's thugs. He accompanies Fango to confront Rudd at the courthouse and is incapacitated by Partner during the scuffle.",
+            "id": "razor",
+            "name": "Razor",
+            "reveal": {
+              "chapter": 75
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B011PVXK90",
+            "type": "community"
+          }
+        ],
+        "work": "rogue-lawyer"
+      }
+    },
     "rogue-protocol": {
       "characters": {
         "characters": [
