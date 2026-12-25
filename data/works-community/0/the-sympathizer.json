@@ -1900,18 +1900,6 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Katie Buranek"
-            ],
-            "description": "Reporter and Reece's secure-communications partner, first met at Bagram Air Base under the name Katie Buranek. She reveals that Reece's late father was her family's CIA case officer who helped them escape Czechoslovakia, and Reece sends her to her brother's home in Angels Camp for safety.",
-            "id": "katie-parker",
-            "name": "Katie Parker",
-            "reveal": {
-              "chapter": 34
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A Southern California imam tied to ISIS funding and the Pakistani Taliban. Ben Edwards identifies him as the connection who arranged the Afghanistan ambush with Captain Leonard Howard.",
             "id": "hammadi-masood",
             "name": "Hammadi Izmail Masood",
