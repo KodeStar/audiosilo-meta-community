@@ -1033,7 +1033,7 @@
             "role": "minor"
           },
           {
-            "description": "The Domestic Relations Court judge who hears Judith's petition to terminate Rudd's visitation rights. He denies the petition, preserving Rudd's access to Starcher with conditions.",
+            "description": "The Domestic Relations Court judge who hears Judith's petition to terminate Rudd's visitation rights.",
             "id": "judge-leef",
             "name": "Judge Stanley Leef",
             "reveal": {
@@ -1042,7 +1042,7 @@
             "role": "minor"
           },
           {
-            "description": "A thirty-year veteran police officer who serves as a source for Rudd, providing information during the trial. He later relays the Tadeo Zapate plea offer.",
+            "description": "A thirty-year veteran police officer who serves as a source for Rudd, providing information during the trial.",
             "id": "nate-spurio",
             "name": "Nate Spurio",
             "reveal": {
@@ -1069,7 +1069,7 @@
             "role": "supporting"
           },
           {
-            "description": "Starcher's second-grade teacher. Rudd asks her to dinner and she declines, then later testifies at his visitation hearing that the playground incident involving Starcher was a minor misunderstanding.",
+            "description": "Starcher's second-grade teacher. Rudd asks her to dinner and she declines.",
             "id": "naomi-tarrant",
             "name": "Naomi Tarrant",
             "reveal": {
