@@ -1726,6 +1726,216 @@
       }
     },
     "the-terminal-list": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Lieutenant Commander in the U.S. Navy SEALs and commander of a special operations team. After his unit is wiped out in an ambush in Khost Province, Afghanistan, he survives with undiagnosed headaches and a growing suspicion that higher authority ordered the mission. He blames himself for the loss of his men.",
+            "id": "james-reece",
+            "name": "James Reece",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Reece's seasoned troop chief who survives the Khost ambush in Afghanistan. He accompanies Reece up the hill during the engagement and later visits Reece in the hospital at Bagram Air Base, sharing what he knows about the investigation into the ambush.",
+            "id": "boozer",
+            "name": "Boozer",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An operator on Reece's SEAL team. Reece finds him dying from fatal wounds after the Khost ambush and stays with him until an air strike hits the compound. He does not survive the ambush.",
+            "id": "donny-mitchell",
+            "name": "Donny Mitchell",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lieutenant Colonel in the Army Reserve and a neurosurgeon. He shows Reece CT scans revealing that two deceased teammates had rare oligodendroglioma brain tumors and that Reece's own scan shows a similar mass, recommending Reece visit his La Jolla clinic upon return.",
+            "id": "peter-ohalloran",
+            "name": "Peter O'Halloran",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Secretary of Defense and a likely Democratic presidential nominee. She orders Admiral Pilsner to blame Commander Reece for the ambush in Afghanistan and to bring charges against him, determined to make Reece the scapegoat for the mission's failure.",
+            "id": "lorraine-hartley",
+            "name": "Lorraine Hartley",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Admiral and commander of WARCOM, overseeing all U.S. Navy SEALs. At the direction of Secretary Hartley, he moves to blame Commander Reece for the Afghanistan ambush and presses for charges, clearance revocation, and Trident removal.",
+            "id": "gerald-pilsner",
+            "name": "Gerald Pilsner",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Captain and JAG officer at WARCOM. During the proceedings against Commander Reece, he objects that charges cannot precede investigation, appearing to defend Reece's procedural rights within the military justice system.",
+            "id": "leonard-howard",
+            "name": "Leonard Howard",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Head of Capstone Capital, a private equity fund, and a wealthy former Stanford quarterback. He meets with Saul Agnon to review the Afghanistan ambush and orders that Commander Reece be killed and staged as a home invasion robbery.",
+            "id": "steve-horn",
+            "name": "Steve Horn",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Horn's lieutenant and attorney at Capstone Capital. He meets with Horn to review the ambush results and reports on the conspiracy's operations, including plans to eliminate a doctor who discovered brain tumors.",
+            "id": "saul-agnon",
+            "name": "Saul Agnon",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Reece's closest friend and former BUD/S classmate and teammate. He picks Reece up at NAS North Island after Reece returns from Afghanistan and works for intelligence agencies off the books, offering support during Reece's time of crisis.",
+            "id": "ben-edwards",
+            "name": "Ben Edwards",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Investigative reporter whom Reece met at Bagram Air Base. She helps Reece establish a secure communication channel using burner phones and Signal, and warns him that he may have been meant to die alongside his family.",
+            "id": "katie-buranek",
+            "name": "Katie Buranek",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Former congressman and husband of Secretary of Defense Lorraine Hartley. He discusses the Project with Steve Horn at Capstone Capital and is involved in activating an asset to eliminate Reece.",
+            "id": "jd-hartley",
+            "name": "J.D. Hartley",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Physician at Balboa Naval Medical Center who cleared Reece for medical return despite his condition. He tells Reece that a DOD security figure threatened his family and ordered him to clear Reece regardless, and provides a card for DCIS Special Agent Josh Holder.",
+            "id": "paul-russell",
+            "name": "Paul Russell",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "DCIS special agent whose business card Dr. Paul Russell gives to Reece. He may be connected to the conspiracy against Reece, though his exact role is unclear at this point.",
+            "id": "josh-holder",
+            "name": "Josh Holder",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Business consultant and fixer known as 1D, with ties to Southern California political and entertainment figures. He helped fund the Project, a PTSD-blocking neuro-pathway beta-blocker outlined by Steve Horn, and is connected to the Hartleys and Horn.",
+            "id": "mike-tedesco",
+            "name": "Mike Tedesco",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Wealthy Mexican-American businessman with dual citizenship and a close friend of Reece. He finds Reece at the graveside after the funerals and takes him away in a Maybach, promising to help find those responsible for the deaths of Reece's family and team.",
+            "id": "marco-del-toro",
+            "name": "Marco del Toro",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Conspiracy associate tied to Holder, Agnon, and Horn through emails recovered from Holder's hard drive. The emails discuss the Project and RD4895, linking him to the neuro-pathway beta-blocker program behind the brain tumors.",
+            "id": "marcus-boykin",
+            "name": "Marcus Boykin",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Radicalized taxi driver from Lahore recruited by an unnamed handler. He receives a kill package containing a target description, photos, and a Pietro Beretta handgun, and is assigned to kill a man associated with a white Toyota Land Cruiser.",
+            "id": "humza-kamir",
+            "name": "Humza Kamir",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Private pilot and former Army aviator whom Reece saved in Najaf when her OH-58D helicopter was shot down. She now flies privately for a Texas oil tycoon and offers Reece help by Signal after he reaches out to her.",
+            "id": "liz-riley",
+            "name": "Liz Riley",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Southern California imam tied to ISIS funding and the Pakistani Taliban. Ben Edwards identifies him as the connection who arranged the Afghanistan ambush with Captain Leonard Howard.",
+            "id": "hammadi-masood",
+            "name": "Hammadi Izmail Masood",
+            "reveal": {
+              "chapter": 48
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Private rifle range owner in Alpine, California, and a former shooter in Southeast Arabia. He aids Reece's escape by transferring Marco's money and Reece's gear to a Polaris Ranger and arranging an aircraft pickup.",
+            "id": "clint-harris",
+            "name": "Clint Harris",
+            "reveal": {
+              "chapter": 55
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Former SEAL like a brother to Reece and boat captain of the Protector Tauranga. Reece contacts him through his sister Victoria to arrange extraction, and Hastings pilots Reece from New York to Fishers Island Sound.",
+            "id": "raife-hastings",
+            "name": "Raife Hastings",
+            "reveal": {
+              "chapter": 67
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B078SG5VPQ",
+            "type": "community"
+          }
+        ],
+        "work": "the-terminal-list"
+      },
       "recaps": {
         "ending": "James Reece completes his personal war against the conspiracy behind the RD4895 drug trial, the Afghanistan ambush, and the murders of his wife Lauren, daughter Lucy, and troop chief Boozer. The principals responsible - including Holder, Boykin, Agnon, Horn, Masood, Howard, Pilsner, Tedesco, J.D. Hartley, and Secretary Hartley - are all eliminated, along with the CJNG contract crew at the Tijuana house. At the Fishers Island house, Reece confronts the final trio: Ben Edwards, revealed as the inside co-conspirator who used Reece to kill loose ends for RD4895 profit; Steve Horn; and Secretary Lorraine Hartley. He kills all three, frees Katie Buranek from det-cord bondage, and burns the house. Katie escapes with Liz Riley, carrying a minicassette recorder and thumb drive containing the conspirators' admissions and Ben's emails and intelligence, tasked with setting the record straight for Reece's men and family. Liz Riley survives and waits at the airfield. Reece refuses to board the plane, tells Katie they killed him before his last deployment, and runs toward the marina for a secondary extraction; his ultimate fate is left unresolved. Secretary Hartley's Domestic Security Act and presidential ambitions remain unresolved following her death.",
         "in_short": "Navy SEAL commander James Reece survives an ambush in Khost Province, Afghanistan, that kills his entire team, only to return home to Coronado and find his wife Lauren and daughter Lucy murdered in a home invasion. Convinced the ambush, the murders, the staged suicide of his troop chief Boozer, and the rare brain tumors afflicting his dead teammates are all connected, Reece launches a private war against the conspiracy behind them. Working through a kill list that includes defense officials, contractors, and intelligence figures, he eliminates each principal responsible for the RD4895 drug trial, the ambush, and his family's deaths. At a final confrontation on Fishers Island, he kills the last conspirators, frees journalist Katie Buranek, and sends her and pilot Liz Riley away with evidence of the conspiracy. Reece himself declines to escape and runs toward a marina, his fate unresolved.",
