@@ -4093,6 +4093,300 @@
       }
     },
     "savage-son": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "James Donovan",
+              "Richard Connell",
+              "Phil Bucklew"
+            ],
+            "description": "A former Navy SEAL commander and CIA Ground Branch officer recovering from benign brain tumor surgery at a lakeside cabin in Montana. He is grieving his wife Lauren and daughter Lucy, killed nearly two years earlier, and still has two men he plans to kill.",
+            "id": "james-reece",
+            "name": "James Reece",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Utilivu"
+            ],
+            "description": "Reece's college friend and former SEAL teammate, son of the Hastings ranch family. He owns Kumba Ranch in Montana and is Reece's closest ally during his recovery.",
+            "id": "raife-hastings",
+            "name": "Raife Hastings",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A journalist at the Fox News D.C. desk and Reece's friend who helped expose the prior conspiracy.",
+            "id": "katie-buranek",
+            "name": "Katie Buranek",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Thorn"
+            ],
+            "description": "Annika's father, former Marine, former U.S. Senator, and energy billionaire. He offers Washington connections, and warns Reece about the CIA.",
+            "id": "tim-thornton",
+            "name": "Tim Thornton",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Raife's father and Annika's father-in-law, a former Selous Scout and ranch patriarch.",
+            "id": "jonathan-hastings",
+            "name": "Jonathan Hastings",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jonathan's wife and Raife's mother, an experienced defender from the Rhodesian Bush War.",
+            "id": "caroline-hastings",
+            "name": "Caroline Hastings",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Annika Grace Thornton"
+            ],
+            "description": "Thorn's daughter, pregnant.",
+            "id": "annika-hastings",
+            "name": "Annika Hastings",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Raife's younger sister in Romania, a possible Christmas visitor.",
+            "id": "hanna-hastings",
+            "name": "Hanna Hastings",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Adrian Volkov"
+            ],
+            "description": "A former CIA officer now working as a paid asset for Ivan Zharkov in Saint Petersburg. He immediately requests James Reece's death as his first order.",
+            "id": "oliver-grey",
+            "name": "Oliver Grey",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Pakhan",
+              "the Colonel",
+              "Puppet Master"
+            ],
+            "description": "He is the Pakhan of the Tambov Bratva in St. Petersburg.",
+            "id": "ivan-zharkov",
+            "name": "Ivan Zharkov",
+            "reveal": {
+              "chapter": 2
+            }
+          },
+          {
+            "description": "Deputy director of SVR Directorate S and Ivan Zharkov's son, touring mines in the Central African Republic with Dobrynin.",
+            "id": "aleksandr-zharkov",
+            "name": "Aleksandr Zharkov",
+            "reveal": {
+              "chapter": 2
+            }
+          },
+          {
+            "description": "A bratok and former paratrooper who interrogated an American in Argentina.",
+            "id": "dimitry-mashkov",
+            "name": "Dimitry Mashkov",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Oliver Grey's administrative assistant in Saint Petersburg, a widow who dotes on him.",
+            "id": "svetlana",
+            "name": "Svetlana",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Russia's representative in the Central African Republic who meets Aleksandr Zharkov at Bangui airport.",
+            "id": "roman-dobrynin",
+            "name": "Roman Dobrynin",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An SVR illegal operating under cover in Washington; his source inside the White House is the president's chief of staff, and he supplies intelligence to Aleksandr Zharkov on Medny Island.",
+            "id": "larue",
+            "name": "Grant Larue",
+            "reveal": {
+              "chapter": 71
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reece's CIA boss, director of the Special Activities Division.",
+            "id": "vic-rodriguez",
+            "name": "Vic Rodriguez",
+            "reveal": {
+              "chapter": 37
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former army OH-58 Kiowa pilot rescued by Reece in Najaf, Iraq, now medically retired and working for Thorn. She is close to Reece and Lauren.",
+            "id": "liz-riley",
+            "name": "Liz Riley",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A retired CIA officer and former Moscow station chief who relays the SVR warning about the Montana hit to Vic Rodriguez.",
+            "id": "craig-flynn",
+            "name": "Craig Flynn",
+            "reveal": {
+              "chapter": 37
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Eli"
+            ],
+            "description": "Reece's longtime friend and combat medic, a former Navy corpsman attached to SDV-1, fluent in Arabic, Swedish, French, and English.",
+            "id": "elias-malick",
+            "name": "Elias Malick",
+            "reveal": {
+              "chapter": 62
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Farkus"
+            ],
+            "description": "A retired RECCE team member and Advanced Force Operations specialist, an expert free-fall parachutist who works for Raife's outfitting business.",
+            "id": "sean-fleming",
+            "name": "Sean Fleming",
+            "reveal": {
+              "chapter": 64
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A retired SEAL and IED casualty from Yemen, handler of the Belgian Malinois Edo, who runs Devine K9s and founded Rescue 22.",
+            "id": "devan-blanding",
+            "name": "Devan Blanding",
+            "reveal": {
+              "chapter": 64
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Chavez y Chavez",
+              "Chavez"
+            ],
+            "description": "A former SEAL from Team Five and custom knife maker, medically retired after being shot in an ambush in Iraq.",
+            "id": "lawrence-chiaverini",
+            "name": "Lawrence Chiaverini",
+            "reveal": {
+              "chapter": 64
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA SSO targeting officer from the Counterterrorism Center who briefs the assaulters on the Medny Island target.",
+            "id": "nicole-phan",
+            "name": "Nicole Phan",
+            "reveal": {
+              "chapter": 57
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA Russian Desk analyst from the Directorate of Analysis who discusses plausible deniability with Reece at the base bar.",
+            "id": "andy-danreb",
+            "name": "Andy Danreb",
+            "reveal": {
+              "chapter": 57
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Army Ranger troop sergeant major who knew Rangers killed with Reece's troop in Afghanistan and issues the warning order for the Medny Island mission.",
+            "id": "christian-holloway",
+            "name": "Christian Holloway",
+            "reveal": {
+              "chapter": 57
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Wagner Group captain and former GRU spetsnaz captain who leads a seven-man ambush team against the American rescuers on Medny Island.",
+            "id": "karyavin-vasilievich",
+            "name": "Karyavin Vasilievich",
+            "reveal": {
+              "chapter": 72
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Koryak spetsnaz veteran and Aleksandr Zharkov's assistant who handles dogs and weapons and favors a traditional bow.",
+            "id": "sergei",
+            "name": "Sergei",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "minor"
+          },
+          {
+            "description": "President Grimes's chief of staff and gatekeeper, who blocked the Medny Island rescue mission to avoid war with Russia, ordered NDAs.",
+            "id": "reginald-pyne",
+            "name": "Reginald Pyne",
+            "reveal": {
+              "chapter": 58
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:1508299625",
+            "type": "community"
+          }
+        ],
+        "work": "savage-son"
+      },
       "recaps": {
         "ending": "James Reece is an active CIA Ground Branch officer in transit to the Central African Republic to kill Nizar Kattan, with his brain tumor status unresolved and his whereabouts unknown after the dacha confrontation. Ivan Zharkov is alive, bound by agreement to provide passage and intelligence, under warning of bloodline erasure if he betrays Reece. Raife Hastings is rescued and extracted from Russia, mourning Hanna. Katie Buranek is alive in Alexandria, last contacted through Jonathan Hastings's message Semper. Liz Riley is alive as the rescue-team pilot. Oliver Grey and Aleksandr Zharkov are dead. Grant Larue and Reginald Pyne's collusion remains unresolved.",
         "in_short": "James Reece recovers at the Hastings ranch in Montana when Russian mafia hit teams, sanctioned by Pakhan Ivan Zharkov, target him and his friend Raife Hastings. After the ranch attack is repelled, Reece learns that Aleksandr Zharkov, Ivan's son and an SVR officer who hunts humans for sport, has abducted Raife's sister Hanna to Medny Island. Reece joins the CIA Ground Branch, leads a private rescue team to the island, kills Aleksandr, and discovers Hanna's head preserved as a trophy. Reece then treks across Siberia to Ivan Zharkov's dacha, kills Oliver Grey, and secures passage to Africa to hunt his remaining target, Nizar Kattan.",
