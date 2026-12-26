@@ -4095,7 +4095,7 @@
     "savage-son": {
       "recaps": {
         "ending": "James Reece is an active CIA Ground Branch officer in transit to the Central African Republic to kill Nizar Kattan, with his brain tumor status unresolved and his whereabouts unknown after the dacha confrontation. Ivan Zharkov is alive, bound by agreement to provide passage and intelligence, under warning of bloodline erasure if he betrays Reece. Raife Hastings is rescued and extracted from Russia, mourning Hanna. Katie Buranek is alive in Alexandria, last contacted through Jonathan Hastings's message Semper. Liz Riley is alive as the rescue-team pilot. Oliver Grey and Aleksandr Zharkov are dead. Grant Larue and Reginald Pyne's collusion remains unresolved.",
-        "in_short": "James Reece recovers at the Hastings ranch in Montana when Russian mafia hit teams, sanctioned by Pakhan Ivan Zharkov, target him and his friend Raife Hastings. After the ranch attack is repelled, Reece learns that Aleksandr Zharkov, Ivan's son and an SVR officer who hunts humans for sport, has abducted Raife's sister Hanna to Medny Island. Reece joins the CIA Ground Branch, leads a private rescue team to the island, kills Aleksandr, and rescues Raife, but discovers Hanna's head preserved as a trophy. Reece then treks across Siberia to Ivan Zharkov's dacha, kills Oliver Grey, and secures passage to Africa to hunt his remaining target, Nizar Kattan.",
+        "in_short": "James Reece recovers at the Hastings ranch in Montana when Russian mafia hit teams, sanctioned by Pakhan Ivan Zharkov, target him and his friend Raife Hastings. After the ranch attack is repelled, Reece learns that Aleksandr Zharkov, Ivan's son and an SVR officer who hunts humans for sport, has abducted Raife's sister Hanna to Medny Island. Reece joins the CIA Ground Branch, leads a private rescue team to the island, kills Aleksandr, and discovers Hanna's head preserved as a trophy. Reece then treks across Siberia to Ivan Zharkov's dacha, kills Oliver Grey, and secures passage to Africa to hunt his remaining target, Nizar Kattan.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
@@ -4142,7 +4142,7 @@
           },
           {
             "scope": "book",
-            "text": "The rescue team jumps onto Medny Island. Hanna Hastings is confirmed dead, her head preserved in a formaldehyde jar as a trophy for her brother Raife, who is captive on the island.",
+            "text": "The rescue team jumps onto Medny Island.",
             "through": {
               "chapter": 67
             }
