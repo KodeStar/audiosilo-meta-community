@@ -2097,6 +2097,83 @@
           }
         ],
         "work": "true-believer-jack-carr"
+      },
+      "recaps": {
+        "ending": "President Zubarev of Russia is assassinated by Tasho al-Shishani's long-range shot at the Boffo Colonnade in Odessa, while President Grimes of the United States survives. Freddy Strain is killed by close-in FSO sniper Gregory Isay, whom Freddy then shoots dead. Reece reverses the Novichok dispersal fan in the catacombs beneath the colonnade, containing the toxin and neutralizing the Syrian chemical cell. General Qusim Yedid is captured by SEAL Team aboard his yacht and held in American custody. Reece kills Vasili Andrenov and his security chief Yuri Vatutin with an RPG-32 strike in Basel, with Mohammed Farooq providing the diversion. Stewart McGovern is arrested, and Senators Bolls and Stanton cooperate with investigators; Stanton resigns. Mo remains at large and wanted for Andrenov's death. Katie Buranek continues her journalism career, last seen on Fox News Sunday. Liz Riley and Marco del Toro survive as allies from earlier books. Joanie Strain raises Freddy's children, supported by the Samuel Strain Special Needs Trust anonymously funded by Reece's reward money. Reece's own whereabouts, health, and possible CIA service under Vic Rodriguez remain unresolved.",
+        "in_short": "James Reece, a former SEAL Team Seven commander dying of a brain tumor, sails alone across the Atlantic after completing a revenge campaign against the men who killed his team, his pregnant wife Lauren, and their daughter Lucy. He finds sanctuary at a Mozambique safari camp, then accepts a CIA deal to hunt down terrorist Amin Nawaz and a rogue asset named Mo. Reece kills Nawaz in Tirana, but uncovers a deeper conspiracy: retired GRU colonel Vasili Andrenov has turned CIA analyst Oliver Grey into a mole and is plotting to assassinate the Russian president at a speech in Odessa using long-range snipers and a Novichok nerve-agent attack. Reece thwarts the chemical attack but his partner Freddy Strain is killed. Reece tracks Andrenov to Basel and kills him with an RPG strike. Mo escapes and remains wanted. Reece anonymously funds a special needs trust for Freddy's family with his Nawaz reward money, then disappears, his health and future unresolved.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously in the Terminal List series: James Reece is a former SEAL Team Seven commander whose team was ambushed and killed in Afghanistan. His pregnant wife Lauren and their daughter Lucy were murdered as part of the same conspiracy. Reece completed a one-man revenge campaign against the conspirators behind the ambush. Now terminally ill with a brain tumor, he sails alone across the Atlantic aboard his boat Bitter Harvest, having apparently finished his mission with no destination and nothing left to live for.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "James Reece has sailed from Fishers Island to the Azores, heading south toward Mozambique with minimal gear. Meanwhile, Syrian sniper Nizar Kattan assassinates Arab copresident Masour Hadad in Al-Hasakah. General Curtis Alexander, NATO's Supreme Allied Commander, is killed by a drone strike outside his Brussels home. A mortar crew attacks a 2 PARA awards ceremony in Colchester, killing and wounding paratroopers.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece leads anti-poaching operations at the RH Safaris camp with trackers Solomon and Gona, using a drone left by a Russian client. In Washington, Senator Lisa Ann Bolls and lobbyist Stewart McGovern facilitate an illegal weapons export to Turkey. SOCOM sergeant major Jeff Otaktay objects but Major Charlie Serko approves the transfer. Tracker Gona recognizes Reece from his Zimbabwe trip with Raife Hastings, and Reece uses his real name, judging himself too obscure to be identified.",
+            "through": {
+              "chapter": 28
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece leaves Mozambique and joins CIA handler Freddy Strain at a black site for training under the alias James Donovan. He studies the background of Mohammed Farooq, a rogue CIA asset, and receives Islamic studies from Maajid Kifayat. The compound is attacked by CIA-trained operatives, killing Maajid with a suicide bomb. Reece concludes someone at Langley wants him dead. He and Freddy depart for Istanbul to find Mo.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece and Mo collaborate to reach Amin Nawaz, who is visiting a nine-year-old boy in Tirana, Albania. Reece takes a sniper shot that kills Nawaz. Team members Ox and Django provide extraction support, and the team flies to the USS Kearsarge. Nawaz's death is reported as an Albanian commando raid, and a British reward is paid to Reece.",
+            "through": {
+              "chapter": 50
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Major Mohammed Farooq interrogates the captive Jules Landry in Kurdistan, pressing him about his past crimes and who he works for. Reece, Freddy, and Mo review the interrogation and conclude that someone inside the Agency wants Reece dead.",
+            "through": {
+              "chapter": 62
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Grey completes targeting measurements in Odessa for a long-range sniper shot. The sniper team of Tasho al-Shishani and Nizar Kattan is positioned in eastern Turkey. Reece and Freddy are summoned from Washington to Dulles for the operation. Yedid is a former Assad-regime general who brokers Syrian military talent to Russia-aligned clients and advocates chemical weapons.",
+            "through": {
+              "chapter": 74
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At Odessa, President Zubarev of Russia and President Grimes of the United States both attend a speech at the Boffo Colonnade. Tasho al-Shishani fires the fatal long-range shot killing Zubarev. Nizar Kattan kills Tasho and escapes. Freddy Strain kills close-in FSO sniper Gregory Isay on a rooftop but is himself killed. Grimes survives. A Novichok binary nerve agent is positioned in the catacombs beneath the colonnade by a Syrian Mukhabarat cell. Reece enters the tunnels alone to confront the chemical threat. Yedid is in American custody.",
+            "through": {
+              "chapter": 83
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece tracks Andrenov to Basel and kills him and his head of security Yuri Vatutin with an RPG-32 strike, with Mo providing the diversion. Stewart McGovern is arrested at his Naples home, and Senators Bolls and Stanton cooperate with investigators; Stanton resigns. Mo is wanted for Andrenov's death and evades capture. General Yedid remains in American custody. Reece anonymously funds the Samuel Strain Special Needs Trust with his Nawaz reward money, preserving his anonymity. Joanie Strain raises Freddy's children with the trust secured. Reece's whereabouts, health, and possible CIA service are all unresolved.",
+            "through": {
+              "chapter": 94
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07HY7TSLY",
+            "type": "community"
+          }
+        ],
+        "work": "true-believer-jack-carr"
       }
     },
     "true-grit": {
