@@ -1322,6 +1322,58 @@
         "work": "sentimental-education"
       }
     },
+    "sentinel-mark-greaney": {
+      "recaps": {
+        "ending": "Josh Duffy survives with a serious neck wound from Tremaine's knife and remains a DS agent in charge, his children Mandy and Huck rescued and safe. Nichole Duffy survives, having killed mercenary Junior during the rescue, and stands as Josh's active field partner. Isaac Opoku survives as a trusted Ghanaian ally who guided the rescue. Ambassador Jennifer Dunnigan is injured and evacuated; Chad Larsen is wounded but becomes the senior DS officer after Jay Costa's death; Benjamin Manu survives with a leg wound. Chen Jia, revealed to be pregnant, escapes with the group and holds knowledge of Kang's operation. Kang Shikun flees Ankama Close in a van and remains at large as the primary sequel antagonist. President Francis Amanor is safe at Jubilee House but refuses Western military aid, leaving the post-coup political settlement open. Brigadier General Kwame Boatang's corrupt march on Accra with twenty-five hundred troops has an unrecorded outcome. The damaged Getac tablet is sent to Langley with its intelligence content unconfirmed.",
+        "in_short": "Josh Duffy, a one-legged American diplomatic security agent in Accra, Ghana, finds his past catching up when his former boss Conrad Tremaine joins a Chinese-backed coup to seize the Akosombo Dam and install rebel leader Mamadou Addo as president. The coup erupts during a VIP press tour at the dam, trapping Duffy, his wife Nichole, and the visiting dignitaries inside as mercenaries plant bombs and cut the national power grid. After two extraction helicopters are shot down and the embassy RSO is killed, Duffy leads the surviving delegation through the jungle while Tremaine kidnaps the Duffys' children to force a trade for a damaged intelligence tablet. Duffy and Nichole mount an unauthorized rescue at Tremaine's Aburi Hills safe house, where Josh kills Tremaine in a garage fight and the family escapes over the wall with their children. The coup is crushed, but the Chinese mastermind Kang Shikun flees and a corrupt Ghanaian general marches on the capital, leaving open threads for the next book.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "text": "Josh Duffy, a one-legged American diplomatic security agent recently posted to Accra, Ghana, lives with his wife Nichole at an embassy apartment complex. His former boss, South African mercenary Conrad Tremaine, is hiring Russian mercenaries led by Lev Belov for an operation in Ghana. Chinese intelligence officer Kang Shikun meets rebel leader Mamadou Addo at a camp near Kadjebi and agrees to back a coup to install Addo as president, while keeping the full scope of his plan from both men. Meanwhile, Iranian and Chinese intelligence officers coordinate to bring JNIM fighters into Ghana, and the Duffy family settles into their new posting as an EU delegation press tour approaches.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "text": "The coup explodes into action. Mercenaries under Lev Belov seize the Akosombo Dam, shut down Ghana's national power grid, and sever communications with jamming drones. The VIP delegation including the U.S. ambassador, the EU high representative, and Ghana's president is en route to the dam, unaware it is now hostile territory. Sergeant Isaac Opoku is wounded at a nearby quarry after discovering the armed force, and the attack has begun in earnest.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "text": "Inside the dam, Duffy climbs the ladder well toward Lev Belov, who holds the detonation tablet with explosives set to destroy the facility. Above ground, Sergeant Isaac Opoku leads his depleted RIVCOM force against a rebel mortar crew threatening the delegation's extraction. With the delegation under fire, Duffy is alone in the dam's depths racing to stop the bombs before they detonate.",
+            "through": {
+              "chapter": 24
+            }
+          },
+          {
+            "text": "Both second and third extraction helicopters are shot down, killing embassy RSO Jay Costa and leaving the survivors stranded in the hills. Duffy reunites with Nichole at the third crash site and is formally named agent in charge of the ambassador's detail. The detonation tablet is confirmed destroyed, but Tremaine still wants it for the intelligence it holds. Kang Shikun is confirmed as the mastermind operating from Accra, and no U.S. combat assets are coming. With Tremaine's convoy closing in on the crash site, Duffy plans to ambush the approaching vehicles to seize transport and evacuate the wounded ambassador and the remaining survivors.",
+            "through": {
+              "chapter": 32
+            }
+          },
+          {
+            "text": "Tremaine kidnaps the Duffys' children, Mandy and Huck, from their home in Accra to force a trade for the damaged tablet. Duffy and Nichole commit to an unauthorized rescue at Kang's Aburi Hills safe house, where Kang has broadcast a victory video and killed rebel leader Mamadou Addo. Tremaine holds technical contractor Chen Jia, revealed to be pregnant, as a hostage at the safe house. The Ghanaian army stages to attack the front gate while Duffy, Nichole, and Isaac Opoku approach through the south to retrieve the children before the army arrives.",
+            "through": {
+              "chapter": 41
+            }
+          },
+          {
+            "text": "The final confrontation ends with Conrad Tremaine dead, killed by Josh Duffy with Tremaine's own knife in the garage of the Ankama Close safe house. Junior is killed by Nichole Duffy. Mandy and Huck are rescued and escape over the wall with Josh, Nichole, Isaac Opoku, and Chen Jia in a Toyota pickup. Josh suffers a serious neck wound. Kang Shikun flees in a van through the side gate and remains at large. The coup is crushed and the dam is secured, but President Amanor refuses Western military aid and Brigadier General Boatang's corrupt march on Accra continues with an unresolved outcome, leaving the post-coup settlement open.",
+            "through": {
+              "chapter": 45
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0CKKLNGKK",
+            "type": "community"
+          }
+        ],
+        "work": "sentinel-mark-greaney"
+      }
+    },
     "separation-a-fantasy-litrpg-adventure": {
       "characters": {
         "characters": [
