@@ -4134,7 +4134,7 @@
             "aliases": [
               "Thorn"
             ],
-            "description": "Annika's father, former Marine, former U.S. Senator, and energy billionaire. He owns the Hastings ranch, offers Washington connections, and warns Reece about the CIA.",
+            "description": "Annika's father, former Marine, former U.S. Senator, and energy billionaire. He offers Washington connections, and warns Reece about the CIA.",
             "id": "tim-thornton",
             "name": "Tim Thornton",
             "reveal": {
@@ -4185,7 +4185,7 @@
             "aliases": [
               "Adrian Volkov"
             ],
-            "description": "A former CIA officer now working as a paid asset for Ivan Zharkov in Saint Petersburg. He immediately requests James Reece's death as his first order and personally hunts him.",
+            "description": "A former CIA officer now working as a paid asset for Ivan Zharkov in Saint Petersburg. He immediately requests James Reece's death as his first order.",
             "id": "oliver-grey",
             "name": "Oliver Grey",
             "reveal": {
