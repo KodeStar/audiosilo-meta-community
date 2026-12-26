@@ -4092,6 +4092,92 @@
         "work": "savage-homecoming"
       }
     },
+    "savage-son": {
+      "recaps": {
+        "ending": "James Reece is an active CIA Ground Branch officer in transit to the Central African Republic to kill Nizar Kattan, with his brain tumor status unresolved and his whereabouts unknown after the dacha confrontation. Ivan Zharkov is alive, bound by agreement to provide passage and intelligence, under warning of bloodline erasure if he betrays Reece. Raife Hastings is rescued and extracted from Russia, mourning Hanna. Katie Buranek is alive in Alexandria, last contacted through Jonathan Hastings's message Semper. Liz Riley is alive as the rescue-team pilot. Oliver Grey and Aleksandr Zharkov are dead. Grant Larue and Reginald Pyne's collusion remains unresolved.",
+        "in_short": "James Reece recovers at the Hastings ranch in Montana when Russian mafia hit teams, sanctioned by Pakhan Ivan Zharkov, target him and his friend Raife Hastings. After the ranch attack is repelled, Reece learns that Aleksandr Zharkov, Ivan's son and an SVR officer who hunts humans for sport, has abducted Raife's sister Hanna to Medny Island. Reece joins the CIA Ground Branch, leads a private rescue team to the island, kills Aleksandr, and discovers Hanna's head preserved as a trophy. Reece then treks across Siberia to Ivan Zharkov's dacha, kills Oliver Grey, and secures passage to Africa to hunt his remaining target, Nizar Kattan.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "James Reece is a former Navy SEAL commander whose wife Lauren and daughter Lucy were killed nearly two years earlier. His father Thomas Reece, a Navy SEAL master chief petty officer, was killed in Buenos Aires in 2003. Reece's friend Freddy Strain died saving the U.S. president from a sniper's bullet, and the sniper and a CIA mole remain alive. Reece received a presidential pardon the previous fall and is recovering from benign brain tumor surgery.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece recovers at the Hastings ranch in Montana under the care of his friend Raife Hastings. He retrieves his father's rifle from Raife's vault. His friend Katie Buranek visits him at the ranch. In Saint Petersburg, former CIA officer Oliver Grey works for Ivan Zharkov and has personally requested Reece's death. Zharkov's son Aleksandr, an SVR officer, showed cruelty as a child, including watching a moose suffer after shooting it at age ten.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Grey traces Reece to Montana through CIA payroll records and an engagement announcement linking Raife Hastings to Annika Thornton. Zharkov approves a ten-million-euro assassination plan adding Raife as a second target, and a kill order is issued. Katie visits Reece at the ranch.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The Montana ambush begins. Reece is attacked while driving with Katie but escapes. Hit teams target both Reece at the ranch and Raife while hunting. Grey's assistant Svetlana is revealed as an SVR asset who compromised his laptop, giving the SVR full details of the hit plan.",
+            "through": {
+              "chapter": 37
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The ranch attack is repelled by Reece, Raife, Jonathan Hastings, Caroline, Liz, Annika, and Katie. A prisoner is taken for interrogation. Law enforcement and the FBI respond, and Vic Rodriguez of the CIA arrives. Aleksandr Zharkov warned the CIA about the attack through a retired contact.",
+            "through": {
+              "chapter": 47
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece interrogates the prisoner Dimitry Mashkov and learns Oliver Grey is a CIA defector working for Ivan Zharkov, and that Aleksandr hunts humans on Medny Island. Hanna Hastings is abducted in Romania. Reece joins the CIA as a full-time Ground Branch officer to gain placement on the rescue mission.",
+            "through": {
+              "chapter": 56
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The rescue team jumps onto Medny Island.",
+            "through": {
+              "chapter": 67
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece's team reverses the Wagner ambush and kills Captain Vasilievich. They find Hanna's head in the lodge basement. Raife is still missing. Reece declares he is going hunting.",
+            "through": {
+              "chapter": 77
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece continues his solitary pursuit across Medny Island, following Raife's trail through the snow. He moves toward the coast and the extraction point, pressing forward without a working radio or the rest of his team.",
+            "through": {
+              "chapter": 83
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reece declines extraction and treks across Siberia to Ivan Zharkov's dacha. He kills Oliver Grey with a Claymore and forces Ivan Zharkov to arrange safe passage to the Central African Republic and intelligence on Nizar Kattan, a Syrian sniper involved in an earlier assassination. Reece departs Russia for Africa to hunt his remaining target.",
+            "through": {
+              "chapter": 87
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:1508299625",
+            "type": "community"
+          }
+        ],
+        "work": "savage-son"
+      }
+    },
     "savannah": {
       "characters": {
         "characters": [
