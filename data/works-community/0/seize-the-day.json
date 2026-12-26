@@ -1323,6 +1323,248 @@
       }
     },
     "sentinel-mark-greaney": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Duff"
+            ],
+            "description": "A twenty-six-year-old American civilian security contractor working for United Defense Services Group at Forward Operating Base Blackbird near Jalalabad, Afghanistan. A former U.S. Army infantryman, he is missing his left leg below the knee and uses a prosthesis. He is engaged to Nikki and suffers from recurring combat nightmares.",
+            "id": "josh-duffy",
+            "name": "Josh Duffy",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Josh Duffy's wife and a U.S. State Department Foreign Service officer awaiting her first foreign posting. She accepts a posting to Ghana and joins Josh there as a diplomatic spouse.",
+            "id": "nichole-duffy",
+            "name": "Nichole Duffy",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Condor"
+            ],
+            "description": "A South African senior section leader for United Defense Services Group and former major in the South African army. Reckless and self-assured, he signs for a clandestine crate of rifles under the alias Eric Cartman and dismisses teammate concerns about the pickup.",
+            "id": "conrad-tremaine",
+            "name": "Conrad Tremaine",
+            "reveal": {
+              "chapter": 1
+            }
+          },
+          {
+            "description": "A Russian former Wagner Group and Africa Corps contractor who leads a group of Russian mercenaries in the Central African Republic. He agrees to hire out two of his men to Conrad Tremaine for a security operation in Ghana.",
+            "id": "lev-belov",
+            "name": "Lev Belov",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Chinese intelligence officer operating under the front company Shenzhao Star Global. He meets Professor Mamadou Addo and Conrad Tremaine at a rebel camp near Kadjebi, Ghana, and agrees to back a coup to install Addo as president of Ghana.",
+            "id": "kang-shikun",
+            "name": "Kang Shikun",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A professor and rebel leader of the Dragons of Western Togoland. He receives Kang Shikun and Conrad Tremaine at a waterfall camp and agrees to a coup plan to take Jubilee House and become president of Ghana.",
+            "id": "mamadou-addo",
+            "name": "Mamadou Addo",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Ghanaian VRA-RIVCOM sergeant, thirty-one years old, with a wife named Abina and an infant son named Kofi. He lives in Atimpoku and leads an investigation into a suspicious green van near the Akosombo Dam.",
+            "id": "isaac-opoku",
+            "name": "Isaac Opoku",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Diplomatic Security Regional Security Officer at the U.S. embassy in Accra, Ghana. Josh Duffy works under him as a DS agent. He is fifty-four years old and assesses the threat to the embassy as low.",
+            "id": "jay-costa",
+            "name": "Jay Costa",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Assistant Regional Security Officer for investigations at the U.S. embassy in Accra, Ghana. He supports Josh Duffy on visa fraud cases and the Residential Security Program.",
+            "id": "chad-larsen",
+            "name": "Chad Larsen",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Ghanaian Foreign Service National Investigator for Diplomatic Security at the U.S. embassy in Accra. A forty-three-year-old ex-Ghanaian police captain, he serves as a police advisor to the embassy.",
+            "id": "benjamin-manu",
+            "name": "Benjamin Manu",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The U.S. Ambassador to Ghana. She leads a thirty-six-hour press tour of Ghana with the EU delegation, traveling by helicopter to six locations across the country.",
+            "id": "jennifer-dunnigan",
+            "name": "Jennifer Dunnigan",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Dutch EU official responsible for foreign and security policy. She visits Washington for protective security work led by Josh Duffy and later joins a press tour of Ghana.",
+            "id": "johanna-aldenburg",
+            "name": "Johanna Aldenburg",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A twenty-eight-year-old Chinese intelligence technical contractor with degrees in IT and computer science and top-secret clearance. She leads cyber disruption operations at Kang Shikun's villa in the Aburi Hills.",
+            "id": "chen-jia",
+            "name": "Chen Jia",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Josh Duffy's team leader at Forward Operating Base Blackbird in Afghanistan. He distrusts Conrad Tremaine and voices concern about the clandestine rifle pickup signed under a fake name.",
+            "id": "mike-gordon",
+            "name": "Mike Gordon",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A South African contractor and driver of the Turkish-made Askar armored personnel carrier.",
+            "id": "andy-caruth",
+            "name": "Andy Caruth",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA officer and roving Africa specialist who approaches Josh Duffy at a reception in Accra and asks about Conrad Tremaine. Josh is warned about Tremaine's presence near the Ghana-Togo border.",
+            "id": "bob-gorski",
+            "name": "Bob Gorski",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Josh and Nichole Duffy's nine-year-old daughter. She stays calm under pressure during her captivity at a safe house in the Aburi Hills, following her father's advice to breathe slowly and gather information.",
+            "id": "mandy-duffy",
+            "name": "Mandy Duffy",
+            "reveal": {
+              "chapter": 41
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Josh and Nichole Duffy's six-year-old son. He looks to his older sister Mandy for guidance during their captivity at a safe house in the Aburi Hills.",
+            "id": "huck-duffy",
+            "name": "Huck Duffy",
+            "reveal": {
+              "chapter": 41
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A brigadier general and commander of Ghana's Central Command. Corrupt and bribed years earlier by the Chinese 24K Triad through a stake in a Bibiani gold mine, he agrees to support Kang Shikun's coup in exchange for the presidency.",
+            "id": "kwame-boatang",
+            "name": "Kwame Boatang",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Iranian Quds Force commander operating in cover in Freetown, Sierra Leone. He arranges to bring one to two hundred JNIM fighters from Nigeria into Ghana to sow discord, coordinated with Kang Shikun.",
+            "id": "hajj-zahedi",
+            "name": "Hajj Zahedi",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The President of Ghana. He joins a thirty-six-hour press tour of Ghana with the EU delegation and the U.S. ambassador, traveling by helicopter to six locations including the Akosombo Dam.",
+            "id": "francis-amanor",
+            "name": "Francis Amanor",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A South African mercenary and one of Conrad Tremaine's operators.",
+            "id": "junior-sa",
+            "name": "Junior",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A deputy plant operator at the Akosombo Dam, forced by Russian mercenaries to shut down Ghana's national power grid during the coup.",
+            "id": "martin-mensah",
+            "name": "Martin Mensah",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Local Body Guard agent assigned to Josh Duffy's team during the Akosombo Dam attack.",
+            "id": "kaku-yeboah",
+            "name": "Kaku Yeboah",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A member of President Amanor's bodyguard detail, assigned to Josh Duffy's team during the Akosombo Dam attack.",
+            "id": "gideon",
+            "name": "Gideon",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0CKKLNGKK",
+            "type": "community"
+          }
+        ],
+        "work": "sentinel-mark-greaney"
+      },
       "recaps": {
         "ending": "Josh Duffy survives with a serious neck wound from Tremaine's knife and remains a DS agent in charge, his children Mandy and Huck rescued and safe. Nichole Duffy survives, having killed mercenary Junior during the rescue, and stands as Josh's active field partner. Isaac Opoku survives as a trusted Ghanaian ally who guided the rescue. Ambassador Jennifer Dunnigan is injured and evacuated; Chad Larsen is wounded but becomes the senior DS officer after Jay Costa's death; Benjamin Manu survives with a leg wound. Chen Jia, revealed to be pregnant, escapes with the group and holds knowledge of Kang's operation. Kang Shikun flees Ankama Close in a van and remains at large as the primary sequel antagonist. President Francis Amanor is safe at Jubilee House but refuses Western military aid, leaving the post-coup political settlement open. Brigadier General Kwame Boatang's corrupt march on Accra with twenty-five hundred troops has an unrecorded outcome. The damaged Getac tablet is sent to Langley with its intelligence content unconfirmed.",
         "in_short": "Josh Duffy, a one-legged American diplomatic security agent in Accra, Ghana, finds his past catching up when his former boss Conrad Tremaine joins a Chinese-backed coup to seize the Akosombo Dam and install rebel leader Mamadou Addo as president. The coup erupts during a VIP press tour at the dam, trapping Duffy, his wife Nichole, and the visiting dignitaries inside as mercenaries plant bombs and cut the national power grid. After two extraction helicopters are shot down and the embassy RSO is killed, Duffy leads the surviving delegation through the jungle while Tremaine kidnaps the Duffys' children to force a trade for a damaged intelligence tablet. Duffy and Nichole mount an unauthorized rescue at Tremaine's Aburi Hills safe house, where Josh kills Tremaine in a garage fight and the family escapes over the wall with their children. The coup is crushed, but the Chinese mastermind Kang Shikun flees and a corrupt Ghanaian general marches on the capital, leaving open threads for the next book.",
