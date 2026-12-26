@@ -1806,6 +1806,299 @@
         "work": "trouble-on-paradise"
       }
     },
+    "true-believer-jack-carr": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A solitary sailor crossing the Atlantic aboard his boat Bitter Harvest. A former SEAL Team Seven commander, he carries a terminal brain tumor and grieves his wife Lauren and daughter Lucy. Months after completing a revenge campaign against his family's killers, he drifts south with no destination, physically injured and emotionally adrift.",
+            "id": "james-reece",
+            "name": "James Reece",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "An investigative journalist who helped James Reece unravel the conspiracy behind the Afghanistan ambush that killed his SEAL team, his pregnant wife, and their daughter. A trusted ally and secure-communications partner from his prior revenge campaign.",
+            "id": "katie-buranek",
+            "name": "Katie Buranek",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "James Reece's friend and former platoon commander, raised in Zimbabwe and nephew of Rich Hastings. The two hunted kudu together in Africa.",
+            "id": "raife-hastings",
+            "name": "Raife Hastings",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Syrian Interior Ministry sniper deployed to Al-Hasakah to assassinate one of Rojava's two copresidents. An Arab opposed to female Kurdish leadership, he constructs a concealed firing position inside a white Kia Frontier truck.",
+            "id": "nizar-kattan",
+            "name": "Nizar Kattan",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "the Colonel",
+              "Puppet Master"
+            ],
+            "description": "A retired GRU colonel known as the Puppet Master, living as an expat in Basel. He travels in an armored Mercedes guarded by former FSB Alpha officers and has masterminded past operations, including the 1980 assassination of Archbishop Oscar Romero.",
+            "id": "vasili-andrenov",
+            "name": "Vasili Andrenov",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The leader of Vasili Andrenov's security detail, composed of former FSB Alpha Group officers. He guards Andrenov's armored Mercedes during the retired colonel's monthly trips to Orthodox mass in Basel.",
+            "id": "yuri-vatutin",
+            "name": "Yuri Vatutin",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A fifty-eight-year-old CIA analyst of Russian heritage with a stalled career and a passion for photography. Recruited as a linguist but diverted to analysis, he is overlooked within the Agency and vulnerable to recruitment.",
+            "id": "oliver-grey",
+            "name": "Oliver Grey",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Raife Hastings's uncle and owner of RH Safaris in Mozambique. A former SAS soldier of the Rhodesian Bush War, he offers sanctuary to James Reece, a fugitive, at his remote game reserve camp.",
+            "id": "rich-hastings",
+            "name": "Rich Hastings",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A lobbyist at McGovern & Davis LP and political ally of Senator Lisa Ann Bolls. He seeks to export CheyTac rifles and Nightforce scopes to Turkey without ITAR permits, routing the shipment through SOCOM.",
+            "id": "stewart-mcgovern",
+            "name": "Stewart McGovern",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lisa Ann Bolls chairs the Senate Armed Services Committee and is allied politically with lobbyist Stewart McGovern. She hesitates but agrees to help facilitate a weapons export to Turkey through Senate and SOCOM channels.",
+            "id": "lisa-ann-bolls",
+            "name": "Lisa Ann Bolls",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reece's friend and a pilot who waits on an estate in Mexico protected by lawyers arranged by Marco del Toro.",
+            "id": "liz-riley",
+            "name": "Liz Riley",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reece's wealthy friend who provided legal protection for Liz Riley in Mexico.",
+            "id": "marco-del-toro",
+            "name": "Marco del Toro",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young tracker from Zimbabwe who knows James Reece from Raife Hastings's earlier visits. He joins Reece on anti-poaching scouting patrols at the RH Safaris camp and forms a close bond with fellow tracker Gona.",
+            "id": "solomon",
+            "name": "Solomon",
+            "reveal": {
+              "chapter": 24
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Sergeant Major Jeff Otaktay at SOCOM, a former sniper wounded in Sadr City, objects to the export of CheyTac rifles and Nightforce scopes to Turkey through Senate and SOCOM channels, warning the weapons could be used against U.S. forces or the Peshmerga.",
+            "id": "jeff-otaktay",
+            "name": "Jeff Otaktay",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An al-Qaeda veteran and former Jabhat al-Nusra leader who met Osama bin Laden in 1988 and served under Ayman al-Zawahiri. He builds a terrorist network in Europe using hawala financing and Russian backing, viewing Western freedoms as a weakness.",
+            "id": "amin-nawaz",
+            "name": "Amin Nawaz",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Mo"
+            ],
+            "description": "A CIA-trained Iraqi Kurdish Scorpion operative who went rogue. Referred to as Mo, he is the target Freddy Strain wants Reece to flip, with the ultimate goal of killing his boss Amin Nawaz.",
+            "id": "mohammed-farooq",
+            "name": "Mohammed Farooq",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former SEAL Senior Chief who once hunted James Reece but let him live. Now a CIA handler, he offers Reece pardons in exchange for flipping a rogue asset and killing his boss, a terrorist leader in Europe.",
+            "id": "freddy-strain",
+            "name": "Freddy Strain",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A British Islamic studies instructor at the CIA black site Falcon Base. Previously imprisoned in Egypt's Mazrah Tora prison.",
+            "id": "maajid-kifayat",
+            "name": "Maajid Kifayat",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Kelly Hampden is the CIA chief of station in Turkey, meeting Reece and Freddy at the Istanbul consulate and advising Reece to operate under cover at the Tomtom Suites.",
+            "id": "kelly-hampden",
+            "name": "Kelly Hampden",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Nicole Phan is a CIA CTC analyst who joins by video teleconference from Langley to report on Mohammed Farooq's location in Turkey and supports the Istanbul operation.",
+            "id": "nicole-phan",
+            "name": "Nicole Phan",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former CIA Special Tactics Unit contractor who disappeared in June 2013 after a flight to Frankfurt. Suspected of running the rogue asset Mo, his personnel file has been sanitized, and his true motives are unknown.",
+            "id": "jules-landry",
+            "name": "Jules Landry",
+            "reveal": {
+              "chapter": 41
+            }
+          },
+          {
+            "aliases": [
+              "the Shishani"
+            ],
+            "description": "A Georgian-Chechen sniper with a red beard known as the Shishani. A legendary killer of Russians from the Second Battle of Grozny, he fought in Iraq and now Syria, recruited under torture by a Syrian general and driven by revenge for his father and brother.",
+            "id": "tasho-al-shishani",
+            "name": "Tasho al-Shishani",
+            "reveal": {
+              "chapter": 59
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The head of CIA Special Operations Group, aboard the USS Kearsarge. He debriefs Reece after the Tirana operation and offers him a contract position to finish the mission against a rogue asset and his handler.",
+            "id": "vic-rodriguez",
+            "name": "Vic Rodriguez",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former Assad-regime Syrian general and chemical-weapons advocate who brokers military talent to Russia-aligned clients. He connects a turned CIA analyst to the sniper team hired for an operation in Turkey.",
+            "id": "qusim-yedid",
+            "name": "Qusim Yedid",
+            "reveal": {
+              "chapter": 62
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The current president of Russia, described as moderate by Russian standards. Opposed by the retired GRU colonel Vasili Andrenov, who seeks to restore a Putin-like leader to power.",
+            "id": "zubarev",
+            "name": "Zubarev",
+            "reveal": {
+              "chapter": 66
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The wife of Freddy Strain and mother of their son Sam and two other children. Freddy Strain is James Reece's former SEAL teammate and CIA partner, reuniting with Reece for a new operation.",
+            "id": "joanie-strain",
+            "name": "Joanie Strain",
+            "reveal": {
+              "chapter": 76
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Secret Service agent and former Marine Corps captain and intelligence officer on the advance team in Odessa. She stays at Hotel Otrada with the presidential security detail for the Boffo Colonnade speech.",
+            "id": "kim-scheer",
+            "name": "Kim Scheer",
+            "reveal": {
+              "chapter": 78
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The president of the United States, making a secret visit to Odessa to deliver a speech at the Boffo Colonnade alongside the Russian president. He is present during the assassination attempt.",
+            "id": "grimes",
+            "name": "Grimes",
+            "reveal": {
+              "chapter": 78
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An FSO agent and sniper on the Russian president's protective detail in Odessa. An associate of Yuri Vatutin, he is identified as a potential close-in shooter targeting the American president during the colonnade speech.",
+            "id": "gregory-isay",
+            "name": "Gregory Isay",
+            "reveal": {
+              "chapter": 81
+            },
+            "role": "minor"
+          },
+          {
+            "description": "James Reece's father, a former SEAL chief who joined the CIA Clandestine Service after leaving the Navy. He led Reconnaissance Team Ozark and killed a senior Soviet officer in the Laotian jungle in 1971.",
+            "id": "thomas-reece",
+            "name": "Thomas Reece",
+            "reveal": {
+              "chapter": 91
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07HY7TSLY",
+            "type": "community"
+          }
+        ],
+        "work": "true-believer-jack-carr"
+      }
+    },
     "true-grit": {
       "characters": {
         "characters": [
