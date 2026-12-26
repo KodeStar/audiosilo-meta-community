@@ -4131,19 +4131,10 @@
             "role": "supporting"
           },
           {
-            "description": "Raife's father-in-law who provided a restored Land Cruiser at the Kumba Ranch in Montana.",
-            "id": "thorn",
-            "name": "Thorn",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
             "aliases": [
               "Thorn"
             ],
-            "description": "Annika's father, Jonathan's father-in-law, former Marine, former U.S. Senator, and energy billionaire. He owns the Hastings ranch, offers Washington connections, and warns Reece about the CIA.",
+            "description": "Annika's father, former Marine, former U.S. Senator, and energy billionaire. He owns the Hastings ranch, offers Washington connections, and warns Reece about the CIA.",
             "id": "tim-thornton",
             "name": "Tim Thornton",
             "reveal": {
@@ -4173,7 +4164,7 @@
             "aliases": [
               "Annika Grace Thornton"
             ],
-            "description": "Raife's fiancée and Thorn's daughter, pregnant.",
+            "description": "Thorn's daughter, pregnant.",
             "id": "annika-hastings",
             "name": "Annika Hastings",
             "reveal": {
@@ -4208,7 +4199,7 @@
               "the Colonel",
               "Puppet Master"
             ],
-            "description": "Russia's representative in the Central African Republic and National Security Advisor to the CAR president, arriving to inspect Russian-controlled mines. He is the Pakhan of the Tambov Bratva in St. Petersburg.",
+            "description": "He is the Pakhan of the Tambov Bratva in St. Petersburg.",
             "id": "ivan-zharkov",
             "name": "Ivan Zharkov",
             "reveal": {
@@ -4378,7 +4369,7 @@
             "role": "minor"
           },
           {
-            "description": "President Grimes's chief of staff and gatekeeper, who blocked the Medny Island rescue mission to avoid war with Russia, ordered NDAs, and privately colluded with Grant Larue to eliminate the Hastings family.",
+            "description": "President Grimes's chief of staff and gatekeeper, who blocked the Medny Island rescue mission to avoid war with Russia, ordered NDAs.",
             "id": "reginald-pyne",
             "name": "Reginald Pyne",
             "reveal": {
