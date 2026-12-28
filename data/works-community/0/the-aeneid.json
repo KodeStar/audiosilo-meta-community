@@ -4,7 +4,7 @@
       "characters": {
         "characters": [
           {
-            "description": "A Trojan prince, son of Venus and the late Anchises, who leads survivors of Troy toward the homeland promised to their descendants in Italy. He is a tested warrior and a dutiful guardian of his people, but the divine mission placed on him repeatedly conflicts with his personal wishes. When a storm drives his fleet toward North Africa, he enters an unknown land worried for the ships and companions scattered at sea.",
+            "description": "A Trojan prince, son of Venus and Anchises, who leads survivors of Troy toward the homeland promised to their descendants in Italy. He is a tested warrior and a dutiful guardian of his people, but the divine mission placed on him repeatedly conflicts with his personal wishes. When a storm drives his fleet toward North Africa, he enters an unknown land worried for the ships and companions scattered at sea.",
             "id": "aeneas",
             "name": "Aeneas",
             "reveal": {
@@ -52,11 +52,11 @@
             "role": "supporting"
           },
           {
-            "description": "Aeneas's father, already dead when the Trojans reach Carthage but central to his son's memories and obligations. Aeneas carried the aged Anchises out of burning Troy, and Anchises later guided the refugees during their search for a new home. His counsel remains an important measure of Aeneas's duty.",
+            "description": "Aeneas's elderly father, carried out of burning Troy by his son. He safeguards the household gods and interprets signs during the refugees' journey, embodying the ancestry and obligations Aeneas must preserve.",
             "id": "anchises",
             "name": "Anchises",
             "reveal": {
-              "chapter": 1
+              "chapter": 2
             },
             "role": "supporting"
           },
