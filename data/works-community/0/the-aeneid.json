@@ -4,232 +4,6 @@
       "characters": {
         "characters": [
           {
-            "description": "A Trojan prince and veteran of the ruined city who leads a fleet of survivors toward a new homeland promised in Italy. He is a formidable warrior, but his defining obligation is to carry his people, household gods, and divinely appointed future through repeated losses.",
-            "id": "aeneas",
-            "name": "Aeneas",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "protagonist"
-          },
-          {
-            "description": "Queen of the gods and the persistent divine enemy of the Trojans. She fears the future power of Rome, remembers earlier offenses connected with Troy, and uses storms and human agents to obstruct Aeneas before he can reach Italy.",
-            "id": "juno",
-            "name": "Juno",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "antagonist"
-          },
-          {
-            "description": "Aeneas's divine mother, the goddess of love. She repeatedly protects her son, questions Jupiter about his promised destiny, and uses disguise and divine influence to secure help for the displaced Trojans.",
-            "id": "venus",
-            "name": "Venus",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
-            "aliases": [
-              "Elissa"
-            ],
-            "description": "The widowed queen and founder of Carthage, building a powerful new city after fleeing violence in Tyre. She receives Aeneas and the shipwrecked Trojans generously and asks to hear the story of Troy's destruction and their travels.",
-            "id": "dido",
-            "name": "Dido",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
-            "aliases": [
-              "Iulus"
-            ],
-            "description": "Aeneas's young son and a survivor of Troy. He represents the continuation of the Trojan line and accompanies his father through exile toward the Italian future promised to their descendants.",
-            "id": "ascanius",
-            "name": "Ascanius",
-            "reveal": {
-              "chapter": 1
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Aeneas's elderly father, carried out of burning Troy by his son. He safeguards the household gods and interprets signs during the refugees' journey, embodying the ancestry and obligations Aeneas must preserve.",
-            "id": "anchises",
-            "name": "Anchises",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Aeneas's Trojan wife and the mother of Ascanius. She attempts to escape the fallen city with her family while chaos and fighting separate the refugees from one another.",
-            "id": "creusa",
-            "name": "Creusa",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "supporting"
-          },
-          {
-            "aliases": [
-              "The Cumaean Sibyl",
-              "Deiphobe"
-            ],
-            "description": "The prophetess of Apollo at Cumae. She delivers a warning about the wars awaiting Aeneas in Italy and agrees to guide him toward the realm of the dead if he completes the required rites.",
-            "id": "the-sibyl",
-            "name": "The Sibyl",
-            "reveal": {
-              "chapter": 6
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A prince of the Rutulians and the leading Italian rival to Aeneas. Already expecting to marry Lavinia, he sees the Trojans' arrival and Latinus's welcome as threats to his honor, marriage, and political position.",
-            "id": "turnus",
-            "name": "Turnus",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "antagonist"
-          },
-          {
-            "description": "The aging king of Latium and father of Lavinia. Omens have warned him that his daughter should marry a foreigner rather than a local suitor, so he receives the Trojan embassy as a possible fulfillment of destiny.",
-            "id": "latinus",
-            "name": "Latinus",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "The daughter of Latinus and Amata, whose marriage has public as well as personal consequences. Prophecy connects her to a foreign husband, while her family and Turnus are drawn into conflict over that future.",
-            "id": "lavinia",
-            "name": "Lavinia",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "The queen of Latium, wife of Latinus, and mother of Lavinia. She favors Turnus as her daughter's husband and resists the king's willingness to join Lavinia to the newly arrived Trojan leader.",
-            "id": "amata",
-            "name": "Amata",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A renowned Volscian warrior who leads mounted troops in the Italian alliance opposing the Trojans. Dedicated to the goddess Diana from infancy, she combines royal authority with exceptional speed and skill in battle.",
-            "id": "camilla",
-            "name": "Camilla",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "antagonist"
-          },
-          {
-            "description": "The exiled Arcadian king established on the future site of Rome. Though his settlement is modest, he welcomes Aeneas, shares memories of local history, and can connect the Trojans with allies against their Italian enemies.",
-            "id": "evander",
-            "name": "Evander",
-            "reveal": {
-              "chapter": 8
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "Evander's young son, entrusted to Aeneas so he can gain experience in war. Brave and eager for distinction, he leads Arcadian troops beside the Trojans and carries his father's hopes into the campaign.",
-            "id": "pallas",
-            "name": "Pallas",
-            "reveal": {
-              "chapter": 8
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "An Etruscan ruler allied with Turnus against the Trojans, accompanied by his son Lausus. Known for harshness and contempt for the gods, he brings formidable troops to the Italian coalition.",
-            "id": "mezentius",
-            "name": "Mezentius",
-            "reveal": {
-              "chapter": 7
-            },
-            "role": "antagonist"
-          }
-        ],
-        "license": "CC-BY-SA-4.0",
-        "sources": [
-          {
-            "imported_at": "2026-08-07",
-            "ref": "model-knowledge",
-            "type": "community"
-          }
-        ],
-        "work": "the-aeneid"
-      },
-      "recaps": {
-        "ending": "Aeneas and Turnus agree to settle the war by single combat, but Juno's agent Juturna helps provoke the armies into breaking the truce. Aeneas is wounded, healed with Venus's aid, and returns to battle. When he threatens the Latin city, Queen Amata mistakenly believes Turnus dead and takes her own life. Turnus finally dismisses Juturna and faces Aeneas. The Trojan defeats and wounds him. Turnus concedes and asks that his body be returned to his father; Aeneas hesitates and is close to sparing him. He then notices that Turnus is wearing the sword belt taken from Pallas, the young Arcadian entrusted to Aeneas and killed earlier by Turnus. Anger and his obligation to avenge Pallas overcome mercy, and Aeneas kills Turnus. The poem stops at that death. The marriage to Lavinia, the union of Trojans and Latins, and the eventual rise of Rome remain foretold rather than narrated, while Aeneas's final act leaves the cost and moral character of the destined victory unresolved.",
-        "in_short": "After Troy falls, Aeneas leads survivors toward Italy, where prophecy promises that their descendants will found Rome. Juno opposes them, driving the fleet to Carthage. Queen Dido shelters Aeneas and falls in love with him, but he obeys the gods and departs; she kills herself and curses his people. In Italy, Aeneas visits the underworld, where Anchises reveals Rome's future. King Latinus welcomes the Trojans and intends Aeneas to marry Lavinia, but Juno inflames Queen Amata and Lavinia's suitor Turnus, starting a war. Aeneas gains Arcadian and Etruscan allies. Turnus kills Evander's son Pallas, and Aeneas answers with a devastating counterattack. After further losses, including Camilla, the conflict narrows to a duel. Aeneas defeats Turnus and considers mercy, but sees Pallas's captured belt on him and kills him. The poem ends before the foretold political union, with Rome's future secured through a victory marked by grief and vengeance.",
-        "license": "CC-BY-SA-4.0",
-        "recaps": [
-          {
-            "scope": "book",
-            "text": "Years after Troy's destruction, Aeneas leads Trojan refugees toward Italy, the homeland promised by fate. Juno, fearing the future Roman power that will descend from them and still hostile to Troy, persuades Aeolus to unleash a storm. Neptune calms the sea, but only part of the fleet reaches the North African coast. Venus assures her son Aeneas that the missing ships are safe and directs him to Carthage, where Queen Dido is building a new city after fleeing Tyre. Dido welcomes the shipwrecked Trojans and offers assistance. Venus, uncertain of the queen's intentions and Juno's designs, sends Cupid in the likeness of Ascanius to inspire Dido with love for Aeneas. At a banquet, Dido asks the Trojan leader to tell how his city fell and what happened during his long journey. Aeneas begins his account with the final night of Troy. The refugees are temporarily secure, but the divine struggle over their destination has become entangled with Dido's emotions and Carthage's future.",
-            "through": {
-              "chapter": 1
-            }
-          },
-          {
-            "scope": "book",
-            "text": "Aeneas tells Dido how the Greeks left a wooden horse outside Troy and appeared to sail away. The captive Sinon persuaded the Trojans that bringing it inside would protect their city; despite Laocoon's warnings, they accepted the deception. Greek warriors emerged from the horse at night and opened Troy to the returning army. Aeneas fought through the collapsing city until divine signs showed him that resistance could not save it. He escaped carrying his father Anchises and leading his son Ascanius, but his wife Creusa was lost. Her shade told him to continue toward a new homeland. His account then follows the refugees across the Mediterranean. Repeated omens and prophecies gradually clarify that their destination is Italy, though mistakes, hostile creatures, dangerous coasts, and the Cyclops delay them. They meet Trojan survivors Andromache and Helenus, who provide guidance. Anchises dies in Sicily, a personal loss that leaves Aeneas responsible for leading alone. A storm then brings the exhausted fleet to Carthage, completing the story Dido requested.",
-            "through": {
-              "chapter": 3
-            }
-          },
-          {
-            "scope": "book",
-            "text": "Dido's divinely intensified love for Aeneas consumes her attention. Juno proposes joining the pair, and during a hunt a storm drives them into the same cave. Dido treats what follows as a marriage, while Aeneas remains bound to the future in Italy. Jupiter sends Mercury to remind him of that duty. Aeneas prepares the fleet in secret, but Dido discovers the plan, confronts him, and cannot persuade him to stay. He departs despite her appeals. Dido builds a pyre with his belongings, curses Aeneas and his descendants, and kills herself with his sword, establishing a legendary source for future hostility between Carthage and Rome. Back in Sicily, Aeneas honors the anniversary of Anchises's death with funeral games. Juno prompts the weary Trojan women to burn the ships, but rain saves most of them. Those unwilling to continue remain in a new settlement. The fleet sails for Italy, and the helmsman Palinurus is lost overboard. The Trojans finally reach Cumae, where Aeneas seeks the Sibyl and prepares for a journey below the world of the living.",
-            "through": {
-              "chapter": 5
-            }
-          },
-          {
-            "scope": "book",
-            "text": "Guided by the Sibyl and carrying the golden bough required for entry, Aeneas descends into the underworld. He encounters the unburied dead, victims of false judgment, warriors, and those destroyed by love. Dido refuses to answer him and returns to the shade of her first husband. In Elysium, Anchises explains the purification and rebirth of souls, then shows Aeneas a procession of future Roman figures, giving imperial history a place within his personal duty. Aeneas returns to the living and sails north into Latium. King Latinus has received signs that Lavinia must marry a foreigner and welcomes the Trojan embassy, offering alliance and marriage. Juno refuses to accept the peaceful settlement. Through the Fury Allecto she inflames Queen Amata, Turnus, and the countryside. Ascanius's killing of a cherished stag triggers the first bloodshed, and Italy gathers for war. Aeneas travels to seek allies. The Arcadian king Evander receives him at Pallanteum, recounts the defeat of the monster Cacus, and entrusts his son Pallas to the campaign. Venus obtains divine armor for Aeneas, including a shield depicting the still-distant history of Rome.",
-            "through": {
-              "chapter": 8
-            }
-          },
-          {
-            "scope": "book",
-            "text": "While Aeneas is away, Turnus attacks the Trojan camp. The ships are transformed and escape burning, but the Trojans remain besieged. Nisus and Euryalus attempt a night mission through the enemy lines; after early success they are discovered and killed, and their deaths deepen the cost of a war driven by competing claims and divine interference. Turnus breaks into the camp and inflicts heavy losses before leaping into the river to escape. Aeneas returns with Arcadian and Etruscan allies. In the open battle that follows, Pallas fights bravely but is killed by Turnus, who takes the young man's decorated sword belt. Grief turns Aeneas's campaign into a personal quest for vengeance. He cuts through the Italian ranks and refuses mercy to several opponents. Juno temporarily removes Turnus from danger. Aeneas then defeats Mezentius's son Lausus and, moved too late by the son's courage, kills Mezentius as well. By the close of the battle, the Trojans have regained the initiative, but Aeneas must return Pallas's body to Evander and face what his promise to protect the young man has become.",
-            "through": {
-              "chapter": 10
-            }
-          },
-          {
-            "scope": "book",
-            "text": "Aeneas sends Pallas home with honor and grants a truce for burial. Evander mourns his son but asks that Turnus pay for the death. Debate divides the Latins, and Turnus's political position weakens even as he continues the war. Camilla leads the Italian cavalry with great success until Arruns kills her; her death breaks the defense and forces Turnus back toward the city. A single combat between Aeneas and Turnus is arranged, but Juno sends Turnus's divine sister Juturna to disrupt it. The truce collapses into renewed fighting, and Aeneas is wounded before Venus's aid restores him. He threatens the Latin city itself. Believing Turnus dead, Amata kills herself. Turnus finally accepts that he must face Aeneas and dismisses Juturna. Aeneas defeats him and wounds him in the duel. Turnus yields and asks only that his body be returned. Aeneas pauses, nearly merciful, until he sees Pallas's belt among Turnus's spoils. Calling on the memory of Pallas, he kills Turnus. The poem ends immediately, leaving the promised union with Lavinia and the eventual founding of Rome outside the narrated action.",
-            "through": {
-              "chapter": 12
-            }
-          }
-        ],
-        "sources": [
-          {
-            "imported_at": "2026-08-07",
-            "ref": "model-knowledge",
-            "type": "community"
-          }
-        ],
-        "work": "the-aeneid"
-      }
-    },
-    "the-aeneid-vergil": {
-      "characters": {
-        "characters": [
-          {
             "description": "A Trojan prince, son of Venus and the late Anchises, who leads survivors of Troy toward the homeland promised to their descendants in Italy. He is a tested warrior and a dutiful guardian of his people, but the divine mission placed on him repeatedly conflicts with his personal wishes. When a storm drives his fleet toward North Africa, he enters an unknown land worried for the ships and companions scattered at sea.",
             "id": "aeneas",
             "name": "Aeneas",
@@ -389,51 +163,51 @@
             "type": "community"
           }
         ],
-        "work": "the-aeneid-vergil"
+        "work": "the-aeneid"
       },
       "recaps": {
-        "ending": "After Camilla's death weakens the Italian forces, both sides attempt to settle the war through a duel between Aeneas and Turnus. Juno's agent Juturna helps break the truce, and Aeneas is wounded before returning to battle. He attacks Latinus's city, where Amata, mistakenly believing Turnus dead, takes her own life. Turnus finally meets Aeneas in single combat and is defeated. He asks to be spared and returned to his father, and Aeneas initially hesitates. Then Aeneas sees that Turnus is wearing the sword belt taken from Pallas after killing him. Recalling his duty to the dead youth and to Evander, Aeneas kills Turnus. The poem stops at that act, with the military obstacle to the Trojan settlement removed but without narrating Aeneas's marriage, the later union of the peoples, or the founding generations that prophecy has promised.",
-        "in_short": "After Troy's destruction, Aeneas leads refugees west toward an Italian homeland promised by fate. Juno drives them to Carthage, where Queen Dido shelters them and falls in love with Aeneas; when he obeys the gods and leaves, she dies by suicide. In Italy, Aeneas consults the dead and learns that his descendants will become the Roman people. King Latinus welcomes him and offers a marriage alliance with Lavinia, but Juno incites opposition led by Turnus, Lavinia's local suitor. Aeneas gains Arcadian and Etruscan allies, while the war kills young Pallas, the enemy champions Mezentius and Camilla, and many Trojans and Italians. Attempts at peace fail. Aeneas defeats Turnus in a final duel and considers mercy, but the sight of Pallas's captured belt makes him avenge the youth by killing Turnus. The poem ends there, at the violent removal of the last barrier to the Trojans' future in Italy.",
+        "ending": "Aeneas and Turnus agree to settle the war by single combat, but Juno's agent Juturna helps provoke the armies into breaking the truce. Aeneas is wounded, healed with Venus's aid, and returns to battle. When he threatens the Latin city, Queen Amata mistakenly believes Turnus dead and takes her own life. Turnus finally dismisses Juturna and faces Aeneas. The Trojan defeats and wounds him. Turnus concedes and asks that his body be returned to his father; Aeneas hesitates and is close to sparing him. He then notices that Turnus is wearing the sword belt taken from Pallas, the young Arcadian entrusted to Aeneas and killed earlier by Turnus. Anger and his obligation to avenge Pallas overcome mercy, and Aeneas kills Turnus. The poem stops at that death. The marriage to Lavinia, the union of Trojans and Latins, and the eventual rise of Rome remain foretold rather than narrated, while Aeneas's final act leaves the cost and moral character of the destined victory unresolved.",
+        "in_short": "After Troy falls, Aeneas leads survivors toward Italy, where prophecy promises that their descendants will found Rome. Juno opposes them, driving the fleet to Carthage. Queen Dido shelters Aeneas and falls in love with him, but he obeys the gods and departs; she kills herself and curses his people. In Italy, Aeneas visits the underworld, where Anchises reveals Rome's future. King Latinus welcomes the Trojans and intends Aeneas to marry Lavinia, but Juno inflames Queen Amata and Lavinia's suitor Turnus, starting a war. Aeneas gains Arcadian and Etruscan allies. Turnus kills Evander's son Pallas, and Aeneas answers with a devastating counterattack. After further losses, including Camilla, the conflict narrows to a duel. Aeneas defeats Turnus and considers mercy, but sees Pallas's captured belt on him and kills him. The poem ends before the foretold political union, with Rome's future secured through a victory marked by grief and vengeance.",
         "license": "CC-BY-SA-4.0",
         "recaps": [
           {
             "scope": "book",
-            "text": "Juno, hostile to Troy and fearful of its descendants, sends a storm against Aeneas's refugee fleet. The ships are scattered, but Neptune calms the sea and Aeneas reaches the coast of North Africa. Venus assures him that his missing companions are safe and directs him toward Carthage. Queen Dido, herself an exile who escaped Tyre after her husband's murder, welcomes the Trojans and asks Aeneas to explain their long journey. Aeneas begins with Troy's final night: the Greeks leave behind the wooden horse, Sinon persuades the Trojans to take it inside, and Greek soldiers emerge after dark. Aeneas fights through the doomed city, witnesses Priam's death, and is warned by Venus to save his family. He escapes carrying Anchises and leading Ascanius, but loses his wife Creusa. Her shade tells him that a new kingdom and marriage await him abroad, so he gathers the surviving Trojans to leave their ruined homeland.",
+            "text": "Years after Troy's destruction, Aeneas leads Trojan refugees toward Italy, the homeland promised by fate. Juno, fearing the future Roman power that will descend from them and still hostile to Troy, persuades Aeolus to unleash a storm. Neptune calms the sea, but only part of the fleet reaches the North African coast. Venus assures her son Aeneas that the missing ships are safe and directs him to Carthage, where Queen Dido is building a new city after fleeing Tyre. Dido welcomes the shipwrecked Trojans and offers assistance. Venus, uncertain of the queen's intentions and Juno's designs, sends Cupid in the likeness of Ascanius to inspire Dido with love for Aeneas. At a banquet, Dido asks the Trojan leader to tell how his city fell and what happened during his long journey. Aeneas begins his account with the final night of Troy. The refugees are temporarily secure, but the divine struggle over their destination has become entangled with Dido's emotions and Carthage's future.",
             "through": {
-              "chapter": 2
+              "chapter": 1
             }
           },
           {
             "scope": "book",
-            "text": "Aeneas tells Dido how the refugees searched across the Mediterranean, repeatedly misreading prophecies before learning that their destination was Italy. Along the way they meet displaced Trojans, survive the Cyclopes' coast, and lose Anchises in Sicily. In Carthage, Venus and Juno both influence Dido's growing attachment to Aeneas. A storm during a hunt brings the pair together, and Dido treats their bond as a marriage, neglecting other obligations. Jupiter sends Mercury to remind Aeneas that his mission belongs to Ascanius and future generations. Aeneas prepares to depart despite Dido's pleas and anger. After the fleet sails, Dido builds a pyre from his possessions, curses Aeneas and the future relations between their peoples, and dies on his sword. Aeneas sees the flames from sea without knowing exactly what has happened.",
+            "text": "Aeneas tells Dido how the Greeks left a wooden horse outside Troy and appeared to sail away. The captive Sinon persuaded the Trojans that bringing it inside would protect their city; despite Laocoon's warnings, they accepted the deception. Greek warriors emerged from the horse at night and opened Troy to the returning army. Aeneas fought through the collapsing city until divine signs showed him that resistance could not save it. He escaped carrying his father Anchises and leading his son Ascanius, but his wife Creusa was lost. Her shade told him to continue toward a new homeland. His account then follows the refugees across the Mediterranean. Repeated omens and prophecies gradually clarify that their destination is Italy, though mistakes, hostile creatures, dangerous coasts, and the Cyclops delay them. They meet Trojan survivors Andromache and Helenus, who provide guidance. Anchises dies in Sicily, a personal loss that leaves Aeneas responsible for leading alone. A storm then brings the exhausted fleet to Carthage, completing the story Dido requested.",
             "through": {
-              "chapter": 4
+              "chapter": 3
             }
           },
           {
             "scope": "book",
-            "text": "Driven back to Sicily by bad weather, Aeneas marks the anniversary of Anchises' death with sacrifices and funeral games. Juno prompts the weary Trojan women to burn the ships, but rain saves most of the fleet. Those unwilling or unable to continue remain in a new settlement while Aeneas sails on with the rest; his helmsman Palinurus is lost before they reach Italy. At Cumae, the Sibyl leads Aeneas into the underworld. He encounters the unburied Palinurus, the silent shade of Dido, fallen Trojan warriors, and the punishments and rewards allotted to the dead. Anchises reveals souls waiting for future lives and identifies major figures who will arise from the Roman line. Aeneas returns to the living with a clearer understanding that his private losses serve a much larger historical destiny.",
+            "text": "Dido's divinely intensified love for Aeneas consumes her attention. Juno proposes joining the pair, and during a hunt a storm drives them into the same cave. Dido treats what follows as a marriage, while Aeneas remains bound to the future in Italy. Jupiter sends Mercury to remind him of that duty. Aeneas prepares the fleet in secret, but Dido discovers the plan, confronts him, and cannot persuade him to stay. He departs despite her appeals. Dido builds a pyre with his belongings, curses Aeneas and his descendants, and kills herself with his sword, establishing a legendary source for future hostility between Carthage and Rome. Back in Sicily, Aeneas honors the anniversary of Anchises's death with funeral games. Juno prompts the weary Trojan women to burn the ships, but rain saves most of them. Those unwilling to continue remain in a new settlement. The fleet sails for Italy, and the helmsman Palinurus is lost overboard. The Trojans finally reach Cumae, where Aeneas seeks the Sibyl and prepares for a journey below the world of the living.",
             "through": {
-              "chapter": 6
+              "chapter": 5
             }
           },
           {
             "scope": "book",
-            "text": "The Trojans enter the Tiber region and recognize that they have reached the promised land. King Latinus receives them peacefully because an oracle has said Lavinia must marry a foreigner, but Juno sends the Fury Allecto to inflame Queen Amata, Turnus, and the countryside. A hunting accident involving Ascanius and a cherished stag becomes the immediate cause of war. Latinus cannot contain the anger, and Italian peoples gather behind Turnus. Aeneas follows divine guidance upriver to Evander's Arcadian settlement, on the ground where Rome will one day stand. Evander allies with him and sends Pallas and Arcadian troops under his command. The Etruscans also join Aeneas because Turnus shelters their deposed tyrant Mezentius. Venus brings Aeneas armor made by Vulcan, including a shield that depicts the distant Roman future, and Aeneas prepares to return to his threatened camp with his new allies.",
+            "text": "Guided by the Sibyl and carrying the golden bough required for entry, Aeneas descends into the underworld. He encounters the unburied dead, victims of false judgment, warriors, and those destroyed by love. Dido refuses to answer him and returns to the shade of her first husband. In Elysium, Anchises explains the purification and rebirth of souls, then shows Aeneas a procession of future Roman figures, giving imperial history a place within his personal duty. Aeneas returns to the living and sails north into Latium. King Latinus has received signs that Lavinia must marry a foreigner and welcomes the Trojan embassy, offering alliance and marriage. Juno refuses to accept the peaceful settlement. Through the Fury Allecto she inflames Queen Amata, Turnus, and the countryside. Ascanius's killing of a cherished stag triggers the first bloodshed, and Italy gathers for war. Aeneas travels to seek allies. The Arcadian king Evander receives him at Pallanteum, recounts the defeat of the monster Cacus, and entrusts his son Pallas to the campaign. Venus obtains divine armor for Aeneas, including a shield depicting the still-distant history of Rome.",
             "through": {
               "chapter": 8
             }
           },
           {
             "scope": "book",
-            "text": "While Aeneas seeks allies, Turnus attacks the Trojan camp. The friends Nisus and Euryalus try to carry news through the enemy lines; after a successful raid they are discovered and killed, and their deaths deepen the cost of the siege. Turnus breaks into the fortifications but is eventually forced back into the river. When Aeneas returns with Arcadian and Etruscan forces, a wider battle follows. Pallas fights bravely but is killed by Turnus, who takes the young man's decorated belt. Aeneas, enraged by the loss of the youth entrusted to him, cuts through the opposition. He kills Lausus, who dies protecting his father Mezentius, then grants the young enemy respect in death. Mezentius returns to avenge his son and is also killed. The gods permit the war to continue toward its fated result, while Juno temporarily removes Turnus from danger.",
+            "text": "While Aeneas is away, Turnus attacks the Trojan camp. The ships are transformed and escape burning, but the Trojans remain besieged. Nisus and Euryalus attempt a night mission through the enemy lines; after early success they are discovered and killed, and their deaths deepen the cost of a war driven by competing claims and divine interference. Turnus breaks into the camp and inflicts heavy losses before leaping into the river to escape. Aeneas returns with Arcadian and Etruscan allies. In the open battle that follows, Pallas fights bravely but is killed by Turnus, who takes the young man's decorated sword belt. Grief turns Aeneas's campaign into a personal quest for vengeance. He cuts through the Italian ranks and refuses mercy to several opponents. Juno temporarily removes Turnus from danger. Aeneas then defeats Mezentius's son Lausus and, moved too late by the son's courage, kills Mezentius as well. By the close of the battle, the Trojans have regained the initiative, but Aeneas must return Pallas's body to Evander and face what his promise to protect the young man has become.",
             "through": {
               "chapter": 10
             }
           },
           {
             "scope": "book",
-            "text": "Aeneas sends Pallas's body home to Evander and agrees to a pause for burial, while the Italians debate whether to continue. Turnus refuses to yield his claim. In renewed fighting, Camilla leads the Italian cavalry with great success until Arruns kills her; the Italians retreat and Turnus returns too late to prevent their defeat. A duel between Aeneas and Turnus is arranged, but Juturna, Turnus's divine sister, helps provoke a breach of the truce. Aeneas is wounded, healed, and turns his assault toward Latinus's city. Amata believes Turnus has died and takes her own life. Turnus then stops avoiding the duel. Aeneas defeats him and stands over him as Turnus asks that his body be returned to his father. Aeneas wavers, but notices the belt Turnus stripped from Pallas. Acting as Pallas's avenger, he kills Turnus. The poem ends with Turnus's death, leaving the foretold marriage and political settlement beyond the narrative.",
+            "text": "Aeneas sends Pallas home with honor and grants a truce for burial. Evander mourns his son but asks that Turnus pay for the death. Debate divides the Latins, and Turnus's political position weakens even as he continues the war. Camilla leads the Italian cavalry with great success until Arruns kills her; her death breaks the defense and forces Turnus back toward the city. A single combat between Aeneas and Turnus is arranged, but Juno sends Turnus's divine sister Juturna to disrupt it. The truce collapses into renewed fighting, and Aeneas is wounded before Venus's aid restores him. He threatens the Latin city itself. Believing Turnus dead, Amata kills herself. Turnus finally accepts that he must face Aeneas and dismisses Juturna. Aeneas defeats him and wounds him in the duel. Turnus yields and asks only that his body be returned. Aeneas pauses, nearly merciful, until he sees Pallas's belt among Turnus's spoils. Calling on the memory of Pallas, he kills Turnus. The poem ends immediately, leaving the promised union with Lavinia and the eventual founding of Rome outside the narrated action.",
             "through": {
               "chapter": 12
             }
@@ -446,7 +220,7 @@
             "type": "community"
           }
         ],
-        "work": "the-aeneid-vergil"
+        "work": "the-aeneid"
       }
     },
     "the-affair": {
