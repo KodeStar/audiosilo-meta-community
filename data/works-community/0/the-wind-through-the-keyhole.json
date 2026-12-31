@@ -4222,6 +4222,201 @@
       }
     },
     "theodore-boone-the-abduction": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Theo"
+            ],
+            "description": "Theodore Boone is thirteen years old and the best friend of April Finnemore. They chat by phone or online every night. He lives with his parents, Woods and Marcella Boone, both lawyers at Boone & Boone, and the family dog Judge, whom Theo rescued in Animal Court two years earlier. Theo spends afternoons at the law office and hopes to become a trial lawyer.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "April Finnemore is thirteen years old and Theodore Boone's best friend. She is abducted from her bedroom between 9:15 p.m. and 3:30 a.m., leaving behind her laptop, toothbrush, and backpack but taking her sweater and sneakers. She is the youngest of three children of May and Thomas Finnemore.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Woods Boone is Theodore Boone's father and a real estate lawyer at Boone & Boone, where he is a partner. He lives with his wife Marcella and son Theo above the family law office at 415 Park Street.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Marcella Boone is Theodore Boone's mother and a divorce lawyer at Boone & Boone, where she is a partner. She lives with her husband Woods and son Theo at the family law office.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Judge is the Boone family dog, a mutt Theodore Boone rescued in Animal Court two years earlier. Judge lives with the Boones and shares Theo's bedroom.",
+            "id": "judge",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "May Finnemore is April's mother. She has prior drug convictions, keeps goats, makes cheese sold from a yellow funeral hearse, and keeps a pet spider monkey.",
+            "id": "may-finnemore",
+            "name": "May Finnemore",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Tom"
+            ],
+            "description": "Thomas Finnemore is April's father, an aging hippie musician in a garage band who is often away for weeks at a time. He buys and sells antique furniture.",
+            "id": "thomas-finnemore",
+            "name": "Thomas Finnemore",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Jack Leeper is an escaped convict and career criminal who served a life sentence for kidnapping in California. He is April Finnemore's former pen pal, and police found five of her letters in his prison cell. He is the prime suspect in April's abduction.",
+            "id": "jack-leeper",
+            "name": "Jack Leeper",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Uncle Ike"
+            ],
+            "description": "Ike Boone is Theodore Boone's uncle and a former partner at Boone & Boone who was forced to leave the firm after getting into trouble. He now runs a practice for people with no money.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Woody is a student search party member with an iPad used for GPS and Google Earth during the search for April Finnemore. He emerges as a leader of the search effort.",
+            "id": "woody",
+            "name": "Woody",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Justin is a student search party leader and confident athlete who helps organize the search for April Finnemore in Delmont and Maury Hill.",
+            "id": "justin",
+            "name": "Justin",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Detective Slater is a police detective who interrogates Jack Leeper at the station alongside Detective Capshaw.",
+            "id": "detective-slater",
+            "name": "Detective Slater",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Detective Capshaw is a police detective who co-interrogates Jack Leeper with Detective Slater at the police station.",
+            "id": "detective-capshaw",
+            "name": "Detective Capshaw",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Mrs. Gladwell is the school principal who leads assemblies and summons Theodore Boone to her office.",
+            "id": "mrs-gladwell",
+            "name": "Mrs. Gladwell",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Chase Whipple is Theodore Boone's friend, a brilliant but reckless student chemist and computer hacker. He helps Theo search for April and maintain cover stories during the investigation.",
+            "id": "chase-whipple",
+            "name": "Chase Whipple",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Teresa Knox is a prosecutor who takes charge of the jail meeting with Jack Leeper and rejects his deal offer, warning him he faces up to forty years for kidnapping.",
+            "id": "teresa-knox",
+            "name": "Teresa Knox",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Vince Snyder is an Alpha Nu fraternity brother from Washington D.C. who posted photos of April Finnemore on an unsecured Facebook page.",
+            "id": "vince-snyder",
+            "name": "Vince Snyder",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Zack is a band roadie for Plunder who confronted Ike Boone, Theodore Boone, and April on the patio behind the Kappa Theta house and accepted Ike's cover story, letting them leave.",
+            "id": "zack",
+            "name": "Zack",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "St. Nick"
+            ],
+            "description": "Judge Jolly is a Family Court judge known behind his back as St. Nick. He appoints Marcella Boone as April's temporary guardian and schedules a custody hearing.",
+            "id": "judge-jolly",
+            "name": "Judge Jolly",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0052OMD7M",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-abduction"
+      },
       "recaps": {
         "ending": "Theodore Boone remains thirteen, lives with his parents Woods and Marcella Boone at Boone & Boone, and is heading to a lunch date with April Finnemore after rescuing her. April is home under Marcella Boone's temporary guardianship with conditions: her parents must notify her before overnight absences, begin marriage counseling with Doctor Francine Street, and April must have a cell phone for emergencies. Thomas Finnemore returned home after his band Plunder dissolved, remains under court supervision, and is distrusted by April. May Finnemore is in therapy and outpatient rehab with morning drug tests; her recovery is unresolved. Jack Leeper was cleared of the abduction, had charges dropped, and was sent back to California. Marcella Boone continues as temporary guardian overseeing the conditions. Judge Gantry notes the Pete Duffy retrial resumes in six weeks, an open series thread.",
         "in_short": "Theodore Boone's best friend April Finnemore is abducted from her bedroom, and escaped convict Jack Leeper becomes the prime suspect. After Leeper is captured but refuses to cooperate, Theo confirms from a Facebook photo that April is alive at a party in Chapel Hill with her father and his band. Theo and his uncle Ike retrieve her and bring her home. Leeper is cleared and sent back to California, and the Family Court appoints Marcella Boone as April's temporary guardian, ordering April to remain home under conditions.",
