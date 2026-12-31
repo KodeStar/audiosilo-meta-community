@@ -4460,6 +4460,57 @@
         "work": "theodore-boone-the-abduction"
       }
     },
+    "theodore-boone-the-accomplice": {
+      "recaps": {
+        "ending": "Tony and Woody Lambert walk free after their acquittal but face future hearings for underage drinking and Tony's probation violation, with Major Ludwig supervising Woody and random drug testing likely for a year. Garth Tucker remains free on bond and his armed robbery case is postponed by his lawyer Clifford Nance; the Major doubts Garth will face a jury, and the brothers suspect Garth still has cash to bribe someone else. Rodney Wall is snubbed by the Lambert family and has no further role. Daisy Lambert works late shifts at Santo's restaurant and remains estranged from her current husband. Ike Boone continues advising Theodore on bail reform and the bribe situation. Marcella and Woods Boone supported the bail effort and remain at Boone & Boone. April Finnemore was not involved in the bail crisis, and Theo feels guilty for neglecting her. Omar Cheepe and Paco remain at large, threatening revenge against Theo Boone, and Bobby Escobar's immigration status stays unresolved. Pete Duffy is serving life without parole plus two years with no further role.",
+        "in_short": "Thirteen-year-old Theodore Boone watches his close friend Woody Lambert get arrested for armed robbery alongside Woody's older brother Tony and eighteen-year-old Garth Tucker, who used a plastic water pistol during a convenience store robbery. Woody and Tony insist they only waited in the car, but accomplice liability means they face the same punishment as Garth. While Garth is released on bond, the Lambert boys remain in jail until Theo's mother raises bail money through the firm trust account. Over the weekend a judicial hold delays their release, and Garth later tries to bribe Tony with five thousand dollars to support a false defense story. Woody and Tony refuse to lie, even when their own lawyer pressures them to take a plea deal. At their Youth Court trial before Judge Pendergrast, surveillance video and eyewitness testimony place only Garth at the scene, and Garth invokes the Fifth Amendment on every substantive question. Both boys are acquitted of being accomplices to armed robbery, though they still face pending underage-drinking and probation-violation hearings. Meanwhile, Omar Cheepe and Paco remain at large and threaten revenge against Theo Boone, an unresolved threat carried from earlier books.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "The series follows Theodore Boone, a thirteen-year-old aspiring lawyer in Strattenburg who repeatedly finds himself at the center of legal controversies. In an earlier book, Theo helped convict accused murderer Pete Duffy, who fled after a mistrial but was later arrested and pled guilty to murder and escape, serving life without parole plus two years. Duffy's former defense attorney Clifford Nance ordered associates Omar Cheepe and Paco to watch Theo Boone. Bobby Escobar, the prosecution's star eyewitness, received a fifty-thousand-dollar reward trust but has unresolved immigration status. Theo continues to navigate his parents' law practice at Boone & Boone while pursuing his legal ambitions.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theodore Boone's close friend Woody Lambert is arrested alongside Woody's older brother Tony and eighteen-year-old Garth Tucker for an armed robbery at a convenience store. Garth used a black pistol that turned out to be a plastic water pistol and took cash. Woody and Tony maintain they were only waiting in the car and did not enter the store. Garth is released on a fifty-thousand-dollar bond while Woody and Tony remain in jail. Judge Pendergrast sets bail at ten thousand dollars for each boy, twenty thousand dollars total. Theo learns that accomplice liability means Woody could face the same punishment as Garth despite waiting in the car. His mother Marcella appears pro bono to set bail, and Theo begins raising money to free his friend.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theo and his mother deposit seventeen hundred fifty-two dollars into the firm trust account for bail, and a wire transfer brings the total to twenty-three hundred twenty dollars. Judge Pendergrast places a hold on the Lambert boys' release over the weekend and cannot be reached until Monday. Woody and Tony are moved from solitary confinement into a shared cell after twenty-four hours and both resolve to straighten up and stay in school. Garth Tucker has been out since Wednesday morning and is bragging about his lawyer on Facebook. Marcella calls Judge Pendergrast at home on Saturday to demand he lift the hold, and he reluctantly agrees to instruct the jail to release the boys.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Woody and Tony are released on bail after Marcella draws two checks of one thousand dollars each from the firm trust account to post their bond, and Woody attends Saturday study sessions at school before returning to class on Monday. Woody attends a Scout campout at Lake Marlo funded by Tony and encouraged by Major Ludwig, who volunteers as Woody's Youth Court counselor. However, Woody's bail terms forbid leaving the county, and bail bondsman Bob Hawley arrests him at school for the violation. Major Ludwig testifies at a hearing and takes full responsibility, offering to supervise Woody. Judge Pendergrast revokes Woody's bond but releases him on personal identification with Major Ludwig as supervisor, requiring weekly Monday reports on attendance and grades.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Tony and Woody Lambert stand trial before Judge Pendergrast in Youth Court. Clem Hamm testifies that Garth Tucker robbed Kall's Grocery at gunpoint with a plastic water pistol, and surveillance video from four cameras shows Garth committing the robbery with no trace of the Lambert boys. A police officer testifies that no weapons or cash were found on the boys, while Garth had cash and the water pistol. Garth invokes the Fifth Amendment on every substantive question and refuses to make eye contact with Woody or Tony. Tony and Woody take the stand and tell consistent, credible stories placing all blame on Garth. Judge Pendergrast finds both boys not guilty of being accomplices to armed robbery. Outside the courthouse, Rodney Wall tries to claim credit but is snubbed by the family and Major Ludwig. The Major takes them to lunch and advises delaying Tony's probation hearing to show improved grades and attendance, with random drug testing for a year likely. Garth Tucker remains free on bond with his armed robbery case postponed by Clifford Nance; the Major doubts Garth will face a jury, and the brothers suspect Garth still has cash to bribe someone else. Theo celebrates at Guff's Frozen Yogurt. Woody is welcomed back.",
+            "through": {
+              "chapter": 25
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:1529373956",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-accomplice"
+      }
+    },
     "theodore-boone-the-accused": {
       "characters": {
         "characters": [
