@@ -4460,6 +4460,57 @@
         "work": "theodore-boone-the-abduction"
       }
     },
+    "theodore-boone-the-accused": {
+      "recaps": {
+        "ending": "Theo is cleared of all accusations and remains thirteen, living with his parents at Boone & Boone, though he still feels guilty about copying the firm's InfoBrief password and plans to tell his mother eventually. Ike accessed the divorce files using Theo's password and offered to take the blame if discovered; they agree to revisit the disclosure in one month. Marcella Boone withdrew from representing Linda Finn due to conflict of interest. Jonah and Jessie Finn are in custody and headed to juvenile detention and Youth Court. Pete Duffy remains a fugitive at large after attempting to flee to Mexico with a fake passport, so his retrial is still pending. The Finn divorce and custody battle remains unresolved.",
+        "in_short": "Theo Boone, a thirteen-year-old aspiring lawyer, is framed for the burglary of Big Mac's computer store when stolen tablets appear in his school locker and his cap is found at the break-in scene. With help from his uncle Ike and his friends, Theo uncovers that Jonah and Jessie Finn, sons of his mother's divorce client, carried out the campaign out of a grudge against Marcella Boone. The Finn brothers confess, Theo is exonerated, and Pete Duffy remains a fugitive at large.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Theo Boone is thirteen years old and lives with his parents, Woods and Marcella Boone, who run the law firm Boone & Boone in Strattenburg. He is an aspiring lawyer who knows the courthouse and its hidden passageways well and often watches trials. His uncle Ike Boone is a disbarred former partner at the firm who now works as an accountant and tax adviser. Pete Duffy is a wealthy defendant accused of strangling his wife. His first trial ended in mistrial four months earlier, and his second murder trial is about to begin at the Strattenburg Courthouse.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Pete Duffy's second murder trial begins at the Strattenburg Courthouse. Theo skips homeroom to watch, using a release from Principal Gladwell and permission from Judge Henry Gantry. Duffy fails to appear, and Judge Gantry grants a mistrial. On the ride home, Paco follows Theo in a black Jeep Cherokee, smiling but saying nothing. Buck Boland, a part-time security guard in an All-Pro Security uniform who carries a pistol, confronts Theo in his backyard and grabs his bike handlebars.",
+            "through": {
+              "chapter": 1
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theo's bike tire is slashed and his locker is vandalized. Stolen Linx 0-4 Tablets from Big Mac's computer store turn up in his locker, and his cap with the initials T.B. is found at the break-in scene. Detectives Vorman and Hamilton name Theo the prime suspect and obtain a warrant to search the Boone house.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ike identifies Jonah and Jessie Finn, sons of Marcella Boone's divorce client, as the prime suspects in the campaign against Theo, motivated by a grudge over their parents' divorce. Stolen tablets are found in the Finn brothers' school lockers, and a warrant is issued to search the Finn home. Theo's uncle Ike has accessed the firm's divorce files using a password Theo copied.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Jonah and Jessie Finn confess to stealing from Big Mac's Systems, planting the stolen tablets in Theo's locker, slashing his tires, and throwing a rock through the Boone & Boone office window, motivated by a grudge against Marcella Boone over their parents' divorce. Theo is fully exonerated. The stolen goods are recovered from a crawl space above the Finn garage. Both brothers are headed to juvenile detention and Youth Court. Marcella Boone withdraws from representing Linda Finn due to conflict of interest. Pete Duffy remains a fugitive at large after attempting to flee to Mexico with a fake passport, leaving his retrial pending.",
+            "through": {
+              "chapter": 25
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0083VTQPS",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-accused"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
