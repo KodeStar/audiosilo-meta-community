@@ -4461,6 +4461,231 @@
       }
     },
     "theodore-boone-the-accomplice": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Prominent criminal defense lawyer and Pete Duffy's former attorney from earlier books. Ordered Omar Cheepe to watch Theo Boone but not approach him.",
+            "id": "clifford-nance",
+            "name": "Clifford Nance",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Most wanted man in Strattenburg history, accused of strangling his wife Myra Duffy. Fled after a mistrial.",
+            "id": "pete-duffy",
+            "name": "Pete Duffy",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Associate working for Clifford Nance who speaks Spanish. Was told by Nance to keep an eye on Theo Boone but not approach him.",
+            "id": "omar-cheepe",
+            "name": "Omar Cheepe",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Omar Cheepe's associate whose native tongue is Spanish.",
+            "id": "paco",
+            "name": "Paco",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Undocumented worker from El Salvador who worked at Waverly Creek golf course and saw Pete Duffy enter his home around 11:45 a.m. on the day Myra Duffy was murdered. Prosecution's star eyewitness with unresolved immigration status.",
+            "id": "bobby-escobar",
+            "name": "Bobby Escobar",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Pete Duffy's wife, found strangled in her living room while Pete played golf. There was a one-million-dollar life insurance policy with Pete as beneficiary. Deceased.",
+            "id": "myra-duffy",
+            "name": "Myra Duffy",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Theo"
+            ],
+            "description": "Thirteen-year-old student at Strattenburg Middle School and only child of lawyers Woods and Marcella Boone at Boone & Boone. Captain of the Debate Team, near-Eagle Scout in Boy Scout Troop 1440, and owner of a rescued dog named Judge. Aspiring courtroom lawyer who worries about his friend Woody Lambert.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Theo's close friend since fourth grade. Thirteen years old, unhappy and unsmiling, living an unstable home life with an often-absent stepfather and an older brother who has been arrested once. Burdened by his family situation.",
+            "id": "woody-lambert",
+            "name": "Woody Lambert",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Woody's older brother, a high school sophomore who is dropping out or flunking out. Previously arrested.",
+            "id": "tony-lambert",
+            "name": "Tony Lambert",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's mother and a divorce lawyer at Boone & Boone. Partner in the firm and considered by Elsa to be Theo's second mother.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's father and a real estate lawyer at Boone & Boone. Smokes a pipe and advises Theo about getting involved with Woody's situation.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's uncle and older brother of Woods Boone. A former lawyer who works above a Greek deli and visits Theo every Monday afternoon.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's favorite friend-girl, though not a real girlfriend.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "the Major"
+            ],
+            "description": "Leader of Boy Scout Troop 1440, which he dismisses at 5 p.m. on a Tuesday.",
+            "id": "major-ludwig",
+            "name": "Major Ludwig",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Boone & Boone's secretary and receptionist. Knows Theo's schedule and considers herself Theo's second mother.",
+            "id": "elsa",
+            "name": "Elsa",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Boone family dog, a mutt rescued by Theo in Animal Court two years earlier. Waits under Theo's desk at the office.",
+            "id": "judge",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Woody and Tony's mother. Works two part-time jobs and is tired and frazzled, barely keeping the family afloat. Worried about Tony skipping school.",
+            "id": "daisy-lambert",
+            "name": "Daisy Lambert",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Eighteen-year-old who drives a green Mustang and is known to speed. Has beer and a black pistol, robs a convenience store, and is arrested alongside Woody and Tony. The apparent instigator of the armed robbery.",
+            "id": "garth-tucker",
+            "name": "Garth Tucker",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Police captain who knew Theo through his mother's adoption work for him. Takes Theo and Daisy to the jail holding room where Woody and Tony tell their story.",
+            "id": "rick-pruitt",
+            "name": "Captain Rick Pruitt",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's teacher at Strattenburg Middle School and a former lawyer. Tells Theo that Woody's mother informed the school about the arrest.",
+            "id": "mr-mount",
+            "name": "Mr. Mount",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Public defender assigned to Youth Court matters. Assigned to represent Woody and Tony Lambert but has not yet come into the office.",
+            "id": "rodney-wall",
+            "name": "Rodney Wall",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Presides over Youth Court in a small, private courtroom. Relaxed but firm, refuses to proceed without lawyers present.",
+            "id": "frank-pendergrast",
+            "name": "Judge Frank Pendergrast",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Tech-savvy affluent friend of Theo who creates the MobMoney crowdfunding page to raise bail money for Woody and Tony.",
+            "id": "chase-whipple",
+            "name": "Chase Whipple",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:1529373956",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-accomplice"
+      },
       "recaps": {
         "ending": "Tony and Woody Lambert walk free after their acquittal but face future hearings for underage drinking and Tony's probation violation, with Major Ludwig supervising Woody and random drug testing likely for a year. Garth Tucker remains free on bond and his armed robbery case is postponed by his lawyer Clifford Nance; the Major doubts Garth will face a jury, and the brothers suspect Garth still has cash to bribe someone else. Rodney Wall is snubbed by the Lambert family and has no further role. Daisy Lambert works late shifts at Santo's restaurant and remains estranged from her current husband. Ike Boone continues advising Theodore on bail reform and the bribe situation. Marcella and Woods Boone supported the bail effort and remain at Boone & Boone. April Finnemore was not involved in the bail crisis, and Theo feels guilty for neglecting her. Omar Cheepe and Paco remain at large, threatening revenge against Theo Boone, and Bobby Escobar's immigration status stays unresolved. Pete Duffy is serving life without parole plus two years with no further role.",
         "in_short": "Thirteen-year-old Theodore Boone watches his close friend Woody Lambert get arrested for armed robbery alongside Woody's older brother Tony and eighteen-year-old Garth Tucker, who used a plastic water pistol during a convenience store robbery. Woody and Tony insist they only waited in the car, but accomplice liability means they face the same punishment as Garth. While Garth is released on bond, the Lambert boys remain in jail until Theo's mother raises bail money through the firm trust account. Over the weekend a judicial hold delays their release, and Garth later tries to bribe Tony with five thousand dollars to support a false defense story. Woody and Tony refuse to lie, even when their own lawyer pressures them to take a plea deal. At their Youth Court trial before Judge Pendergrast, surveillance video and eyewitness testimony place only Garth at the scene, and Garth invokes the Fifth Amendment on every substantive question. Both boys are acquitted of being accomplices to armed robbery, though they still face pending underage-drinking and probation-violation hearings. Meanwhile, Omar Cheepe and Paco remain at large and threaten revenge against Theo Boone, an unresolved threat carried from earlier books.",
