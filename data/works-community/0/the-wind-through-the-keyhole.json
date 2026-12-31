@@ -4790,6 +4790,64 @@
         "work": "theodore-boone-the-accused"
       }
     },
+    "theodore-boone-the-activist": {
+      "recaps": {
+        "ending": "The Red Creek Bypass is defeated at the public hearing when the county commission vote fails 2-2-1. Theodore Boone is celebrated as the leader of the youth opposition. The Quinn farm and Jackson Elementary are safe, and Judge the dog has recovered with his broken leg almost healed. Joe Ford, a 50 percent owner of PLT Corporation, fired Boone & Boone after Theo opposed him. Commission chairman Mitchell Stak voted Yes, and his son-in-law Stu Malzone stands to profit from PLT, but Theo never mailed the anonymous letter exposing the conflict. Theo keeps secret knowledge of Joe Ford's confidential files under attorney-client confidence. Surviving major players: Theo Boone holds unsent letters and secret file knowledge; Woods Boone created PLT Corporation and lost Joe Ford as a client; Marcella Boone is proud but concerned; Ike Boone remains Theo's adviser after telling him to bury the file secret; Judge has recovered; Sebastian Ryan remains an activist ally; Hardie Quinn's farm is saved; Chase Whipple, Woody, and April Finnemore are activist team members. The Pete Duffy fugitive thread from earlier books remains open.",
+        "in_short": "Thirteen-year-old Theodore Boone, an aspiring lawyer in Strattenburg, leads a youth campaign against the Red Creek Bypass, a $200 million road project that threatens homes, farms including his friend Hardie Quinn's, a school, and a church. After survey crew members badly injure his dog Judge, Theo and friends form an activist team, make a viral protest video, and Theo speaks at the public hearing. The county commission vote fails 2-2-1, defeating the bypass. Theo keeps secret an anonymous conflict-of-interest letter about the commission chairman and his uncle's advice to bury what he saw in a client file.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously in the Theodore Boone series: Theodore Boone is a thirteen-year-old aspiring lawyer in Strattenburg who lives with his parents Woods and Marcella Boone at the Boone & Boone law office. He has rescued and cares for Judge the dog. Earlier books left the wealthy fugitive Pete Duffy at large, with a retrial pending. Theo has helped resolve legal cases involving his community before this story begins.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: The Red Creek Bypass, a $200 million eight-mile road project, is announced as a town priority, dividing opinion between supporters and opponents. On a Scout camping trip, Falcon Patrol member Percy Dixon is bitten by a copperhead after agitating it. Theo is suspended as Falcon Patrol leader for not clearing the area quickly enough.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: Theo joins Hardie and Woody on a fishing trip to the Quinn family farm, where a state-hired survey crew trespasses to do preliminary bypass work. The crew confronts the boys; one member breaks Theo's phone and another strikes Judge repeatedly with a wooden stake, badly injuring the dog. Theo carries Judge toward help.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: The survey crew members are arrested and convicted in Animal Court for assaulting Theo and attacking Judge, who recovers. Theo joins the Stratten Environmental Council's anti-bypass campaign with Hardie. Theo sneaks into his father's office and finds PLT Corporation documents showing Joe Ford holds 50 percent and commission chairman Mitchell Stak's son-in-law Stu Malzone holds 20 percent, revealing a conflict of interest if the bypass passes.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far in this book: Chase Whipple joins the team and hacks county records to support the campaign. The activists make the Bypass to Nowhere video, which goes viral, and Theo writes but does not mail an anonymous conflict-of-interest letter to Mitchell Stak. At the public hearing, Theo delivers the final youth speech to an ovation. The county commission vote on the bypass fails 2-2-1, defeating the project.",
+            "through": {
+              "chapter": 28
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The story ends at a celebration party on the Quinn farm. The Quinn clan hosts neighbors, bypass opponents, and the activist kids. Judge's broken leg is almost healed. Reverend Charles Quinn leads a prayer, and Theo offers his own thanks looking at Judge. The bypass fight is over for now. Theo Boone is celebrated as the leader of the youth opposition, but he still holds unsent anonymous letters about the commission chairman's conflict of interest, and he keeps secret what he saw in Joe Ford's confidential files under attorney-client confidence.",
+            "through": {
+              "chapter": 29
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B00CS4YS0O",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-activist"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
