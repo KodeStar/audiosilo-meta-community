@@ -1416,7 +1416,7 @@
             "role": "minor"
           },
           {
-            "description": "Lettie Lang's husband and father of their son Marvis. A truck driver hauling scrap iron, he has been away from home for weeks and drinks nightly. Lettie describes him as part of a family of outlaws. He becomes a central figure in the family conflict surrounding Seth Hubbard's will.",
+            "description": "Lettie Lang's husband and father of their son Marvis. A truck driver hauling scrap iron, he has been away from home for weeks and drinks nightly. Lettie describes him as part of a family of outlaws.",
             "id": "simeon-lang",
             "name": "Simeon Lang",
             "reveal": {
@@ -1434,7 +1434,7 @@
             "role": "minor"
           },
           {
-            "description": "Lettie Lang's oldest daughter, age twenty-four, a recent Army veteran who served six years as a JAG clerk in Germany. She speaks German and French and is studying Spanish with law school ambitions. She visits Jake's office to ask about the case and supports her mother working with him, later becoming Jake's intern and trial consultant.",
+            "description": "Lettie Lang's oldest daughter, age twenty-four, a recent Army veteran who served six years as a JAG clerk in Germany. She speaks German and French and is studying Spanish with law school ambitions. She visits Jake's office to ask about the case and supports her mother working with him.",
             "id": "portia-lang",
             "name": "Portia Lang",
             "reveal": {
@@ -1443,7 +1443,7 @@
             "role": "supporting"
           },
           {
-            "description": "Jake Brigance's closest friend in the Clanton bar and a divorce lawyer who rarely arrives at his office before 9:00 a.m. He handled Seth Hubbard's second divorce about ten years earlier and represented Sybil Hubbard. He advises Jake on the Hubbard estate case and serves as a trial partner.",
+            "description": "Jake Brigance's closest friend in the Clanton bar and a divorce lawyer who rarely arrives at his office before 9:00 a.m. He handled Seth Hubbard's second divorce about ten years earlier and represented Sybil Hubbard. He advises Jake on the Hubbard estate case.",
             "id": "harry-rex-vonner",
             "name": "Harry Rex Vonner",
             "reveal": {
@@ -1452,7 +1452,7 @@
             "role": "supporting"
           },
           {
-            "description": "The last remaining Wilbanks lawyer, now disbarred, who previously hired Jake Brigance out of law school and owns the building in which Jake's office is located. He spent time as a noted early member of the Ford County NAACP. He takes an interest in the Hubbard estate case and later investigates the Hubbard family history.",
+            "description": "The last remaining Wilbanks lawyer, now disbarred, who previously hired Jake Brigance out of law school and owns the building in which Jake's office is located. He spent time as a noted early member of the Ford County NAACP. He takes an interest in the Hubbard estate case.",
             "id": "lucien-wilbanks",
             "name": "Lucien Wilbanks",
             "reveal": {
@@ -1461,7 +1461,7 @@
             "role": "supporting"
           },
           {
-            "description": "A Jackson lawyer who leads the legal team representing Seth Hubbard's children in the will contest. His firm works on a contingency basis of one-third of the recovery. He is known for aggressive, creative, and unethical tactics and proposes a fifty-thousand-dollar litigation expense budget plus investigation into Lettie Lang's background.",
+            "description": "A Jackson lawyer who leads the legal team representing Seth Hubbard's children in the will contest. His firm works on a contingency basis of one-third of the recovery. He is known for aggressive tactics and proposes a fifty-thousand-dollar litigation expense budget plus investigation into Lettie Lang's background.",
             "id": "wade-lanier",
             "name": "Wade Lanier",
             "reveal": {
@@ -1479,7 +1479,7 @@
             "role": "supporting"
           },
           {
-            "description": "A third-generation lawyer from a blue-blood Tupelo family, same age and law class as Jake Brigance. His firm prepared Seth Hubbard's formal will dated September 7, 1987, which gave Herschel and Ramona forty percent each, fifteen percent to trusts for grandchildren, and five percent to Irish Road Christian Church. He is present at Seth's funeral and later represents Herschel Hubbard before being fired.",
+            "description": "A third-generation lawyer from a blue-blood Tupelo family, same age and law class as Jake Brigance. His firm prepared Seth Hubbard's formal will dated September 7, 1987, which gave Herschel and Ramona forty percent each, fifteen percent to trusts for grandchildren, and five percent to Irish Road Christian Church. He is present at Seth's funeral.",
             "id": "stillman-rush",
             "name": "Stillman Rush",
             "reveal": {
@@ -1497,7 +1497,7 @@
             "role": "supporting"
           },
           {
-            "description": "A Memphis lawyer known as a bomb thrower, hired by Lettie Lang to represent her interests in the Hubbard estate case. He is black and from Memphis, working with partner Kendrick Bost. He proposes that Lettie be named substitute executor and his firm be counsel of record. Lettie later fires him, and Judge Atlee bars him from the courtroom.",
+            "description": "A Memphis lawyer known as a bomb thrower, hired by Lettie Lang to represent her interests in the Hubbard estate case. He is black and from Memphis, working with partner Kendrick Bost. He proposes that Lettie be named substitute executor and his firm be counsel of record.",
             "id": "booker-sistrunk",
             "name": "Booker Sistrunk",
             "reveal": {
@@ -1506,7 +1506,7 @@
             "role": "supporting"
           },
           {
-            "description": "A former district attorney from Smithfield, Mississippi, nicknamed Governor, who was defeated for re-election after the Carl Lee Hailey verdict. Booker Sistrunk brings him in as Mississippi counsel in the Hubbard case. He wants Jake off the case, a change of venue, and Judge Atlee to recuse himself. He is held in contempt of court and briefly jailed.",
+            "description": "A former district attorney from Smithfield, Mississippi, nicknamed Governor, who was defeated for re-election after the Carl Lee Hailey verdict. Booker Sistrunk brings him in as Mississippi counsel in the Hubbard case. He wants Jake off the case, a change of venue, and Judge Atlee to recuse himself.",
             "id": "rufus-buckley",
             "name": "Rufus Buckley",
             "reveal": {
@@ -1531,18 +1531,6 @@
             }
           },
           {
-            "aliases": [
-              "Lonny Clark"
-            ],
-            "description": "Seth Hubbard's surviving brother, confirmed to be the man living as Lonny Clark in Juneau, Alaska. He was found alive after being hospitalized with an infected head wound following a bar fight. He cannot travel to Mississippi due to poor health.",
-            "id": "ancil-hubbard-confirmed",
-            "name": "Ancil Hubbard",
-            "reveal": {
-              "chapter": 40
-            },
-            "role": "supporting"
-          },
-          {
             "description": "Seth Hubbard's son, age forty-six, who owns a college bar near Memphis State and lives with his mother in Memphis. He is divorced and felt nothing for his father's death. He plans to fire Lettie Lang and sell Seth's house after the funeral. He is a contestant against the handwritten will and expects to inherit under the formal will.",
             "id": "herschel-hubbard",
             "name": "Herschel Hubbard",
@@ -1561,7 +1549,7 @@
             "role": "antagonist"
           },
           {
-            "description": "Ramona Hubbard Dafoe's husband, from a preppy Jackson banking family. He builds low-end shopping centers and strip malls that are heavily mortgaged and leases cars. He is viewed by Herschel as a privileged outsider trying to regain status. He works with Wade Lanier to contest the handwritten will.",
+            "description": "Ramona Hubbard Dafoe's husband, from a Jackson banking family. He builds low-end shopping centers and strip malls that are heavily mortgaged and leases cars. He works with Wade Lanier to contest the handwritten will.",
             "id": "ian-dafoe",
             "name": "Ian Dafoe",
             "reveal": {
@@ -1588,7 +1576,7 @@
             "role": "supporting"
           },
           {
-            "description": "A smooth, well-dressed man from Chicago who claims to be Lettie Lang's cousin through the Rinds line. He presents a hand-drawn family flowchart tracing the Rinds line back to Jeremiah Rinds, a slave born around 1841. He provides leads that help Portia and Lucien trace Lettie's ancestry to Sylvester Rinds.",
+            "description": "A well-dressed man from Chicago who claims to be Lettie Lang's cousin through the Rinds line. He presents a hand-drawn family flowchart tracing the Rinds line back to Jeremiah Rinds, a slave born around 1841.",
             "id": "charley-pardue",
             "name": "Charley Pardue",
             "reveal": {
