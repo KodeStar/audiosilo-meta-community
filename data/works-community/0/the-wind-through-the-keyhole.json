@@ -5618,6 +5618,55 @@
           }
         ],
         "work": "theodore-boone-the-scandal"
+      },
+      "recaps": {
+        "ending": "The criminal charges against the five East Middle School teachers are dismissed after Judge Henry Gantry rules in their favor. Dr. Carmen Stoop announces the school board is terminating their contracts; they may reapply in two years. The district disregards previous test results and opts out of state standardized testing, losing significant state funding. Theodore Boone kept April Finnemore's anonymous letter and his uncle Ike Boone's DUI secret; his skipping school is punished with extra study hall and a month without golf. Ike Boone is sober after his DUI, has had his car keys confiscated for six months, and is biking instead of driving. April Finnemore is not exposed as the anonymous letter writer and did not send a second admission letter. Omar Cheepe and Paco remain at large and continue to threaten revenge against Theodore Boone, carrying into the next book as the primary unresolved thread. Bobby Escobar's immigration status remains unresolved.",
+        "in_short": "During standardized testing week, thirteen-year-old Theodore Boone scores ninety, one point below the Honors track, straining his relationship with his father. His close friend April Finnemore reveals that East Middle School teachers changed test scores after testing and mails an anonymous letter accusing them. The cheating scandal grows as investigators confirm abnormal erasure patterns, four teachers are suspended, and Geneva Hull confesses to Theodore's mother Marcella Boone, who represents the five teachers. The five teachers are arrested and charged with conspiracy and fraud, then released on own recognizance. Meanwhile Theodore's uncle Ike Boone is arrested for drunk driving and Theodore posts his bond and keeps it secret. At the dismissal hearing Paul London takes full responsibility and all five teachers admit wrongdoing under oath. Judge Henry Gantry dismisses the criminal charges, but Dr. Carmen Stoop announces the school board is terminating the five teachers' contracts and the district opts out of state standardized testing. The firm hosts a celebration party for the teachers.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously in the Theodore Boone series: Pete Duffy was accused of strangling his wife Myra Duffy, fled after a mistrial, was spotted on the DC Metro in disguise, and was arrested at Reagan National Airport. He pled guilty to murder and escape and is serving life without parole plus two years. Bobby Escobar, the prosecution's star eyewitness, testified identifying Duffy and received a fifty-thousand-dollar reward held in trust, but his future remains uncertain due to his immigration status. Omar Cheepe and Paco remain at large and threaten revenge against Theodore Boone. Theodore Boone helped expose the Duffy case and remains targeted by the revenge threat.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theodore Boone faces a week of standardized testing that determines high school track placement. He scores ninety overall, one point below the ninety-one needed for the Honors track, which strains his relationship with his father Woods Boone. His close friend April Finnemore also misses Honors by one point. Separately, Theodore helps Pete Holland, an eighth grader whose father Randy Holland is abusive and has been arrested. The Holland family stays at the Boone house overnight, and Randy Holland returns drunk and smashes the storm door before being arrested again. By the end of the week Randy Holland apologizes, enters a thirty-day alcohol treatment program, and the charges against him may be dismissed if he stays sober.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "scope": "book",
+            "text": "April Finnemore tells Theodore Boone that East Middle School teachers changed test scores after testing on the Saturday after the tests, and that her sister's sister Binky is the source. April mails an anonymous letter to the superintendent and the school board attorney accusing Mr. London and Ms. Kovak of cheating. Investigators find far more erasures than normal on East Middle School tests and begin interviewing teachers. Four teachers-Paul London, Emily Novak, Tom Willingham, and Penn Norman-are suspended after declining polygraph exams. Paul London admits he started the cheating three years ago and recruited the others. East Middle School's dramatic score increase is revealed to be the result of the cheating.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "All five suspended teachers are arrested and charged with conspiracy and fraud, then released on own recognizance after Judge Henry Gantry reduces their bonds. Marcella Boone represents them and plans to file a motion to dismiss. Theodore's uncle Ike Boone is arrested for drunk driving; Theodore posts Ike's five-hundred-dollar bond and keeps the arrest secret from his parents. Boone & Boone now represents all five teachers, and Paul London apologizes to Theodore on their behalf. Judge Gantry schedules a hearing on the motion to dismiss for Thursday. Theodore asks to attend but is denied, so he plans to boycott his classes. April writes a letter admitting she was the anonymous informant but agrees after talking with Theodore not to send it.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At the dismissal hearing before Judge Henry Gantry, Paul London takes full responsibility for changing the test scores and all five teachers admit wrongdoing under oath. Theodore and April watch from the balcony. Judge Gantry privately tells Theodore he will dismiss the charges, then posts an online ruling dismissing them. Dr. Carmen Stoop announces that the school board is terminating the five teachers' contracts; they may reapply in two years. The district disregards previous test results and opts out of state standardized testing, losing significant state funding. The firm hosts a celebration party for the five teachers. The criminal case is over, and the teacher cheating scandal is effectively resolved.",
+            "through": {
+              "chapter": 27
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B01D22447C",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-scandal"
       }
     },
     "theres-a-boy-in-the-girls-bathroom": {
