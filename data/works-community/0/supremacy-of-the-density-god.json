@@ -1425,7 +1425,7 @@
             "role": "supporting"
           },
           {
-            "description": "Lettie and Simeon Lang's son, age twenty-eight, serving a prison sentence of at least ten years for narcotics trafficking and an assault with a deadly weapon. Lettie borrowed five thousand dollars from Seth Hubbard when he went to prison; Seth forgave the debt four days before his death. Marvis urges his sister Portia to support Jake Brigance.",
+            "description": "Lettie and Simeon Lang's son, age twenty-eight, serving a prison sentence of at least ten years for narcotics trafficking and an assault with a deadly weapon. Lettie borrowed five thousand dollars from Seth Hubbard when he went to prison; Seth forgave the debt four days before his death.",
             "id": "marvis-lang",
             "name": "Marvis Lang",
             "reveal": {
@@ -1470,7 +1470,7 @@
             "role": "antagonist"
           },
           {
-            "description": "A Smithfield probate lawyer suggested by Judge Atlee as substitute executor after Russell Amburgh withdraws. He prepares the First Inventory of Seth Hubbard's estate, valuing it at approximately twenty-four million dollars with no mortgages or debts. He serves as the court-appointed administrator of the estate.",
+            "description": "A Smithfield probate lawyer suggested by Judge Atlee as substitute executor after Russell Amburgh withdraws.",
             "id": "quince-lundy",
             "name": "Quince Lundy",
             "reveal": {
@@ -1488,7 +1488,7 @@
             "role": "supporting"
           },
           {
-            "description": "The named executor in Seth Hubbard's handwritten will and a former lawyer from Foley, Alabama, disbarred about fifteen years ago for commingling client funds. He now works in timber and met Seth Hubbard through that business. He is skeptical of the handwritten will, believing Seth was out of his mind, and asks to withdraw as executor.",
+            "description": "The named executor in Seth Hubbard's handwritten will and a former lawyer from Foley, Alabama, disbarred about fifteen years ago for commingling client funds. He now works in timber and met Seth Hubbard through that business. He is skeptical of the handwritten will, believing Seth was out of his mind.",
             "id": "russell-amburgh",
             "name": "Russell Amburgh",
             "reveal": {
