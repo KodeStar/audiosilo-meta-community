@@ -4872,7 +4872,7 @@
             "role": "minor"
           },
           {
-            "description": "A reckless and unreliable Scout in Theo's Falcon Patrol. He is bitten by a copperhead after agitating the snake and is hospitalized, becoming famous at school after his mother posts about it online.",
+            "description": "A Scout in Theo's Falcon Patrol. He is bitten by a copperhead after agitating the snake and is hospitalized, becoming famous at school after his mother posts about it online.",
             "id": "percy-dixon",
             "name": "Percy Dixon",
             "reveal": {
@@ -4905,7 +4905,7 @@
             "aliases": [
               "Fast Ford"
             ],
-            "description": "A real estate developer and client of Boone & Boone. Ike Boone considers him shady and calls him Fast Ford. He is interested in buying two hundred acres near Sweeney Road if the bypass passes.",
+            "description": "A real estate developer and client of Boone & Boone. Ike Boone calls him Fast Ford. He is interested in buying two hundred acres near Sweeney Road if the bypass passes.",
             "id": "joe-ford",
             "name": "Joe Ford",
             "reveal": {
@@ -4914,7 +4914,7 @@
             "role": "antagonist"
           },
           {
-            "description": "Hardie's grandfather and owner of the Quinn family farm by Red Creek. His farm is threatened by bypass eminent domain, and he drives Theo and Woody to the veterinary clinic after the survey crew attack.",
+            "description": "Hardie's grandfather and owner of the Quinn family farm by Red Creek. His farm is threatened by bypass eminent domain.",
             "id": "silas-quinn",
             "name": "Silas Quinn",
             "reveal": {
@@ -4962,7 +4962,7 @@
             "role": "minor"
           },
           {
-            "description": "Stratten County police officer who monitors the survey crew incident, calls 911, and arranges an ambulance to transport Theo and Judge to the clinic.",
+            "description": "Stratten County police officer who monitors the survey crew incident.",
             "id": "captain-mulloy",
             "name": "Captain Mulloy",
             "reveal": {
@@ -4992,7 +4992,7 @@
             "role": "minor"
           },
           {
-            "description": "Strattenburg Gazette reporter known for spinning stories. He writes front-page articles about the survey crew jailings.",
+            "description": "Strattenburg Gazette reporter. He writes front-page articles about the survey crew jailings.",
             "id": "norris-flay",
             "name": "Norris Flay",
             "reveal": {
@@ -5001,7 +5001,7 @@
             "role": "minor"
           },
           {
-            "description": "Hardie's father and a minister. He is at the Stratten Environmental Council office where he introduces Theo to the crowd, and he speaks against eminent domain abuses at the public hearing.",
+            "description": "Hardie's father and a minister. He is at the Stratten Environmental Council office where he introduces Theo to the crowd.",
             "id": "reverend-charles-quinn",
             "name": "Reverend Charles Quinn",
             "reveal": {
@@ -5028,7 +5028,7 @@
             "role": "supporting"
           },
           {
-            "description": "County commission chairman and loudest supporter of the Red Creek Bypass. His son-in-law Stu Malzone stands to profit if the bypass passes, creating a conflict of interest.",
+            "description": "County commission chairman and supporter of the Red Creek Bypass. His son-in-law Stu Malzone stands to profit if the bypass passes, creating a conflict of interest.",
             "id": "mitchell-stak",
             "name": "Mitchell Stak",
             "reveal": {
