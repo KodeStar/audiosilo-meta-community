@@ -5336,6 +5336,290 @@
         "work": "theodore-boone-the-fugitive"
       }
     },
+    "theodore-boone-the-scandal": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Theo"
+            ],
+            "description": "Thirteen-year-old only child of lawyer parents Woods and Marcella Boone at Boone & Boone; captain of the Debate Team, near-Eagle Scout, braces-wearer, and aspiring trial lawyer or judge who owns a rescued dog named Judge.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The Boone family mutt, rescued by Theodore Boone in Animal Court two years earlier, who sleeps on the covers despite Mrs. Boone's preference.",
+            "id": "judge",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Partner at Boone & Boone and Theodore Boone's father, a real estate lawyer who supports standardized testing.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mrs. Boone"
+            ],
+            "description": "Partner at Boone & Boone and Theodore Boone's mother, a divorce lawyer who opposes standardized testing and calls Theodore Teddy.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Boone & Boone's ancient secretary and receptionist who considers herself Theodore Boone's second mother.",
+            "id": "elsa",
+            "name": "Elsa",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theodore Boone's close friend, serious and moody with short hair, who loves art and wants the Honors track for its art classes.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An eighth grader Theodore Boone barely knows with a bruised cheek and frightened manner, the oldest of three children with two younger sisters named Sharon and Sally.",
+            "id": "pete-holland",
+            "name": "Pete Holland",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Pete Holland's father, an abusive drinker who fought with his wife Carrie, slapped Pete, and was arrested after Sharon called 911.",
+            "id": "randy-holland",
+            "name": "Randy Holland",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Pete Holland's mother, who has a swollen eye and cut lip from abuse and is frightened, planning to file for divorce.",
+            "id": "carrie-holland",
+            "name": "Carrie Holland",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Pete Holland's ten-year-old sister who called 911 during the fight between her parents.",
+            "id": "sharon-holland",
+            "name": "Sharon Holland",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Pete Holland's seven-year-old sister.",
+            "id": "sally-holland",
+            "name": "Sally Holland",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Uncle Ike"
+            ],
+            "description": "Theodore Boone's uncle, a former lawyer who visits on Mondays, works above a Greek deli, and wears long gray hair in a ponytail with faded jeans and T-shirts.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theodore Boone's eighth-grade homeroom teacher and test proctor.",
+            "id": "mr-mount",
+            "name": "Mr. Mount",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A twenty-nine-year-old single East Middle School teacher who lives alone, full of regrets and worried about getting caught in connection with the test-score cheating.",
+            "id": "geneva-hull",
+            "name": "Geneva Hull",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An East Middle School teacher named by April Finnemore as one of the teachers involved in changing test scores after testing.",
+            "id": "paul-london",
+            "name": "Paul London",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An East Middle School teacher interviewed by investigators who admits returning to school on the Saturday after the tests but denies meeting other teachers.",
+            "id": "emily-novak",
+            "name": "Emily Novak",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An East Middle School teacher who is part of the group that changed test scores.",
+            "id": "tom-willingham",
+            "name": "Tom Willingham",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An East Middle School teacher who is part of the group that changed test scores.",
+            "id": "penn-norman",
+            "name": "Penn Norman",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The district attorney and chief prosecutor, watching the investigation into the East Middle School cheating closely.",
+            "id": "jack-hogan",
+            "name": "Jack Hogan",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "April Finnemore's father, who is rarely home and is in a good mood on Saturday.",
+            "id": "tom-finnemore",
+            "name": "Tom Finnemore",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Janelle's older sister, an eighth-grade math teacher at East Middle School who told Janelle that East teachers changed test scores.",
+            "id": "binky",
+            "name": "Binky",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "April Finnemore's friend, an eighteen-year-old high school senior who babysits for April and lives down the street.",
+            "id": "janelle",
+            "name": "Janelle",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The superintendent of Strattenburg City Schools, quoted praising the strong standardized test results across city schools.",
+            "id": "dr-carmen-stoop",
+            "name": "Dr. Carmen Stoop",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The school board attorney who does not return calls.",
+            "id": "robert-mcnile",
+            "name": "Robert McNile",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The judge who reduces the five teachers' bonds to own recognizance, with the case assigned to his court.",
+            "id": "judge-henry-gantry",
+            "name": "Judge Henry Gantry",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A seventh grader who asks Theodore Boone for help because his family's otter Otto is accused of eating the Murrays' koi.",
+            "id": "byron-kerr",
+            "name": "Byron Kerr",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An otter kept by the Kerr family, accused of eating the Murrays' koi in Animal Court.",
+            "id": "otto",
+            "name": "Otto",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Animal Court judge, a friend of Theodore Boone, who rules that Otto must go to the Wildlife Center.",
+            "id": "judge-yeck",
+            "name": "Judge Yeck",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The neighbor who filed the Animal Court complaint and wants to shoot or poison Otto.",
+            "id": "mr-murray",
+            "name": "Mr. Murray",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B01D22447C",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-scandal"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
