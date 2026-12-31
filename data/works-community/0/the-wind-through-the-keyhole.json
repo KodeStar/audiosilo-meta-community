@@ -4221,6 +4221,50 @@
         "work": "theodore-boone-kid-lawyer"
       }
     },
+    "theodore-boone-the-abduction": {
+      "recaps": {
+        "ending": "Theodore Boone remains thirteen, lives with his parents Woods and Marcella Boone at Boone & Boone, and is heading to a lunch date with April Finnemore after rescuing her. April is home under Marcella Boone's temporary guardianship with conditions: her parents must notify her before overnight absences, begin marriage counseling with Doctor Francine Street, and April must have a cell phone for emergencies. Thomas Finnemore returned home after his band Plunder dissolved, remains under court supervision, and is distrusted by April. May Finnemore is in therapy and outpatient rehab with morning drug tests; her recovery is unresolved. Jack Leeper was cleared of the abduction, had charges dropped, and was sent back to California. Marcella Boone continues as temporary guardian overseeing the conditions. Judge Gantry notes the Pete Duffy retrial resumes in six weeks, an open series thread.",
+        "in_short": "Theodore Boone's best friend April Finnemore is abducted from her bedroom, and escaped convict Jack Leeper becomes the prime suspect. After Leeper is captured but refuses to cooperate, Theo confirms from a Facebook photo that April is alive at a party in Chapel Hill with her father and his band. Theo and his uncle Ike retrieve her and bring her home. Leeper is cleared and sent back to California, and the Family Court appoints Marcella Boone as April's temporary guardian, ordering April to remain home under conditions.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Jack Leeper has been captured near the bridge after a river manhunt, but he refuses to reveal where April Finnemore is or whether she is alive. Leeper, an escaped convict and April's former pen pal, remains the prime suspect in her abduction. Theodore Boone is devastated and fears April is dead, while police continue searching with no ransom demand and no confirmed sighting.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "An unidentified body found in the river near the bridge raises fears it is April, though dental records are impossible and DNA results are pending. Theo believes she may be dead. The body is later cleared as not April, but she remains missing. Meanwhile Theo helps a sixth-grader named Anton at an Animal Court hearing over his parrot Pete, resolving that case while the April thread stays open.",
+            "through": {
+              "chapter": 13
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Theo and Chase confirm from a Facebook photo that April is alive at a Kappa Theta party in Chapel Hill, where she had gone willingly with her father Thomas Finnemore and his band Plunder. Ike Boone drives Theo to Chapel Hill, poses as the band's manager, and extracts April from the party. Band roadie Zack accepts Ike's cover story and lets them leave. April is safe in the SUV heading back to Strattenburg.",
+            "through": {
+              "chapter": 18
+            }
+          },
+          {
+            "scope": "book",
+            "text": "April Finnemore was found alive at a Kappa Theta party in Chapel Hill, where she had gone willingly with her father. Theo and Ike brought her home. Jack Leeper was cleared of the abduction, had charges dropped, and was sent back to California. The Family Court appointed Marcella Boone as April's temporary guardian and ordered April to remain home under conditions. Judge Gantry notes the Pete Duffy retrial resumes in six weeks.",
+            "through": {
+              "chapter": 24
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0052OMD7M",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-abduction"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
