@@ -1359,6 +1359,253 @@
       }
     },
     "sycamore-row": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A Clanton attorney in his mid-thirties who handles wills, deeds, and small disputes from an office on the square. Ten years out of law school, he gained local fame for securing Carl Lee Hailey's acquittal three years earlier. His home was burned by the Klan during that trial, killing the family dog, and he now carries a pistol. He lives with his wife Carla and their seven-year-old daughter Hanna. He is named as lawyer for Seth Hubbard's estate.",
+            "id": "jake-brigance",
+            "name": "Jake Brigance",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A wealthy lumber and timber businessman who lived near Palmyra in northeast Ford County, Mississippi. About seventy years old, divorced twice, and battling lung cancer with weeks to live, he kept his business affairs secret and avoided local banks and law firms. He died by suicide on October 2, 1988, hanging himself from a sycamore tree on his property.",
+            "id": "seth-hubbard",
+            "name": "Seth Hubbard",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Seth Hubbard's housekeeper for about three years, living in Box Hill near Palmyra. She was paid five dollars an hour in cash, and Seth loaned her five thousand dollars when her son went to prison, forgiving the debt four days before his death. Seth Hubbard's handwritten will names her as the principal beneficiary, leaving her approximately ninety percent of his estate while cutting out his children and ex-wives.",
+            "id": "lettie-lang",
+            "name": "Lettie Lang",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ford County sheriff and one of two black sheriffs in Mississippi. A former football star at Clanton High, he received two cash campaign contributions of twenty-five thousand dollars each from Seth Hubbard. He found Seth Hubbard's body at the sycamore tree and has known the Hubbard family for years. He is an ally of Jake Brigance in the estate matter.",
+            "id": "ozzie-walls",
+            "name": "Ozzie Walls",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jake Brigance's wife and a kindergarten teacher at Clanton Elementary. She is the mother of their seven-year-old daughter Hanna. The couple lives in a rental house after their Adams Street home was burned by the Klan during the Carl Lee Hailey trial in 1985.",
+            "id": "carla-brigance",
+            "name": "Carla Brigance",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jake and Carla Brigance's seven-year-old only child, in second grade at Clanton Elementary. She is the couple's daughter and lives with them in their rental house after their previous home was destroyed by arson.",
+            "id": "hanna-brigance",
+            "name": "Hanna Brigance",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lettie Lang's husband and father of their son Marvis. A truck driver hauling scrap iron, he has been away from home for weeks and drinks nightly. Lettie describes him as part of a family of outlaws.",
+            "id": "simeon-lang",
+            "name": "Simeon Lang",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Lettie and Simeon Lang's son, age twenty-eight, serving a prison sentence of at least ten years for narcotics trafficking and an assault with a deadly weapon. Lettie borrowed five thousand dollars from Seth Hubbard when he went to prison; Seth forgave the debt four days before his death.",
+            "id": "marvis-lang",
+            "name": "Marvis Lang",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lettie Lang's oldest daughter, age twenty-four, a recent Army veteran who served six years as a JAG clerk in Germany. She speaks German and French and is studying Spanish with law school ambitions. She visits Jake's office to ask about the case and supports her mother working with him.",
+            "id": "portia-lang",
+            "name": "Portia Lang",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Jake Brigance's closest friend in the Clanton bar and a divorce lawyer who rarely arrives at his office before 9:00 a.m. He handled Seth Hubbard's second divorce about ten years earlier and represented Sybil Hubbard. He advises Jake on the Hubbard estate case.",
+            "id": "harry-rex-vonner",
+            "name": "Harry Rex Vonner",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The last remaining Wilbanks lawyer, now disbarred, who previously hired Jake Brigance out of law school and owns the building in which Jake's office is located. He spent time as a noted early member of the Ford County NAACP. He takes an interest in the Hubbard estate case.",
+            "id": "lucien-wilbanks",
+            "name": "Lucien Wilbanks",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Jackson lawyer who leads the legal team representing Seth Hubbard's children in the will contest. His firm works on a contingency basis of one-third of the recovery. He is known for aggressive tactics and proposes a fifty-thousand-dollar litigation expense budget plus investigation into Lettie Lang's background.",
+            "id": "wade-lanier",
+            "name": "Wade Lanier",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Smithfield probate lawyer suggested by Judge Atlee as substitute executor after Russell Amburgh withdraws.",
+            "id": "quince-lundy",
+            "name": "Quince Lundy",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A third-generation lawyer from a blue-blood Tupelo family, same age and law class as Jake Brigance. His firm prepared Seth Hubbard's formal will dated September 7, 1987, which gave Herschel and Ramona forty percent each, fifteen percent to trusts for grandchildren, and five percent to Irish Road Christian Church. He is present at Seth's funeral.",
+            "id": "stillman-rush",
+            "name": "Stillman Rush",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The named executor in Seth Hubbard's handwritten will and a former lawyer from Foley, Alabama, disbarred about fifteen years ago for commingling client funds. He now works in timber and met Seth Hubbard through that business. He is skeptical of the handwritten will, believing Seth was out of his mind.",
+            "id": "russell-amburgh",
+            "name": "Russell Amburgh",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Memphis lawyer known as a bomb thrower, hired by Lettie Lang to represent her interests in the Hubbard estate case. He is black and from Memphis, working with partner Kendrick Bost. He proposes that Lettie be named substitute executor and his firm be counsel of record.",
+            "id": "booker-sistrunk",
+            "name": "Booker Sistrunk",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A former district attorney from Smithfield, Mississippi, nicknamed Governor, who was defeated for re-election after the Carl Lee Hailey verdict. Booker Sistrunk brings him in as Mississippi counsel in the Hubbard case. He wants Jake off the case, a change of venue, and Judge Atlee to recuse himself.",
+            "id": "rufus-buckley",
+            "name": "Rufus Buckley",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Seth Hubbard's older brother, who joined the Navy at sixteen or seventeen, was wounded in the Pacific, and drifted around the world in shipping. Seth lost contact with him decades ago and he is presumed dead. He is a potential heir-at-law if the handwritten will is invalidated.",
+            "id": "ancil-hubbard-early",
+            "name": "Ancil Hubbard",
+            "reveal": {
+              "chapter": 3
+            }
+          },
+          {
+            "description": "A sixty-six-year-old man living under an assumed identity in Juneau, Alaska, where he works as a bouncer. He is paid in cash and has no government records of his existence. Police find a naval discharge summary for Ancil F. Hubbard among his belongings after a bar fight leaves him comatose.",
+            "id": "lonny-clark",
+            "name": "Lonny Clark",
+            "reveal": {
+              "chapter": 36
+            }
+          },
+          {
+            "description": "Seth Hubbard's son, age forty-six, who owns a college bar near Memphis State and lives with his mother in Memphis. He is divorced and felt nothing for his father's death. He plans to fire Lettie Lang and sell Seth's house after the funeral. He is a contestant against the handwritten will and expects to inherit under the formal will.",
+            "id": "herschel-hubbard",
+            "name": "Herschel Hubbard",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Seth Hubbard's daughter, who lives in Jackson and is married to Ian Dafoe. She cried upon arriving at Seth's house after his death. She is a contestant against the handwritten will and expects to inherit under the formal will alongside her brother Herschel.",
+            "id": "ramona-dafoe",
+            "name": "Ramona Hubbard Dafoe",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Ramona Hubbard Dafoe's husband, from a Jackson banking family. He builds low-end shopping centers and strip malls that are heavily mortgaged and leases cars. He works with Wade Lanier to contest the handwritten will.",
+            "id": "ian-dafoe",
+            "name": "Ian Dafoe",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A black landowner who owned eighty acres in northeast Ford County, inherited from his father Solomon Rinds. He was lynched by a mob at Sycamore Row in 1930, with Cleon Hubbard present. Cleon Hubbard sued him over the property in 1928 and Lucien Wilbanks's grandfather represented Cleon. Sylvester's wife Esther was forced to sign over the land after his death.",
+            "id": "sylvester-rinds",
+            "name": "Sylvester Rinds",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The former owner of the Clanton Times, now based in Memphis. He owns the Hocutt House and offers to sell it to Jake and Carla Brigance for two hundred fifty thousand dollars, later reducing the price to two hundred twenty-five thousand dollars. He is an ally of Jake and hosts a cocktail party at the house.",
+            "id": "willie-traynor",
+            "name": "Willie Traynor",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A well-dressed man from Chicago who claims to be Lettie Lang's cousin through the Rinds line. He presents a hand-drawn family flowchart tracing the Rinds line back to Jeremiah Rinds, a slave born around 1841.",
+            "id": "charley-pardue",
+            "name": "Charley Pardue",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Lettie Lang"
+            ],
+            "description": "Seth Hubbard's housekeeper and principal beneficiary of his handwritten will. Born Letetia Delores Rinds in Monroe County, Mississippi, in 1941, she is the biological granddaughter of Sylvester Rinds and the daughter of Lois Rinds.",
+            "id": "letetia-rinds",
+            "name": "Letetia Delores Rinds",
+            "reveal": {
+              "chapter": 46
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00EFB8RPA",
+            "type": "community"
+          }
+        ],
+        "work": "sycamore-row"
+      },
       "recaps": {
         "ending": "The jury has upheld Seth Hubbard's holographic will, leaving roughly ninety percent of the twenty-four million dollar estate to Lettie Lang. Lettie is divorced from Simeon Lang, who remains jailed on a two-million-dollar bail awaiting trial for the vehicular homicide of Kyle and Bo Roston. Ancil Hubbard, Seth's surviving brother, has returned to Ford County after being released on bond, met Lettie Lang and apologized, and met his nephew Herschel Hubbard for the first time. Seth's children Herschel Hubbard and Ramona Hubbard Dafoe plan to appeal, a process expected to take about two years. Judge Atlee wants a settlement to cap exposure and has offered Jake Brigance the role of trustee for an education trust to be funded from the estate; Jake is reluctant but has not refused. Portia Lang remains Jake's secretary and trial consultant, Lucien Wilbanks continues his investigation and possible reinstatement, Harry Rex Vonner remains Jake's friend and trial partner, Ozzie Walls continues as sheriff, Wade Lanier is defeated but gracious opposing counsel, Willie Traynor sold the Hocutt House to Jake and Carla, and Quince Lundy remains estate administrator. The fake Reed Maxey impostor incident remains unresolved, as does whether Ancil's presence as surviving heir reopens any claim under a settlement.",
         "in_short": "Seth Hubbard, a wealthy lumber businessman in Ford County, Mississippi, dies by suicide and leaves a handwritten will giving approximately ninety percent of his twenty-four million dollar estate to his housekeeper Lettie Lang, cutting out his two children and two ex-wives. Jake Brigance, the Clanton attorney named to defend the will, faces a bitter contest from the Hubbard family led by lawyers including Wade Lanier. The case uncovers Seth's hidden motive: Lettie is descended from Sylvester Rinds, a black landowner lynched at Sycamore Row in 1930 with Cleon Hubbard's involvement. The jury unanimously upholds the handwritten will. Lettie wins the estate, Simeon Lang is jailed for killing two teenagers in a drunk-driving crash, Ancil Hubbard is found alive in Alaska and returns to Ford County, and Judge Atlee proposes a settlement with an education trust that Jake may administer.",
