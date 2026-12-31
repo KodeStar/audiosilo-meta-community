@@ -4848,6 +4848,164 @@
         "work": "theodore-boone-the-activist"
       }
     },
+    "theodore-boone-the-fugitive": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Thirteen-year-old only child of lawyer parents Woods and Marcella Boone at the Boone & Boone firm in Strattenburg. An aspiring lawyer who likes rules, he owns a rescue dog named Judge and keeps his excitement about the eighth-grade Washington field trip hidden from his protective parents.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Theo's roommate on the Washington field trip under the Buddy System. He shares a room with Theodore Boone, Chase Whipple, and Aaron Nyquist.",
+            "id": "woody-lambert",
+            "name": "Woody Lambert",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's close friend and bus seatmate on the Washington field trip, known as The Mad Scientist. He is prone to getting lost even on the Strattenburg Middle School campus.",
+            "id": "chase-whipple",
+            "name": "Chase Whipple",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's best friend and a returning character from earlier in the series. She rides on the bus ahead of Theodore's on the Washington field trip and they chat nightly.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Boone family mutt, rescued by Theodore in Animal Court two years earlier. He rides in the front seat during the school drop-off.",
+            "id": "judge",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theodore's father and a real estate lawyer, partner at the Boone & Boone firm in Strattenburg. He handles drop-off duty for the eighth-grade field trip while Marcella Boone works her trial calendar.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theodore's mother and a divorce lawyer, partner at the Boone & Boone firm. She cannot chaperone the Washington field trip because of her trial calendar and stays home.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Fugitive accused of strangling his wife Myra Duffy. He fled after Judge Henry Gantry declared a mistrial at his first trial and was spotted on the Washington Metro in disguise, carrying no luggage.",
+            "id": "pete-duffy",
+            "name": "Pete Duffy",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The judge who declared a mistrial at Pete Duffy's first murder trial. He presides over Duffy's case in Strattenburg and controls how the proceedings move forward.",
+            "id": "judge-henry-gantry",
+            "name": "Judge Henry Gantry",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theodore's uncle, in his mid-sixties, a former Boone & Boone partner who left on bad terms, lost his law license, and served prison time. He now runs a practice for people who cannot pay and acts as an adult ally to Theodore.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A longtime prosecutor for Stratten County who will decide whether to offer Pete Duffy a plea bargain. He oversees the prosecution's handling of the Duffy case.",
+            "id": "jack-hogan",
+            "name": "Jack Hogan",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An undocumented worker from El Salvador employed at the Waverly Creek golf course. He saw Pete Duffy enter his home around 11:45 a.m. on the day Myra Duffy was murdered, making him the prosecution's star witness.",
+            "id": "bobby-escobar",
+            "name": "Bobby Escobar",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Pete Duffy's wife, found strangled in her living room while Pete played golf at Waverly Creek. A one-million-dollar life insurance policy names Pete as beneficiary.",
+            "id": "myra-duffy",
+            "name": "Myra Duffy",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Pete Duffy's defense attorney and a lawyer at his own firm.",
+            "id": "clifford-nance",
+            "name": "Clifford Nance",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An associate who works for Clifford Nance and speaks Spanish. Nance directs him to keep an eye on Theodore Boone without approaching him as the Duffy retrial nears.",
+            "id": "omar-cheepe",
+            "name": "Omar Cheepe",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Omar Cheepe's associate, whose native tongue is Spanish. He works alongside Omar in monitoring Theodore Boone for Clifford Nance.",
+            "id": "paco",
+            "name": "Paco",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00XLN6QTC",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-fugitive"
+      }
+    },
     "theres-a-boy-in-the-girls-bathroom": {
       "characters": {
         "characters": [
