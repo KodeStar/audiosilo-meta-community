@@ -4791,6 +4791,287 @@
       }
     },
     "theodore-boone-the-activist": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Theo"
+            ],
+            "description": "Thirteen-year-old student at Strattenburg Middle School, captain and closer of the debate team, who aspires to be a lawyer. He lives with his parents at Boone & Boone law office, has asthma that keeps him out of organized sports, and rescued Judge the dog from Animal Court.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Theo's father and a real estate lawyer at Boone & Boone. He watches Theo's debate from the front row and works with his wife Marcella at the family law practice.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mrs. Boone"
+            ],
+            "description": "Theo's mother and a divorce lawyer at Boone & Boone. She misses Theo's debate because she is in court and explains property taxes to him using their building as an example.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Boone family dog, rescued by Theo from Animal Court. He sleeps under Theo's bed, eats human food, and roams the law office.",
+            "id": "judge",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "One of Theo's closest friends, she plays the violin and attends his debate match. She is part of Theo's circle of friends at school.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's debate coach and adviser at Strattenburg Middle School. He advises the debate team.",
+            "id": "mr-mount",
+            "name": "Mr. Mount",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's friend and leader of the Panther Patrol in Boy Scout Troop 1440. He is the grandson of Silas and Beverly Quinn, whose family farm near Red Creek is threatened by the bypass.",
+            "id": "hardie-quinn",
+            "name": "Hardie Quinn",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Strict scoutmaster of Troop 1440, a veteran and former fighter pilot. He runs the troop with military discipline and refuses to involve the scouts in bypass politics.",
+            "id": "major-ludwig",
+            "name": "Major Ludwig",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Scout in Theo's Falcon Patrol. He is bitten by a copperhead after agitating the snake and is hospitalized, becoming famous at school after his mother posts about it online.",
+            "id": "percy-dixon",
+            "name": "Percy Dixon",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's best friend in the Falcon Patrol.",
+            "id": "woody",
+            "name": "Woody",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Uncle Ike"
+            ],
+            "description": "Theo's uncle, a disbarred former partner at Boone & Boone. He runs a shabby office above a Greek deli, drinks beer, and has sources around town. He advises Theo on legal matters.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Fast Ford"
+            ],
+            "description": "A real estate developer and client of Boone & Boone. Ike Boone calls him Fast Ford. He is interested in buying two hundred acres near Sweeney Road if the bypass passes.",
+            "id": "joe-ford",
+            "name": "Joe Ford",
+            "reveal": {
+              "chapter": 12
+            }
+          },
+          {
+            "description": "Hardie's grandfather and owner of the Quinn family farm by Red Creek. His farm is threatened by bypass eminent domain.",
+            "id": "silas-quinn",
+            "name": "Silas Quinn",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Hardie's grandmother. She serves cookies and ice water to Theo and Woody when they visit the Quinn farm for the fishing trip.",
+            "id": "beverly-quinn",
+            "name": "Beverly Quinn",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Shorty"
+            ],
+            "description": "A member of the state-hired survey crew who confronts Theo and the boys on the Quinn farm. He grabs Theo and breaks his phone during the confrontation.",
+            "id": "lester-green",
+            "name": "Lester Green",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A member of the survey crew who strikes Judge repeatedly with a wooden survey stake during the attack on the Quinn farm, badly injuring the dog.",
+            "id": "larry-samson",
+            "name": "Larry Samson",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Supervisor of the Strategic Surveys crew that trespasses on the Quinn farm for preliminary bypass survey work. He leads the four survey crew members who confront Theo.",
+            "id": "willis-keeth",
+            "name": "Willis Keeth",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Stratten County police officer who monitors the survey crew incident.",
+            "id": "captain-mulloy",
+            "name": "Captain Mulloy",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Strattenburg veterinarian who examines Judge after the survey crew attack and finds multiple head wounds, a broken leg, and knocked-out teeth.",
+            "id": "dr-neal-kohl",
+            "name": "Dr. Neal Kohl",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "More Caffeine"
+            ],
+            "description": "Aggressive lawyer who represents the four survey crew members in Animal Court.",
+            "id": "mora-caffrey",
+            "name": "Mora Caffrey",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Strattenburg Gazette reporter. He writes front-page articles about the survey crew jailings.",
+            "id": "norris-flay",
+            "name": "Norris Flay",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Hardie's father and a minister. He is at the Stratten Environmental Council office where he introduces Theo to the crowd.",
+            "id": "reverend-charles-quinn",
+            "name": "Reverend Charles Quinn",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Director of the Stratten Environmental Council and an environmental lawyer. He asks Theo and Hardie to help organize kids against the bypass.",
+            "id": "sebastian-ryan",
+            "name": "Sebastian Ryan",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Eighth-grade computer whiz and sometime hacker who joins the activist team. He hacks county vehicle registration records to identify car owners and serves as the principal editor of the Bypass to Nowhere video.",
+            "id": "chase-whipple",
+            "name": "Chase Whipple",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "County commission chairman and supporter of the Red Creek Bypass. His son-in-law Stu Malzone stands to profit if the bypass passes, creating a conflict of interest.",
+            "id": "mitchell-stak",
+            "name": "Mitchell Stak",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Mitchell Stak's son-in-law and a stockholder in PLT Corporation, holding 20 percent. He is engaged to Belinda Stak and would benefit financially if the bypass is approved.",
+            "id": "stu-malzone",
+            "name": "Stu Malzone",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "description": "County commissioner who supports the bypass. He poses with Governor Waffler at a bypass rally.",
+            "id": "lucas-grimes",
+            "name": "Lucas Grimes",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Oldest county commissioner. He suggests limiting speakers to five at five minutes each.",
+            "id": "sam-mcgray",
+            "name": "Sam McGray",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00CS4YS0O",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-activist"
+      },
       "recaps": {
         "ending": "The Red Creek Bypass is defeated at the public hearing when the county commission vote fails 2-2-1. Theodore Boone is celebrated as the leader of the youth opposition. The Quinn farm and Jackson Elementary are safe, and Judge the dog has recovered with his broken leg almost healed. Joe Ford, a 50 percent owner of PLT Corporation, fired Boone & Boone after Theo opposed him. Commission chairman Mitchell Stak voted Yes, and his son-in-law Stu Malzone stands to profit from PLT, but Theo never mailed the anonymous letter exposing the conflict. Theo keeps secret knowledge of Joe Ford's confidential files under attorney-client confidence. Surviving major players: Theo Boone holds unsent letters and secret file knowledge; Woods Boone created PLT Corporation and lost Joe Ford as a client; Marcella Boone is proud but concerned; Ike Boone remains Theo's adviser after telling him to bury the file secret; Judge has recovered; Sebastian Ryan remains an activist ally; Hardie Quinn's farm is saved; Chase Whipple, Woody, and April Finnemore are activist team members. The Pete Duffy fugitive thread from earlier books remains open.",
         "in_short": "Thirteen-year-old Theodore Boone, an aspiring lawyer in Strattenburg, leads a youth campaign against the Red Creek Bypass, a $200 million road project that threatens homes, farms including his friend Hardie Quinn's, a school, and a church. After survey crew members badly injure his dog Judge, Theo and friends form an activist team, make a viral protest video, and Theo speaks at the public hearing. The county commission vote fails 2-2-1, defeating the bypass. Theo keeps secret an anonymous conflict-of-interest letter about the commission chairman and his uncle's advice to bury what he saw in a client file.",
