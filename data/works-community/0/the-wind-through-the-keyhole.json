@@ -4488,7 +4488,7 @@
             "role": "supporting"
           },
           {
-            "description": "Theo's father and a real estate lawyer at Boone & Boone. A lousy cook.",
+            "description": "Theo's father and a real estate lawyer at Boone & Boone.",
             "id": "woods-boone",
             "name": "Woods Boone",
             "reveal": {
@@ -4544,7 +4544,7 @@
             "role": "minor"
           },
           {
-            "description": "Thug hired by the defense in the Pete Duffy trial. Follows Theo after court alongside Paco.",
+            "description": "Follows Theo after court alongside Paco.",
             "id": "omar-cheepe",
             "name": "Omar Cheepe",
             "reveal": {
@@ -4553,7 +4553,7 @@
             "role": "minor"
           },
           {
-            "description": "Thug hired by the defense in the Pete Duffy trial. Rides alongside Theo in a black Jeep Cherokee after court, smiling but saying nothing.",
+            "description": "Rides alongside Theo in a black Jeep Cherokee after court, smiling but saying nothing.",
             "id": "paco",
             "name": "Paco",
             "reveal": {
