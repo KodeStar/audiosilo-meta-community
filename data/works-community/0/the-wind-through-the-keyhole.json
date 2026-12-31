@@ -4970,7 +4970,7 @@
             "role": "minor"
           },
           {
-            "description": "Strattenburg veterinarian who examines Judge after the survey crew attack and finds multiple head wounds, a broken leg, and knocked-out teeth. He treats Judge through recovery.",
+            "description": "Strattenburg veterinarian who examines Judge after the survey crew attack and finds multiple head wounds, a broken leg, and knocked-out teeth.",
             "id": "dr-neal-kohl",
             "name": "Dr. Neal Kohl",
             "reveal": {
@@ -4982,7 +4982,7 @@
             "aliases": [
               "More Caffeine"
             ],
-            "description": "Aggressive lawyer who represents the four survey crew members in Animal Court. She is convicted of perjury along with her clients after the boys testify.",
+            "description": "Aggressive lawyer who represents the four survey crew members in Animal Court.",
             "id": "mora-caffrey",
             "name": "Mora Caffrey",
             "reveal": {
@@ -5009,7 +5009,7 @@
             "role": "supporting"
           },
           {
-            "description": "Director of the Stratten Environmental Council and an environmental lawyer. He asks Theo and Hardie to help organize kids against the bypass and recruits Theo as the final youth speaker at the public hearing.",
+            "description": "Director of the Stratten Environmental Council and an environmental lawyer. He asks Theo and Hardie to help organize kids against the bypass.",
             "id": "sebastian-ryan",
             "name": "Sebastian Ryan",
             "reveal": {
