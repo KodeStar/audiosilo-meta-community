@@ -4461,6 +4461,287 @@
       }
     },
     "theodore-boone-the-accused": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Theo"
+            ],
+            "description": "Thirteen-year-old aspiring lawyer who knows the Strattenburg courthouse by heart. Son of Woods and Marcella Boone at Boone & Boone. Rides a bike, carries a yellow legal pad, and skips homeroom to watch Pete Duffy's second murder trial. Uncle Ike saves him a seat in the courtroom.",
+            "id": "theodore-boone",
+            "name": "Theodore Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Uncle Ike"
+            ],
+            "description": "Theo's uncle and a former Boone & Boone partner who was disbarred. Saves Theo a seat at the Duffy trial.",
+            "id": "ike-boone",
+            "name": "Ike Boone",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's father and a real estate lawyer at Boone & Boone. A lousy cook.",
+            "id": "woods-boone",
+            "name": "Woods Boone",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Mrs. Boone"
+            ],
+            "description": "Theo's mother and a divorce lawyer at Boone & Boone. Sends Ike a dinner invitation at Robilio's.",
+            "id": "marcella-boone",
+            "name": "Marcella Boone",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Boone family dog, often found at the Boone & Boone office.",
+            "id": "judge-the-dog",
+            "name": "Judge",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Wealthy defendant accused of strangling his wife, free on a million-dollar bond. Fails to appear for his second murder trial at the Strattenburg Courthouse, forcing Judge Gantry to grant a mistrial.",
+            "id": "pete-duffy",
+            "name": "Pete Duffy",
+            "reveal": {
+              "chapter": 1
+            }
+          },
+          {
+            "description": "Defense lawyer for Pete Duffy in the murder trial. Appears pale and perplexed when Duffy fails to show up for the second trial.",
+            "id": "clifford-nance",
+            "name": "Clifford Nance",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Lead prosecutor in Pete Duffy's second murder trial at the Strattenburg Courthouse.",
+            "id": "jack-hogan",
+            "name": "Jack Hogan",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Thug hired by the defense in the Pete Duffy trial. Follows Theo after court alongside Paco.",
+            "id": "omar-cheepe",
+            "name": "Omar Cheepe",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Thug hired by the defense in the Pete Duffy trial. Rides alongside Theo in a black Jeep Cherokee after court, smiling but saying nothing.",
+            "id": "paco",
+            "name": "Paco",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Presiding judge in Pete Duffy's second murder trial. Grants a mistrial when Duffy is absent and had previously given Theo verbal permission to watch the trial.",
+            "id": "judge-henry-gantry",
+            "name": "Judge Henry Gantry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Buck Baloney"
+            ],
+            "description": "Part-time security guard in an All-Pro Security uniform who carries a pistol. Confronts Theo in his backyard and grabs his bike handlebars. Hostile toward Theo.",
+            "id": "buck-boland",
+            "name": "Buck Boland",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "School principal who signs Theo's release form so he can watch the Duffy trial.",
+            "id": "mrs-gladwell",
+            "name": "Mrs. Gladwell",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's eighth-grade homeroom teacher and debate team sponsor.",
+            "id": "mr-mount",
+            "name": "Mr. Mount",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Older Strattenburg police detective who questions Theo at school about being downtown the night before the Big Mac's burglary.",
+            "id": "detective-vorman",
+            "name": "Detective Vorman",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Strattenburg police detective who leads the interrogation of Theo about the stolen tablets found in his locker.",
+            "id": "detective-hamilton",
+            "name": "Detective Hamilton",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Owner of Big Mac's Systems computer store. Identifies the stolen Linx 0-4 Tablets as his property and wants to press charges against Theo.",
+            "id": "big-mac",
+            "name": "Big Mac",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Theo's close friend. Texts him urgently to check his email about the false GashMail photo.",
+            "id": "april-finnemore",
+            "name": "April Finnemore",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Woody"
+            ],
+            "description": "Theo's classmate and friend. Remembers seeing Theo at the lockers when interviewed by Detective Hamilton.",
+            "id": "woody-lambert",
+            "name": "Woody Lambert",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Theo's classmate. Interviewed by Detective Hamilton about the locker incident.",
+            "id": "chase-whipple",
+            "name": "Chase Whipple",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Baxter's sidekick who jumps onto Woody's back during the school fight.",
+            "id": "griff",
+            "name": "Griff",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Eighth-grader in Madame Monique's homeroom who calls Theo 'jailbird' by his locker and fights Woody.",
+            "id": "baxter",
+            "name": "Baxter",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Twelve-year-old seventh grader whose parents are in a vicious divorce handled by Marcella Boone. He and his brother Jessie want to live with their father and resent Marcella. Identified by Ike as a prime suspect in the campaign against Theo.",
+            "id": "jonah-finn",
+            "name": "Jonah Finn",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Fourteen-year-old ninth grader and Jonah's brother. Has a Youth Court record for marijuana probation and lived in a foster home before returning to his mother. Identified alongside Jonah as a prime suspect.",
+            "id": "jessie-finn",
+            "name": "Jessie Finn",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Mrs. Finn"
+            ],
+            "description": "Marcella Boone's divorce client and mother of Jonah and Jessie. A history of mental health hospitalizations going through a bruising divorce.",
+            "id": "linda-finn",
+            "name": "Linda Finn",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Linda Finn's estranged husband, a drinker and gambler who tells the boys their mother's lawyer is to blame for their problems.",
+            "id": "mr-finn",
+            "name": "Mr. Finn",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Boone & Boone employee who visits Theo's office during the round of firm members checking on him after the fight.",
+            "id": "vince",
+            "name": "Vince",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Bike shop owner who is short and round. Diagnoses Theo's slashed tire as sabotage and agrees to a ten-dollar handshake deal for a new tire.",
+            "id": "gil",
+            "name": "Gil",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0083VTQPS",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-accused"
+      },
       "recaps": {
         "ending": "Theo is cleared of all accusations and remains thirteen, living with his parents at Boone & Boone, though he still feels guilty about copying the firm's InfoBrief password and plans to tell his mother eventually. Ike accessed the divorce files using Theo's password and offered to take the blame if discovered; they agree to revisit the disclosure in one month. Marcella Boone withdrew from representing Linda Finn due to conflict of interest. Jonah and Jessie Finn are in custody and headed to juvenile detention and Youth Court. Pete Duffy remains a fugitive at large after attempting to flee to Mexico with a fake passport, so his retrial is still pending. The Finn divorce and custody battle remains unresolved.",
         "in_short": "Theo Boone, a thirteen-year-old aspiring lawyer, is framed for the burglary of Big Mac's computer store when stolen tablets appear in his school locker and his cap is found at the break-in scene. With help from his uncle Ike and his friends, Theo uncovers that Jonah and Jessie Finn, sons of his mother's divorce client, carried out the campaign out of a grudge against Marcella Boone. The Finn brothers confess, Theo is exonerated, and Pete Duffy remains a fugitive at large.",
