@@ -5004,6 +5004,55 @@
           }
         ],
         "work": "theodore-boone-the-fugitive"
+      },
+      "recaps": {
+        "ending": "Pete Duffy is incarcerated serving life without parole plus two years concurrent for murder and escape; his retrial is concluded. Theodore Boone serves as an informal law clerk to Judge Henry Gantry, keeps his share of the reward in a college trust, and remains a target of Omar Cheepe's revenge threat. Ike Boone holds his cash share of the reward and continues advising Theodore. Bobby Escobar holds his reward in a trust, has testified against Duffy, and faces an unresolved immigration status. Clifford Nance's role as Duffy's defense attorney is over. Omar Cheepe and Paco are at large and threaten revenge against Theodore Boone, the primary open thread into the next book. Judge Henry Gantry concludes the Duffy case and mentors Theodore as informal law clerk.",
+        "in_short": "Thirteen-year-old Theodore Boone spots fugitive Pete Duffy on the Washington Metro during a school field trip and, with his uncle Ike and the FBI, helps capture Duffy as he tries to flee to Brazil on a fake identity. Returned to Strattenburg for retrial on the murder of his wife Myra, Duffy faces star witness Bobby Escobar, who goes into hiding and disappears before testifying, threatening a mistrial that would set Duffy free. Bobby is found and testifies, identifying Duffy, who then pleads guilty to murder and escape and receives life without parole plus two years concurrent. The reward money is divided among Theodore, Ike, and Bobby, while Omar Cheepe and Paco remain at large and threaten revenge against Theodore.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously in the series: Theodore Boone is the thirteen-year-old son of lawyer parents Woods and Marcella Boone at the Boone & Boone firm in Strattenburg. An aspiring lawyer who likes rules, he lives with his family and his rescue dog Judge. In an earlier book, Theodore helped with the Pete Duffy murder case, in which Pete was accused of strangling his wife Myra and fled after Judge Henry Gantry declared a mistrial at the first trial. Theodore's best friend April Finnemore returns here, and his uncle Ike Boone, a former lawyer who lost his license and served prison time, now runs a practice for people who cannot pay and advises Theodore.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "During an eighth-grade field trip to Washington, Theodore Boone spots fugitive Pete Duffy on the Metro and teams with his uncle Ike and the FBI to track him. Duffy is arrested at Reagan National Airport while trying to flee to Brazil under the fake name Tom Carlson, carrying a ticket to Sao Paulo and thousands in cash. Back in Strattenburg, Duffy is held without bail.",
+            "through": {
+              "chapter": 9
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Pete Duffy is held without bail awaiting trial for strangling his wife Myra. Theodore attends Duffy's first court appearance, where Judge Henry Gantry presides and denies bail. Omar Cheepe and Paco, associates of Duffy's defense attorney Clifford Nance, are seen at the courthouse watching Theodore. Separately, Theodore represents friends Woody and Evan Lambert in Animal Court after they are accused of terrorizing a farmer's fainting goats and killing one named Becky; they plead guilty to trespassing and are sentenced to twenty hours of farm labor each with no criminal record.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Pete Duffy's retrial begins with Judge Henry Gantry presiding and Jack Hogan prosecuting. Bobby Escobar, the eyewitness who saw Duffy enter his home on the day of the murder, is the prosecution's star witness and is kept under police protection. Theodore attends one day of the trial. The defense attacks Bobby's credibility, and Bobby, frightened and homesick, disappears from the motel where police protected him, threatening a second mistrial that would free Duffy. Omar Cheepe watches Theodore from a van outside his office while Paco stands by, and Omar obtains Bobby's cell phone number. As the trial's second day proceeds with Bobby missing, Theodore fears Duffy will walk free.",
+            "through": {
+              "chapter": 19
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Bobby Escobar is found and testifies that he saw Pete Duffy enter his home around 11:45 a.m. on the day Myra Duffy was murdered, identifying Duffy as the man who emerged in a hurry. Facing this testimony, Duffy pleads guilty to murder and escape and receives life without parole plus two years concurrent. Judge Gantry asks Theodore to serve as his informal law clerk. The hundred-thousand-dollar reward is divided: twenty-five thousand dollars to Theodore in a college trust, twenty-five thousand dollars to Ike Boone in cash, and fifty thousand dollars to Bobby Escobar in a trust. Omar Cheepe and Paco remain at large and threaten revenge against Theodore Boone.",
+            "through": {
+              "chapter": 26
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B00XLN6QTC",
+            "type": "community"
+          }
+        ],
+        "work": "theodore-boone-the-fugitive"
       }
     },
     "theres-a-boy-in-the-girls-bathroom": {
