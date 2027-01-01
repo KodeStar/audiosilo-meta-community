@@ -3361,18 +3361,6 @@
             "role": "supporting"
           },
           {
-            "aliases": [
-              "Countess Janna"
-            ],
-            "description": "Ravenna's sister and Rangel's aunt, widow of Count Hedberg, who is hostile toward Seraphine over her husband's death ten years earlier.",
-            "id": "countess-gianna",
-            "name": "Countess Gianna",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "supporting"
-          },
-          {
             "description": "A hostile noble of Elias with a fur cape who calls Lisa Cantrell a war criminal, demands Seraphine's execution, and sees the Earth guests as a danger to the realm.",
             "id": "baron-tiberian",
             "name": "Baron Tiberian",
