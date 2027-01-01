@@ -1927,7 +1927,7 @@
             "role": "antagonist"
           },
           {
-            "description": "A Northern Irish guard at Château Laurent with red hair, formerly a tout who worked for Sir Donald in Belfast. He sits at the bottom of the stairs guarding the family. Lloyd shoots him in the head with a .380 hollow-point round to prevent further compromise.",
+            "description": "A Northern Irish guard at Château Laurent with red hair, formerly a tout who worked for Sir Donald in Belfast. He sits at the bottom of the stairs guarding the family.",
             "id": "padric-leary",
             "name": "Padric Leary",
             "reveal": {
@@ -1972,7 +1972,7 @@
             "role": "minor"
           },
           {
-            "description": "An elderly American man in Geneva who reveals he trained Gentry fourteen years earlier at the SAD's Autonomous Asset Development Program at Harvey Point, North Carolina. He served in Vietnam's Phoenix Program and worked in CIA finance in Geneva. He treats Gentry's wounds, gives him a satellite phone, and is shot dead by a South African hit team.",
+            "description": "An elderly American man in Geneva who reveals he trained Gentry fourteen years earlier at the SAD's Autonomous Asset Development Program at Harvey Point, North Carolina. He served in Vietnam's Phoenix Program and worked in CIA finance in Geneva. He treats Gentry's wounds, gives him a satellite phone.",
             "id": "maurice",
             "name": "Maurice",
             "reveal": {
