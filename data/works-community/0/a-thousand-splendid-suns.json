@@ -3093,6 +3093,144 @@
         "work": "abyss"
       }
     },
+    "accidental-astronaut": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Dr. Eric Mannheim",
+              "Erich Mannheim"
+            ],
+            "description": "Linguist and former tenured Stanford professor who translated ancient Antarctic metal plates identifying a rogue world called the World Reaver and hostile beings called the Eidurak. He believes a planetary reset is coming and works off-grid in Alaska to prepare, recruiting collaborators to intercept the threat before it reaches Earth.",
+            "id": "eric-mannheim",
+            "name": "Eric Mannheim",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Project manager of the Antarctic research dig, more bureaucrat than scientist. He is Mannheim's superior at the lab and has dismissed Mannheim's translation work on the ancient plates as mythology, leaving Mannheim to pursue the World Reaver threat independently.",
+            "id": "george-vanderhaven",
+            "name": "George Vanderhaven",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Bush pilot in King Salmon, Alaska, and former Army helicopter pilot with the 160th SOAR, who served in Afghanistan and Syria. Divorced and living alone, he flies fishing charters on floats during the midnight sun.",
+            "id": "jack-schaefer",
+            "name": "Jack Schaefer",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Bronco"
+            ],
+            "description": "Recently retired Navy SEAL who won a fishing trip to Alaska through a contest he does not remember entering. He carries a .44 Magnum and joins Jack Schaefer on a remote fly-fishing charter, unaware he was lured to Alaska under false pretenses as part of an abduction plot.",
+            "id": "daniel-watson",
+            "name": "Daniel Watson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Dr. Cantrell"
+            ],
+            "description": "High-energy physicist and engineer who has worked with Eric Mannheim for three years at his remote Alaska cabin. She helped recover and study a crashed alien ship recovered approximately ten thousand years old. Morally conflicted about Mannheim's plan to abduct a Navy SEAL, she nevertheless participates, providing engineering expertise for the mission.",
+            "id": "lisa-cantrell",
+            "name": "Lisa Cantrell",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Kaelor"
+            ],
+            "description": "Leader of the pride of Tavrek, a group of cat-like humanoids genetically engineered from lions by the gods. He captures the crew after they crash-land on the alien planet, then offers them an audience if they are enemies of Draven, the human ruler of the World Reaver.",
+            "id": "kalor",
+            "name": "Kalor",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Halegin",
+              "Hale-Gin",
+              "Heilgen",
+              "Hailgen"
+            ],
+            "description": "Kalor's eldest son and appointed champion of the pride of Tavrek, a lion-like humanoid genetically engineered by the gods. He is designated to fight Jack Schaefer to the death in the circle judgment, with victory securing the pride's aid for the crew's mission to save Earth.",
+            "id": "haelgen",
+            "name": "Haelgen",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Female warrior of the pride of Tavrek who mocks Haelgen during the great hall confrontation and is present when Jack challenges Kalor's son to the death circle. She enforces the rules of the circle during the judgment.",
+            "id": "ciaran",
+            "name": "Ciaran",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Human antagonist whose forces shot down the alien ship carrying Jack, Lisa, and Mannheim. He rules the World Reaver and wants Jack and Lisa dead. The crew crash-lands on his world, Dravos, where his avian interceptors pursue them with lethal intent.",
+            "id": "draven",
+            "name": "Draven",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Rain Gal"
+            ],
+            "description": "Unconscious blonde man rescued from a Varkari cocoon who identifies himself as Rangel, Crown Prince of the Aliens and true heir to the throne of Dravos. Banished three hundred years ago by Draven, he opposes the Archon and joins the group, though Jack doubts his full honesty.",
+            "id": "prince-rangel",
+            "name": "Prince Rangel",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Aurora"
+            ],
+            "description": "Draven's eldest daughter, a hunter of rebels and surgeons who once used the alias Aurora at a trading fair. She let Prince Rangel go after an android raid, and her motives remain uncertain as the group marches toward the palace city of Mageira.",
+            "id": "seraphine",
+            "name": "Seraphine",
+            "reveal": {
+              "chapter": 20
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0G22P9HZ1",
+            "type": "community"
+          }
+        ],
+        "work": "accidental-astronaut"
+      }
+    },
     "act-of-treason": {
       "recaps": {
         "ending": "Rapp identifies Mark Ross as the man behind the bombing of Josh Alexander's motorcade. Ross arranged the attack to secure an election victory and eliminate Alexander's wife. Rapp kills Cy Green after obtaining access through banker Joseph Speyer. Kennedy separately ensures that Ross cannot expose the CIA's actions by poisoning him during a meeting in the Oval Office. Ross dies, while his assistant Stu Garrett remains an outstanding target. Kennedy promises Rapp that he will eventually be allowed to deal with Garrett.",
