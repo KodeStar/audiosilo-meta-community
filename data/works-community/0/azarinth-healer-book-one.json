@@ -5436,6 +5436,261 @@
       }
     },
     "ballistic-mark-greaney": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An American assassin and former CIA operative, Court Gentry has been on the run from the CIA for five years. He works under cover as a salvage diver on a remote Amazonian tributary near Fonte Boa, Brazil. He bears a scar on his left shoulder from an old arrow wound. When a Dutch manhunter tracks him to the dock, Court escapes into the jungle with help from a ten-year-old local boy.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A former Royal Netherlands Army soldier, sixty-two years old, who is not a shooter. He carries a Webley Top-Break Revolver and has tracked Court Gentry for seven months. He lands at the dock in Fonte Boa, shows a photo to a local, and radios his kill team to prepare.",
+            "id": "dutch-manhunter",
+            "name": "Dutch manhunter",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A ten-year-old Brazilian boy who spots the Dutch manhunter at the dock in Fonte Boa. He runs into the jungle to warn Court Gentry, giving him minutes to escape before the manhunter's kill team arrives.",
+            "id": "mauro",
+            "name": "Mauro",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "One of Court Gentry's two coworker salvage divers at the dive site in Brazil. He remains at the site when Court flees the manhunter's strike team.",
+            "id": "thiago",
+            "name": "Thiago",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Court Gentry's other coworker salvage diver at the dive site in Brazil. He remains at the site when Court flees the manhunter's strike team.",
+            "id": "davi",
+            "name": "Davi",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Colombian leader of the manhunter's strike team. He leads a team from two helicopters that fast-ropes onto the riverbank and pursues Court Gentry through the crocodile-infested jungle.",
+            "id": "comandante",
+            "name": "Comandante",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Eduardo Gamboa"
+            ],
+            "description": "Court Gentry's friend and former cellmate from the Laotian prison camp. A DEA agent who carried Court out of the Ban Nam Phuong camp during their escape.",
+            "id": "eddie-gamble",
+            "name": "Eddie Gamble",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Sid"
+            ],
+            "description": "A Russian mob boss in Saint Petersburg who controls Court Gentry's contracts.",
+            "id": "gregor-sidorenko",
+            "name": "Gregor Sidorenko",
+            "reveal": {
+              "chapter": 0
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Eddie Gamboa's seven-months-pregnant widow. She meets Court Gentry at the cemetery in San Blas, where he is using the alias Joe, and invites him to her family's home for dinner.",
+            "id": "elena-gamboa",
+            "name": "Elena Gamboa",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Eddie Gamboa's sister and Guillermo's widow. A police academy-trained shooter, she attends the dinner at the Gamboa family home in San Blas, where Court Gentry is staying under the alias Joe.",
+            "id": "laura-gamboa-corrales",
+            "name": "Laura Gamboa Corrales",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Eddie Gamboa's sixteen-year-old nephew. He attends the memorial rally in Puerto Vallarta with his family.",
+            "id": "diego-gamboa",
+            "name": "Diego Gamboa",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Gamboa family patriarch and Eddie Gamboa's father. He is present at the family home in San Blas when Court Gentry arrives under the alias Joe.",
+            "id": "ernesto-gamboa",
+            "name": "Ernesto Gamboa",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Gamboa family matriarch and Eddie Gamboa's mother. She is present at the family home in San Blas when Court Gentry arrives under the alias Joe.",
+            "id": "luz-gamboa",
+            "name": "Luz Gamboa",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Eddie Gamboa's brother and an unreliable drunk mechanic. He is present at the memorial rally in Puerto Vallarta with his family.",
+            "id": "ignacio-gamboa",
+            "name": "Ignacio Gamboa",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A retired US Navy officer and friend of Eddie Gamboa. He is suspicious of Court Gentry and worries about Elena Gamboa attending the memorial rally while seven months pregnant.",
+            "id": "captain-chuck-cullen",
+            "name": "Captain Chuck Cullen",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A GOPES federal police sergeant who survived the La Sirena explosion. He admits shooting Daniel de la Rocha twice and offers to help Court Gentry and the Gamboa family escape the hacienda.",
+            "id": "ramses-cienfuegos-cortillo",
+            "name": "Ramses Cienfuegos Cortillo",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A GOPES federal police sergeant who survived the La Sirena explosion. Court Gentry had punched him earlier at a construction building in Puerto Vallarta, bruising his jaw.",
+            "id": "martin-orozco-fernandez",
+            "name": "Martin Orozco Fernandez",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "DLR"
+            ],
+            "description": "A narcotrafficker known as DLR and boss of Los Trajes Negros, the Black Suits. He publicly accuses Constantino Madrigal of ordering an assassination attempt on him during a speech at the memorial rally in Puerto Vallarta.",
+            "id": "daniel-de-la-rocha",
+            "name": "Daniel de la Rocha",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Spider"
+            ],
+            "description": "Daniel de la Rocha's enforcement chief and bodyguard, and leader of his assassination wing. He vows to find the gringo who has been attacking his organization.",
+            "id": "javier-spider-cepeda",
+            "name": "Javier Spider Cepeda",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Head of Daniel de la Rocha's personal protection detail and a bodyguard in the Black Suits organization.",
+            "id": "emilio-lopez-lopez",
+            "name": "Emilio Lopez Lopez",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Daniel de la Rocha's intelligence chief and his father's best friend. He manages Black Suits operations and handles intelligence for the cartel.",
+            "id": "nestor-calvo-macias",
+            "name": "Nestor Calvo Macias",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An American visa fixer at the embassy who arranges forged immigration papers for the Gamboa family. He meets Court Gentry in a mall bathroom near the U.S. Embassy in Mexico City.",
+            "id": "jerry-pfleger",
+            "name": "Jerry Pfleger",
+            "reveal": {
+              "chapter": 34
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sierra One"
+            ],
+            "description": "A thick blond CIA case officer who identifies Court Gentry as Courtland Gentry, Violator, Sierra Six, and the Gray Man. He was once Court's colleague and is now assistant chief of station in Haiti.",
+            "id": "matt-hanley",
+            "name": "Matt Hanley",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The Madrigal Cartel's English-speaking intelligence chief. He supplies Court Gentry with targets and intelligence for his one-man war against Daniel de la Rocha.",
+            "id": "hector-serna",
+            "name": "Hector Serna",
+            "reveal": {
+              "chapter": 44
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "el Vaquero"
+            ],
+            "description": "A rival narcotrafficker known as el Vaquero and boss of the Madrigal Cartel. Daniel de la Rocha publicly accuses him of ordering an assassination attempt during a speech at the memorial rally in Puerto Vallarta.",
+            "id": "constantino-madrigal",
+            "name": "Constantino Madrigal",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B005R1BMAY",
+            "type": "community"
+          }
+        ],
+        "work": "ballistic-mark-greaney"
+      },
       "recaps": {
         "ending": "Daniel de la Rocha is dead, shot in the head by Laura Gamboa aboard his helicopter after Court Gentry kills Javier Spider Cepeda. The Black Suits leadership is decimated and de la Rocha's villa is destroyed. Nestor Calvo is released after agreeing to end the hunt for Elena Gamboa, but he remains alive and leads what is left of the Black Suits. Laura Gamboa decides to enter a convent and become a nun, parting from Court Gentry. Constantino Madrigal breaks his brief alliance with Court and vows to kill him after Calvo is spared. Elena Gamboa, Luz Gamboa, and Diego Gamboa have crossed safely into the United States. Court Gentry remains in Mexico, a hunted fugitive with no safe contacts. Madrigal and Gregor Sidorenko are both his enemies; two sniper teams watch Eddie Gamboa's grave in San Blas, and Court resolves to continue his war against Sidorenko.",
         "in_short": "Court Gentry, a former CIA assassin on the run for five years, escapes a manhunter in the Brazilian Amazon and travels to Mexico. At a memorial rally in Puerto Vallarta, cartel violence erupts and Court saves Eddie's pregnant widow Elena and her family, though Eddie's friend Captain Chuck Cullen is killed. After drug lord Daniel de la Rocha demands Elena's unborn child, Court escorts the family to a remote hacienda, where sicarios massacre several members. Court breaks the siege and helps the family reach the United States, then wages a one-man war against de la Rocha to rescue Laura Gamboa, Eddie's sister. Court infiltrates de la Rocha's villa; Laura kills de la Rocha aboard his helicopter. Laura enters a convent and parts from Court, while rival narco boss Constantino Madrigal vows to kill Court. Court remains hunted in Mexico and resolves to continue his war against Russian mobster Gregor Sidorenko.",
