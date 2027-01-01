@@ -3527,6 +3527,147 @@
       }
     },
     "accidental-astronaut-3": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A former military helicopter pilot and bush pilot stranded alone on an alien planet after following Archon Draven through a wormhole. Armed only with a pistol and knife, he believes Draven can rebuild a gateway and that the city on the lake holds a way back to his friends and to Lisa.",
+            "id": "jack-schaefer",
+            "name": "Jack Schaefer",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "The immortal Archon of Dravos whom Jack pursued through a wormhole. Jack believes Draven came to this world and can rebuild the gateway from this side, offering a route back to his stranded friends.",
+            "id": "draven-trillian-halas",
+            "name": "Draven Trillian Halas",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Dr. Cantrell"
+            ],
+            "description": "A physicist and engineer on Draven's world, in the devastated wormhole control room after a bomb explosion. Jack is missing and presumed gone through the wormhole, but Lisa refuses to give up on him and vows to repair the gateway and find where he went.",
+            "id": "lisa-cantrell",
+            "name": "Lisa Cantrell",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A linguist and scientist present in the devastated wormhole control room on Draven's world. He gently notes that Lisa is likely the only engineer on the planet as she works to repair the gateway and locate Jack.",
+            "id": "eric-mannheim",
+            "name": "Eric Mannheim",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Draven's daughter, recently recovered from injuries sustained protecting King Ravenna from Tiberian. Present in the control room on Draven's world, she is also the betrothed of Prince Rangel.",
+            "id": "seraphine",
+            "name": "Seraphine",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Crown Prince of Elias, present in the devastated wormhole control room on Draven's world, silent and grief-stricken after Jack's disappearance. He is Seraphine's betrothed.",
+            "id": "prince-rangel",
+            "name": "Prince Rangel",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A lion-man warrior and Lord of the Pride, and Jack's blood brother. Present in the control room, he offers workers to clear the wreckage and suggests holding funeral rites for the missing Jack.",
+            "id": "haelgen",
+            "name": "Haelgen",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young lion-man warrior and Haelgen's protege, present in the control room on Draven's world after the bomb explosion.",
+            "id": "selvek",
+            "name": "Selvek",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The ruler of Corvus, descendant of Corvin's line, who meets Draven in her office. She negotiates with him over the World Reaver and longevity treatments, ruling out personal reward as a basis for turning over her kingdom.",
+            "id": "empress-thessaline-v",
+            "name": "Empress Thessaline V",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A rebel General leading the Broken faction on Corvus, fighting Thessaline for twenty years. She agrees to guide Jack to confront Draven and accompanies him using shadow keys.",
+            "id": "cass",
+            "name": "Cass",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A teenage girl whose father Hadric was killed by the Gormangani and whose mother was held by Draven's people. She wears a lead medallion engraved with coordinates that lead to Draven's fortress, set in the Atlas Mountains.",
+            "id": "haedrics-daughter",
+            "name": "Hadric's daughter",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Haelgen's mate and a lion-man warrior, the Lady of the Pride. She remains behind with Haelgen to defend against possible Gormangani unrest while Lisa's expedition departs for the fortress.",
+            "id": "valen",
+            "name": "Valen",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A smuggler held by Thessaline as a suspected spy. Other smugglers were executed, but he was kept alive. Forced at rifle point, he accompanies Jack and Cass through a secret tunnel out of the Keep.",
+            "id": "donner",
+            "name": "Donner",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An officer who emerges from the fortress with Ursid troops and Cass after the ground assault. He helps report on the collapsing keep and the failing vent containment.",
+            "id": "colonel-stannett",
+            "name": "Colonel Stannett",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0GQJRBB39",
+            "type": "community"
+          }
+        ],
+        "work": "accidental-astronaut-3"
+      },
       "recaps": {
         "ending": "Jack Schaefer and Lisa Cantrell are homeward bound aboard the escape ship with their partnership affirmed. Eric Mannheim, Hadric's daughter, Selvek, and Lieutenant Belfort escape with them. Seraphine is free of her father, but her final location after the escape is unresolved. Cass and Donner remain on Corvus after evacuation from the platform, and their postwar arrangement with the Ursids is unresolved. Haelgen and Valen remain on Draven's world leading the Pride, while Gormangani politics under Garan Golan remain unsettled. Draven is dead and the World Reaver Gate is destroyed. Thessaline V is stranded on an alien jungle world after her airship crashed, with Ensign Pollux killed, and she declares her intent to survive and conquer Earth.",
         "in_short": "Jack Schaefer is stranded alone on an alien planet after following Archon Draven through a wormhole, while Lisa Cantrell works to repair the gateway and find him on Draven's world. Jack and the rebel Cass infiltrate Golgarin on Corvus but are captured by Draven and Empress Thessaline V, who plan to ship Earth people to Corvus as slaves. Lisa leads an expedition to Draven's fortress in the Atlas Mountains and recovers coordinates to his hidden base. Jack, Cass, and a smuggler named Donner escape the Keep and race by train to stop Draven from completing the World Reaver Ring. Lisa's group descends into the fortress and communes with an ancient intelligence called the ones before, which offers a gateway in exchange for a human conduit that Lisa refuses. In the climax, Draven activates the ring and the keep collapses into lava. Jack kills Draven with a head shot, escapes with Lisa and others in a hovering ship, and the way home is open. Seraphine shoots her father and leaves him to die. Thessaline follows the ship through the wormhole, crashes on an alien world, and declares she will conquer Earth.",
