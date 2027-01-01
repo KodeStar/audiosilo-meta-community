@@ -3605,7 +3605,7 @@
             "role": "minor"
           },
           {
-            "description": "The ruler of Corvus, descendant of Corvin's line, who meets Draven in her office in Golgaran. She negotiates with him over the World Reaver and longevity treatments, ruling out personal reward as a basis for turning over her kingdom.",
+            "description": "The ruler of Corvus, descendant of Corvin's line, who meets Draven in her office. She negotiates with him over the World Reaver and longevity treatments, ruling out personal reward as a basis for turning over her kingdom.",
             "id": "empress-thessaline-v",
             "name": "Empress Thessaline V",
             "reveal": {
@@ -3614,7 +3614,7 @@
             "role": "antagonist"
           },
           {
-            "description": "A rebel General leading the Broken faction on Corvus, fighting Thessaline for twenty years. She agrees to guide Jack into Golgarin to confront Draven and accompanies him using shadow keys.",
+            "description": "A rebel General leading the Broken faction on Corvus, fighting Thessaline for twenty years. She agrees to guide Jack to confront Draven and accompanies him using shadow keys.",
             "id": "cass",
             "name": "Cass",
             "reveal": {
@@ -3662,7 +3662,7 @@
             "aliases": [
               "Brunt"
             ],
-            "description": "An Orsid sub-chief and senior warrior escorting the last group of armored Orsids. He confirms their ways forbid their chief from leaving the clan domain unless all armies accompany him,",
+            "description": "An Orsid sub-chief and senior warrior escorting the last group of armored Orsids.",
             "id": "scarface",
             "name": "Scarface",
             "reveal": {
