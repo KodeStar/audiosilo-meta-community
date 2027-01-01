@@ -3641,32 +3641,11 @@
             "role": "minor"
           },
           {
-            "description": "A young airship pilot who provides Rangel's airship and crew for Lisa's expedition to the Atlas Mountains fortress. He addresses Lisa with deference and Seraphine as future queen.",
-            "id": "lieutenant-belford",
-            "name": "Lieutenant Belford",
-            "reveal": {
-              "chapter": 8
-            },
-            "role": "minor"
-          },
-          {
             "description": "A smuggler held by Thessaline as a suspected spy. Other smugglers were executed, but he was kept alive. Forced at rifle point, he accompanies Jack and Cass through a secret tunnel out of the Keep.",
             "id": "donner",
             "name": "Donner",
             "reveal": {
               "chapter": 13
-            },
-            "role": "minor"
-          },
-          {
-            "aliases": [
-              "Brunt"
-            ],
-            "description": "An Orsid sub-chief and senior warrior escorting the last group of armored Orsids.",
-            "id": "scarface",
-            "name": "Scarface",
-            "reveal": {
-              "chapter": 23
             },
             "role": "minor"
           },
