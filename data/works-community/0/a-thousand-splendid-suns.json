@@ -3229,6 +3229,69 @@
           }
         ],
         "work": "accidental-astronaut"
+      },
+      "recaps": {
+        "ending": "Jack Schaefer, Lisa Cantrell, Eric Mannheim, Seraphine, and Prince Rangel escape on Seraphine's ship through a wormhole to another star system and cannot return to Earth. Jack and Lisa have confessed their love and are together. Earth is saved from Draven's World Reaver attack, but the overload caused pocket destruction in the city of Mageira. Draven's body is missing after the duel; he is alive somewhere and Seraphine expects him to seek revenge. Haelgen remains on Dravos, having removed his false control collar, to free the enslaved lion men from their collars. Mannheim's fifteen-year dream of reaching another star system is realized, and he is moved to tears by the unfamiliar stars.",
+        "in_short": "Linguist Eric Mannheim translates ancient Antarctic plates and learns a rogue world called the World Reaver is returning to Earth with hostile beings. He and physicist Lisa Cantrell abduct a retired Navy SEAL to pilot a recovered alien ship, but mistakenly capture bush pilot Jack Schaefer instead. The ship launches and carries them to the alien planet Dravos, where they crash-land and are captured by cat-like humanoids. After winning a duel to the death by sparing his opponent, Jack gains an ally in Haelgen, and the group reaches the palace city of Mageira. There they are delivered to Draven, the immortal Archon who plans to erase all life on Earth using the World Reaver's gravity weapon. Jack duels Draven hand-to-hand while Lisa overloads the gravity-drive capacitors, stopping the collision with Earth. The group escapes through a wormhole to another star system, saving Earth but exiling themselves from home, with Draven still alive and seeking revenge.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "Linguist Eric Mannheim arrives at an Antarctic research lab during a whiteout, carrying optical discs with his translation work. He presents his findings to project manager George Vanderhaven, showing that ancient metal plates contain a script predating Sumerian writing by nearly nine millennia. The translation identifies the great star without a master, a rogue world that passes through the solar system every ten or eleven thousand years, bringing beings called the Eidurak. The ancient text records an appeal to a king to build a protective vault beneath the hills before a planetary reset event. Mannheim warns that the rogue world is coming again and humanity must be ready, but his superiors have dismissed his work as mythology.",
+            "through": {
+              "chapter": 1
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Mannheim and physicist Lisa Cantrell prepare to abduct a retired Navy SEAL, Daniel Watson, whom they lured to Alaska through a fake fishing contest. Bush pilot Jack Schaefer flies Watson to a remote river, where Mannheim and Lisa mistakenly dart and capture Jack instead. Jack awakens aboard a launched alien ship as it accelerates off Earth. Lisa explains they are heading to intercept the World Reaver, a rogue world cloaked from Earth's telescopes.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The alien ship crash-lands in a perpetual twilight forest on an alien planet, and all three crew members survive. Cat-like humanoids ambush the camp, seize Lisa and Mannheim at knifepoint, and club Jack unconscious. An elderly cat priest places translator worms called cipher worms into Jack's, Lisa's, and Mannheim's ears, allowing them to communicate. The cat people are the children of the lion, genetically engineered by the gods, and their leader Kalor offers to speak if the crew are enemies of Draven, the human ruler of the World Reaver who shot down their ship.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Kalor appoints his eldest son Haelgen as champion to fight Jack to the death in the circle judgment. Jack wins by sparing Haelgen's life when the lion man is helpless and injured. Haelgen declares a life debt to Jack and joins the crew. Kalor releases the humans and permits Haelgen to leave with them, providing weapons, food, and water. The pride will not aid them directly but will not stop them. The crew still has no ship and no way to return to Earth, and the World Reaver continues its approach with limited time remaining.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Jack, Lisa, and Mannheim are captured by Draven's forces and delivered to the Imperial Palace throne room in Mageira, where Draven sits on a golden throne and declares them his servants. Draven's daughter Seraphine proposes a wager with Jack: if Earth is destroyed, Jack belongs to her; if not, she helps them escape and return home. She kisses Jack to seal the wager, then backhands him to remind him who is in charge. Draven reveals that Dravenites move planets, open star gates, and engineer species, and that Earth must be kept in its place. Jack warns that Earth has eight billion people, nuclear weapons, and the ability to reach the moon.",
+            "through": {
+              "chapter": 23
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Haelgen and Prince Rangel attack Draven's android guards in the control room while Jack fights Draven hand-to-hand. Draven holds Mannheim hostage, then accepts Jack's challenge to a duel with everyone else standing down. Jack and Lisa confess their love to each other before the fight begins. At the control panels, Mannheim translates a warning that the gravity-drive capacitors are near overload. Increasing power could destroy Dravos or form a wormhole. Lisa increases the energy feed to maximum.",
+            "through": {
+              "chapter": 30
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Jack wakes after the overload, sore all over, and Draven's body is gone from where it lay. The group escapes on Seraphine's ship and travels through a wormhole to another star system. From an observation deck, they see unfamiliar stars, and Mannheim declares they are no longer in the solar system. Lisa confirms they saved Earth, but Jack acknowledges they may never return. Seraphine warns that her father will seek revenge. Haelgen remains on Dravos to free the enslaved lion men from their control collars. Earth is saved, eight billion lives are preserved, and the protagonists are exiles in a new star system with Draven's revenge unresolved.",
+            "through": {
+              "chapter": 33
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0G22P9HZ1",
+            "type": "community"
+          }
+        ],
+        "work": "accidental-astronaut"
       }
     },
     "act-of-treason": {
