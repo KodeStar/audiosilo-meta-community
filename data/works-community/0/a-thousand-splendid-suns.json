@@ -3295,6 +3295,192 @@
       }
     },
     "accidental-astronaut-2": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A bush pilot and Earth guest at King Ravenna's court on the alien world Dravos, romantically involved with Lisa Cantrell and recently beaten by Draven, seeking military aid for Mageira.",
+            "id": "jack-schaefer",
+            "name": "Jack Schaefer",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A scientist and companion at Castle Elias on Dravos, romantically involved with Jack Schaefer, and part of the Earth guest party seeking military aid from King Ravenna.",
+            "id": "lisa-cantrell",
+            "name": "Lisa Cantrell",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A scientist and linguist at Castle Elias researching Antarctic alien history, part of the Earth guest party, and visibly drawn to Countess Janna.",
+            "id": "eric-mannheim",
+            "name": "Eric Mannheim",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Crown Prince of Elias and son of King Ravenna, who escorts the Earth guests to their audience with the king.",
+            "id": "prince-rangel",
+            "name": "Prince Rangel",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ruler of Elias who holds court at Castle Elias over the Earth guests and declares that their fate will be decided.",
+            "id": "king-ravenna",
+            "name": "King Ravenna",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Ravenna's sister and Rangel's aunt, a widow of Count Hedberg who draws Eric Mannheim's interest at Castle Elias.",
+            "id": "countess-janna",
+            "name": "Countess Janna",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Present at Castle Elias with Prince Rangel.",
+            "id": "seraphine",
+            "name": "Seraphine",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Countess Janna"
+            ],
+            "description": "Ravenna's sister and Rangel's aunt, widow of Count Hedberg, who is hostile toward Seraphine over her husband's death ten years earlier.",
+            "id": "countess-gianna",
+            "name": "Countess Gianna",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A hostile noble of Elias with a fur cape who calls Lisa Cantrell a war criminal, demands Seraphine's execution, and sees the Earth guests as a danger to the realm.",
+            "id": "baron-tiberian",
+            "name": "Baron Tiberian",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An immortal antagonist who recently beat Jack Schaefer; his body vanished after a wormhole event and he is believed to still be alive, possibly recuperating at his fortress in the Atlas Mountains.",
+            "id": "draven",
+            "name": "Draven",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A lion-man warrior of the Pride of Tavrik who leads freed lion men against androids and Gormangani in Mageira, Valen's mate, and lord of the pride.",
+            "id": "haelgen",
+            "name": "Haelgen",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Haelgen's mate and a lion-man warrior of the Pride of Tavrik who fights beside him and leads female warriors.",
+            "id": "valen",
+            "name": "Valen",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A young lion-man warrior who cheers Haelgen's victory over the Gormangani leader and accompanies him on missions.",
+            "id": "selvik",
+            "name": "Selvik",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Tiberian's war master who is in radio contact with Draven and accepts a plot to kill Prince Rangel and King Ravenna and capture the Earth group.",
+            "id": "warmaster-barrett",
+            "name": "Warmaster Barrett",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Gormangani chief who knows a hidden service entrance into the palace and guides Haelgen's group through underground launch bays.",
+            "id": "dolphinon",
+            "name": "Dolphinon",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A captive Avex pilot First Class interrogated by Haelgen who reveals Draven is going to Murdu to retrieve his son Lucian's army.",
+            "id": "mateer",
+            "name": "Mateer",
+            "reveal": {
+              "chapter": 17
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Hadric's teenage daughter who joins a scouting mission to locate androids sheltered by Planner Sharif despite her father's objections.",
+            "id": "sarai",
+            "name": "Sarai",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The chief technician pressured by Draven to repair the World Reaver quickly so a wormhole can be opened.",
+            "id": "juergen",
+            "name": "Juergen",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The ruler of Corvus, descended from Corvin's line, who receives Draven when he arrives on her world through the wormhole.",
+            "id": "empress-thessaline-v",
+            "name": "Empress Thessaline V",
+            "reveal": {
+              "chapter": 31
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B0GNTKPGZR",
+            "type": "community"
+          }
+        ],
+        "work": "accidental-astronaut-2"
+      },
       "recaps": {
         "ending": "Draven has escaped through the wormhole to Corvus and is received there by Empress Thessaline V, ruler descended from Corvin's line. Jack followed Draven through the wormhole and is stranded on an alien world, where he sees a city across a lake and is stalked by raptor-like Saurians. Lisa, Mannheim, Selvik, Haelgen, Rangel, and Valen remain on Dravos after the bomb destroys the World Reaver control room; their post-climax fates are unresolved. Jack and Lisa are engaged but separated by the wormhole event. Draven's survival and Lucian's exiled army remain open threads for the sequel.",
         "in_short": "Jack Schaefer, Lisa Cantrell, and Eric Mannheim arrive at King Ravenna's court on the alien world Dravos seeking military aid for Mageira against Draven. Draven is alive and conspiring with Baron Tiberian to assassinate the king and capture the Earth group. Jack kills Tiberian's war master, Rangel kills Tiberian in a duel, and Seraphine is gravely wounded before the army marches on Mageira. Jack pursues Draven to Murdu but is trapped in a crash, returns to Dravos, and follows Draven through a wormhole to an alien world where he is stranded and stalked by Saurians, while Draven is received by Empress Thessaline V on Corvus. Lisa, Mannheim, Haelgen, Valen, Rangel, and Seraphine remain on Dravos after the World Reaver control room is destroyed.",
