@@ -790,6 +790,69 @@
           }
         ],
         "work": "dead-eye"
+      },
+      "recaps": {
+        "ending": "Court Gentry is alive but severely injured after killing Russell Whitlock, code name Dead Eye, at Dieweg Cemetery in Brussels during a garrote struggle and fall through ice into a frozen pond. He is rescued by an old man and a young boy, left with a broken left arm, hypothermia, no weapon, money, or contacts, and remains under an active CIA termination contract. Ruth Ettinger is dead, shot by Whitlock at the Rue Kelle safe house, and her death is avenged. Israeli prime minister Ehud Kalb survives because Whitlock's assassination is foiled. Townsend's Brussels field team is decimated in a convoy ambush, with Leland Babbitt, Jeff Parks, and John Beaumont surviving but the operation destroyed. Mossad officer Yanis Alvey survives after being shot by Gentry in Hamburg and given first aid. CIA Director Denny Carmichael survives and remains invested in Gentry's termination. The Kalb assassination thread is closed, but the CIA contract on Gentry stays open and his future is unresolved.",
+        "in_short": "Court Gentry, an American assassin on the run from the CIA for five years, kills Russian mobster Gregor Sidorenko in St. Petersburg and becomes the target of a Townsend-managed manhunt across Europe. A rogue Townsend sniper named Dead Eye poses as Gentry to broker an assassination contract on Israeli prime minister Ehud Kalb with Iranian intelligence, killing to frame him. Gentry allies with Mossad officer Ruth Ettinger to stop the plot, but Dead Eye kills her at a Brussels safe house. At Dieweg Cemetery, Gentry confronts Dead Eye in a garrote struggle, kills him, foils the Kalb assassination, and survives critically injured with no weapon, money, or contacts, rescued by strangers.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Court Gentry is an American assassin and former CIA operative on the run from his former employers for five years under a shoot-on-sight order. He survived earlier missions against enemies while hunted by CIA Director Denny Carmichael. He is a skilled marksman and field operator known as the Gray Man, Sierra Six, and Violator, with a history of working through the CIA's AADP program before his team turned against him.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court Gentry infiltrates Russian mobster Gregor Sidorenko's Rochino palace by microlight and kills Sidorenko in his office, then escapes through the forest to a cargo ship bound for Helsinki. Townsend Government Services, a private contractor paid by CIA black funds, launches a manhunt led by executive Leland Babbitt and supported by signal-room operator Jeff Parks. Townsend sniper Russell Whitlock, code-named Dead Eye, abandons his Bucharest operation to pursue Gentry independently. An eight-man Trestle strike team boards Gentry's ship but he has already disembarked in Helsinki. Whitlock locates Gentry in Tallinn and watches him conduct a surveillance detection run, while Townsend prepares Trestle and Jumper teams for a takedown.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Whitlock saves Court Gentry from the Trestle assault on his Tallinn hotel room, killing the first operator. The two men share whiskey before parting as uneasy allies, with Whitlock offering a secure contact method. Court escapes Tallinn by ferry to Stockholm. Whitlock pursues separately, heading to Vilnius to catch a plane.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court Gentry reaches Stockholm and goes to ground in a low-profile tenement. Mossad targeting officer Ruth Ettinger leads a drone hunt for him using Sky Shark microdrones. In Washington, CIA Director Denny Carmichael formally authorizes the Gentry termination contract through Townsend, and Parks deploys a Baltic facial-recognition surveillance net. Whitlock travels to Beirut, where he poses as Court Gentry before Iranian VEVAK and Quds Force officers to broker a twenty-five-million-dollar assassination contract on Israeli prime minister Ehud Kalb. He then flies to Nice, secures the Amir Zarini assassination contract, and poses as Gentry to frame him. Gentry contacts Whitlock by phone while a Townsend drone registers a hit on him in Stockholm, exposing his position.",
+            "through": {
+              "chapter": 30
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Whitlock is ordered to Stockholm after Gentry is identified there by facial recognition, and Townsend's Jumper kill team raids Gentry's tenement at 0600 but finds it empty after Ruth Ettinger deliberately lets him escape. Gentry leaves Stockholm and calls Whitlock by phone from outside the city while Whitlock waits at the Grand Hotel. Whitlock relays Gentry's Kiev story at Vasylkiv Air Base to Iranian Quds Force operative Ali Hussein, who confirms Whitlock as the Gray Man and awards him the contract to kill Kalb. Gentry and Whitlock exchange information by phone about the Kiev operation, with Court confirming he acted alone. Whitlock lies that Israeli Metsada teams are moving into position to pressure Court. Gentry ends the call, removes his phone battery, and plans to destroy the phone after leaving the train.",
+            "through": {
+              "chapter": 40
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court and Ruth Ettinger form an alliance in Helsingborg and learn Kalb is traveling to Brussels for an annual pilgrimage to a grave at Dieweg Cemetery. Whitlock flies to Brussels under a false identity, is briefly detained when Babbitt flags his passport, then is released by Carmichael so Townsend can use him to reach Gentry. Gentry and Ruth escape Travemünde by yacht and stolen motorcycle toward Hamburg. In Hamburg's St. George district, Court kills two Townsend operatives and shoots Mossad officer Yanis Alvey, bandaging his wound and leaving him alive.",
+            "through": {
+              "chapter": 50
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Townsend ambushes Court at a Brussels safe house convoy; Court kills multiple operatives, breaks his left arm, and escapes. Babbitt flees and hides, unable to call for help, as Townsend's Brussels capability is destroyed. Court climbs the hill toward Dieweg Cemetery with one good arm and no weapon. The Kalb assassination is foiled. Court crawls to a nearby house where an old man and a young boy shelter him. He is severely hypothermic with a broken arm, no weapon, money, or contacts.",
+            "through": {
+              "chapter": 57
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B00FW2B3H0",
+            "type": "community"
+          }
+        ],
+        "work": "dead-eye"
       }
     },
     "dead-in-the-family": {
