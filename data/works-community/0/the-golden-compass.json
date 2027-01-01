@@ -1790,6 +1790,243 @@
         "work": "the-grass-is-singing"
       }
     },
+    "the-gray-man": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An American operative with a Barrett M107 sniper rifle acting alone at a helicopter crash site in al Ba'aj, Iraq. He fires on armed men around the wreckage, kills several including a local chieftain, then abandons his extraction plan to go to ground. Real name and aliases not yet established.",
+            "id": "gentry",
+            "name": "Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "aliases": [
+              "Gentry"
+            ],
+            "description": "A thirty-six-year-old American private contractor working for Sir Donald Fitzroy. Known as Court to his associates. Operating alone in Iraq after a helicopter crash, wounded and without extraction.",
+            "id": "courtland-gentry",
+            "name": "Courtland Gentry",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A twenty-year-old American private with a broken shin who crashed on the Chinook helicopter in al Ba'aj, Iraq. He is taken captive by Al Qaeda alongside another soldier named Cleveland.",
+            "id": "ricky-bayliss",
+            "name": "Ricky Bayliss",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A black American soldier whose name tape is visible on his body armor. He is unconscious and dying at the Chinook crash site, cradled by Bayliss.",
+            "id": "cleveland",
+            "name": "Cleveland",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Don Fitzroy",
+              "Grandpa Donald"
+            ],
+            "description": "A sixty-eight-year-old Englishman, founder and operator of Cheltenham Security Services, and Gentry's handler.",
+            "id": "sir-donald-fitzroy",
+            "name": "Sir Donald Fitzroy",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An American lawyer from LaurentGroup who meets Sir Donald Fitzroy in London. He offers Fitzroy expanded contracts in exchange for neutralizing Gentry, on behalf of Nigerian president Julius Abubaker seeking vengeance for his brother's death.",
+            "id": "lloyd",
+            "name": "Lloyd",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The Nigerian minister of energy, assassinated in Al Hasakah, Syria by the Gray Man. His assassination is the act that establishes Gentry as the Gray Man in the eyes of his pursuers. He is the brother of Julius Abubaker.",
+            "id": "dr-isaac-abubaker",
+            "name": "Dr. Isaac Abubaker",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The president of Nigeria and brother of Dr. Isaac Abubaker. He seeks the Gray Man's death in vengeance for his brother's assassination.",
+            "id": "julius-abubaker",
+            "name": "Julius Abubaker",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A fifty-two-year-old German, VP of Security Risk Management Operations at LaurentGroup, based in Paris. He runs the Department of Malicious Measures and arranges a dozen government kill teams from third-world intelligence agencies to hunt Gentry across Europe. He is paid one million dollars per team with a twenty-million-dollar bonus for the kill.",
+            "id": "kurt-riegel",
+            "name": "Kurt Riegel",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An eight-year-old girl, the twin sister of Kate, and daughter of Sir Donald Fitzroy's son. She is Sir Donald Fitzroy's granddaughter. She is taken to Normandy.",
+            "id": "claire-fitzroy",
+            "name": "Claire Fitzroy",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An eight-year-old girl, the twin sister of Claire, and daughter of Sir Donald Fitzroy's son. She is Sir Donald Fitzroy's granddaughter. She is taken to Normandy.",
+            "id": "kate-fitzroy",
+            "name": "Kate Fitzroy",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The wife of Phillip Fitzroy and mother of Claire and Kate. She is held at Château Laurent in Normandy with her daughters and father-in-law Sir Donald, under armed guard during the château standoff.",
+            "id": "elise-fitzroy",
+            "name": "Elise Fitzroy",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Sir Donald Fitzroy's son, a London real estate developer and father of Claire and Kate.",
+            "id": "phillip-fitzroy",
+            "name": "Phillip Fitzroy",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A thirty-two-year-old South Korean National Intelligence Service assassin, described as their best. Hired for twenty million dollars by a European corporation to hunt and kill the Gray Man in Paris. He operates as a singleton and avoids allies, surveying Gentry's known associates in the city.",
+            "id": "song-park-kim",
+            "name": "Song Park Kim",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Northern Irish guard at Château Laurent with red hair, formerly a tout who worked for Sir Donald in Belfast. He sits at the bottom of the stairs guarding the family. Lloyd shoots him in the head with a .380 hollow-point round to prevent further compromise.",
+            "id": "padric-leary",
+            "name": "Padric Leary",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A bald thirty-eight-year-old German pilot for LaurentGroup. Forced by Kurt Riegel to divert his Challenger jet to Budaörs airfield near Budapest and offload six Indonesian commandos into the city center within an hour. He makes a crash landing at the unpaved, too-short runway, damaging the aircraft but surviving.",
+            "id": "bernard-kilzer",
+            "name": "Bernard Kilzer",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A veterinary assistant who treats Gentry's wounds after his parachute landing near a farmhouse. She drives with him toward Bayeux in a dirty white four-door car. Gentry tells her to drive west to a train station and return to Paris. Her fate after that is unresolved.",
+            "id": "justine",
+            "name": "Justine",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Technical support in Fitzroy's Network who reports that the Albanian kill team is not checking in. Works with Fitzroy in London.",
+            "id": "the-tech",
+            "name": "the Tech",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Hungarian fraudster and identity document specialist known to Gentry from prior work, including a 2004 incident involving a Chechen terrorist. He agrees to make Gentry a New Zealand passport under the name Gray Man, then traps him in a brick-lined cistern beneath his shop and calls the CIA to collect him.",
+            "id": "laszlo-szabo",
+            "name": "Laszlo Szabo",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An elderly American man in Geneva who reveals he trained Gentry fourteen years earlier at the SAD's Autonomous Asset Development Program at Harvey Point, North Carolina. He served in Vietnam's Phoenix Program and worked in CIA finance in Geneva. He treats Gentry's wounds, gives him a satellite phone, and is shot dead by a South African hit team.",
+            "id": "maurice",
+            "name": "Maurice",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An older Frenchman who heads LaurentGroup. He arrives at Château Laurent by Sikorsky helicopter with medics and men in suits. He takes Gentry into custody and offers him a contract to kill Julius Abubaker, a former president said to hold embarrassing information about LaurentGroup.",
+            "id": "marc-laurent",
+            "name": "Marc Laurent",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Scottish guard at Château Laurent who guards the Fitzroy family on the second floor. He gives Sir Donald a phone snuck from a guard's kit bag and offers to surrender if the Gray Man arrives.",
+            "id": "ewan-mcspadden",
+            "name": "Ewan McSpadden",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The representative of President Abubaker, traveling with Sir Donald Fitzroy and Lloyd to Normandy.",
+            "id": "mr-felix",
+            "name": "Mr. Felix",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "French security engineers summoned by Riegel to install electronic surveillance at Château Laurent. Armed with Berettas, they build an electronic cordon around the château.",
+            "id": "serge-and-alain",
+            "name": "Serge and Alain",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B003UNYZ7I",
+            "type": "community"
+          }
+        ],
+        "work": "the-gray-man"
+      }
+    },
     "the-great-alone": {
       "characters": {
         "characters": [
