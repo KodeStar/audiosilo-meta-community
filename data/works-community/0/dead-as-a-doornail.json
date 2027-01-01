@@ -604,7 +604,7 @@
       "characters": {
         "characters": [
           {
-            "description": "Quds Force operative in Beirut who meets with Whitlock and helps broker the Kalb assassination contract for Iranian intelligence.",
+            "description": "Quds Force operative in Beirut who meets with Whitlock.",
             "id": "ali-hussein",
             "name": "Ali Hussein",
             "reveal": {
@@ -773,7 +773,7 @@
             "role": "supporting"
           },
           {
-            "description": "Mossad Metsada senior officer and Ettinger's counterpart, overseeing the Faro operation and later directing aspects of the Stockholm hunt for Court Gentry.",
+            "description": "Mossad Metsada senior officer and Ettinger's counterpart, overseeing the Faro operation.",
             "id": "yanis-alvey",
             "name": "Yanis Alvey",
             "reveal": {
