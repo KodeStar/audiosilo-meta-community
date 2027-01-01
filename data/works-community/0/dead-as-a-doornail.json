@@ -600,6 +600,198 @@
         "work": "dead-ever-after"
       }
     },
+    "dead-eye": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Quds Force operative in Beirut who meets with Whitlock.",
+            "id": "ali-hussein",
+            "name": "Ali Hussein",
+            "reveal": {
+              "chapter": 22
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Iranian-born French filmmaker living in Nice with a seaside mansion, accused of blasphemy and insulting the Iranian government. He is the subject of a twenty-five-million-dollar assassination contract brokered through Iranian intelligence.",
+            "id": "amir-zarini",
+            "name": "Amir Zarini",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Mossad targeting officer on Ruth Ettinger's team who participates in the Central Park surveillance.",
+            "id": "aron-hamlin",
+            "name": "Aron Hamlin",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Court",
+              "the Gray Man"
+            ],
+            "description": "American assassin and former CIA operative on the run from his former employers for five years under a shoot-on-sight order. He infiltrates Russian mobster Gregor Sidorenko's palace by microlight to kill him, then becomes the target of a private contractor-led manhunt across Europe.",
+            "id": "courtland-gentry",
+            "name": "Courtland Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "CIA Director of National Clandestine Service who authorizes and funds the Court Gentry termination contract through Townsend Government Services, viewing the contractor as a deniable private army.",
+            "id": "denny-carmichael",
+            "name": "Denny Carmichael",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Israeli prime minister suspected of being the target of an assassination contract brokered through Iranian intelligence.",
+            "id": "ehud-kalb",
+            "name": "Ehud Kalb",
+            "reveal": {
+              "chapter": 32
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Sid"
+            ],
+            "description": "Russian mob boss and head of a St. Petersburg criminal organization who employs skinhead security at his Rochino palace compound. He is Court Gentry's first target in the book and is killed during the microlight assault.",
+            "id": "gregor-sidorenko",
+            "name": "Gregor Sidorenko",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Metronome"
+            ],
+            "description": "Babbitt's number two at Townsend, a former Langley case officer who manages signal-room operations. He supports the hunt for Court Gentry from Townsend's Washington facility.",
+            "id": "jeff-parks",
+            "name": "Jeff Parks",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Trestle Seven"
+            ],
+            "description": "Member of the eight-man Trestle strike team sent to kill Court Gentry in Tallinn, present during the assault on Court's hotel room.",
+            "id": "joel-lawrence",
+            "name": "Joel Lawrence",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Jumper Actual"
+            ],
+            "description": "Leader of the Townsend Jumper kill team, a burly bearded American who directs the raid on Court Gentry's Stockholm tenement.",
+            "id": "john-beaumont",
+            "name": "John Beaumont",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Mossad targeting officer on Ruth Ettinger's Central Park surveillance team.",
+            "id": "laureen-tattersal",
+            "name": "Laureen Tattersal",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Graveside"
+            ],
+            "description": "Townsend Government Services executive who leads the hunt for Court Gentry, coordinating strike teams and surveillance from Washington while answering to CIA direction. He operates from a signal room bunker and directs private military assets against his target.",
+            "id": "leland-babbitt",
+            "name": "Leland Babbitt",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Mossad targeting officer on Ruth Ettinger's Central Park surveillance team.",
+            "id": "mike-dillman",
+            "name": "Mike Dillman",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Trestle Actual"
+            ],
+            "description": "Leader of the eight-man Trestle strike team sent to kill Court Gentry in Tallinn, present during the assault on Court's hotel room.",
+            "id": "nick-trestle",
+            "name": "Nick",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "antagonist"
+          },
+          {
+            "aliases": [
+              "Dead Eye"
+            ],
+            "description": "Townsend singleton asset and former CIA officer ordered to abandon his Bucharest operation to join the hunt for Court Gentry. He operates independently and may not follow Townsend's game plan.",
+            "id": "russell-whitlock",
+            "name": "Russell Whitlock",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Mossad Collections Department targeting officer who runs kill/capture operations, first seen conducting a mission in Faro against Palestinian bomb brothers targeting the Israeli prime minister. She is restless without an active target.",
+            "id": "ruth-ettinger",
+            "name": "Ruth Ettinger",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Mossad Metsada senior officer and Ettinger's counterpart, overseeing the Faro operation.",
+            "id": "yanis-alvey",
+            "name": "Yanis Alvey",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B00FW2B3H0",
+            "type": "community"
+          }
+        ],
+        "work": "dead-eye"
+      }
+    },
     "dead-in-the-family": {
       "characters": {
         "characters": [
