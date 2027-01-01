@@ -2025,6 +2025,48 @@
           }
         ],
         "work": "the-gray-man"
+      },
+      "recaps": {
+        "ending": "Gentry is critically wounded on the gravel outside Château Laurent and taken into custody by Marc Laurent, who arrives by helicopter. Riegel and Lloyd are dead: Lloyd shot Riegel in the chest, then Riegel killed Lloyd from a shattered third-floor window before dying of his own wound. Sir Donald Fitzroy, Claire, Kate, and an unconscious Elise escape in a BMW; Phillip Fitzroy is already dead. Gentry burns the stolen CIA SAD files before being captured. Laurent offers Gentry a contract to kill Julius Abubaker in Madrid, and Gentry accepts, departing under Laurent's supervision while insisting he controls the time and location of the kill. Four days before Christmas, Gentry briefly reunites with Claire Fitzroy on a Hyde Park bench in London, shows her he is alive, and declines to confirm whether he killed her father's killers. Open threads: whether Abubaker dies, whether Gentry's relationship with Laurent holds, and the unresolved fates of Bayliss, Szabo, Kilzer, Justine, the Tech, Serge and Alain, and the remaining Saudi operators.",
+        "in_short": "Courtland Gentry, a former CIA operative turned private assassin, is hunted across Europe by kill teams hired by Nigerian president Julius Abubaker after Gentry assassinated Abubaker's brother in Syria. Gentry's handler Sir Donald Fitzroy's family is held at a château in Normandy as leverage. Gentry fights his way across the continent, survives betrayal by Fitzroy and a double-cross by a Budapest forger, and assaults Château Laurent to rescue the family. In the climax, Riegel and Lloyd kill each other, the Fitzroy family escapes, and Gentry is critically wounded and taken into custody by Marc Laurent, who offers him a contract to kill Julius Abubaker in Madrid. Gentry accepts and departs for Madrid, briefly reuniting with Claire Fitzroy in London to show her he is alive.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "book",
+            "text": "A Chinook helicopter is shot down over al Ba'aj, Iraq, and an American operative known only as Gentry opens fire on the armed men around the wreckage, killing several including a local chieftain. He goes to ground, rescues a wounded soldier named Bayliss, and drives off with him and the body of another soldier named Cleveland. Cleveland dies en route, and Gentry sends Bayliss alone to an FOB near Tal Afar before walking away. In London, Sir Donald Fitzroy, founder of Cheltenham Security Services and Gentry's handler, meets Lloyd, a LaurentGroup lawyer. Lloyd reveals that Gentry assassinated Nigerian minister Isaac Abubaker in Syria, and that Isaac's brother, Nigerian president Julius Abubaker, wants Gentry dead. Fitzroy sends his son's family to Normandy, but armed men seize them at a cottage near Bayeux. A dozen kill teams from third-world intelligence agencies are deployed across Europe with a twenty-million-dollar bounty on Gentry. Gentry escapes Iraq, reaches Prague, kills three assassins in the metro, and learns that Fitzroy's family is held at a château north of Bayeux under a forty-eight-hour deadline. He sets out alone to rescue them.",
+            "through": {
+              "chapter": 10
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Gentry travels toward Budapest to obtain forged papers from a Hungarian forger named Laszlo Szabo. Szabo double-crosses him, trapping him in a cistern beneath his shop and calling the CIA. Gentry escapes with an improvised explosion but is left unarmed and injured in Budapest. He flees on foot toward Graubünden, Switzerland, where he retrieves a weapons cache at a shack above the village of Guarda. A five-man Libyan kill team attacks the cabin; Gentry escapes through a tunnel, rigs a snowmobile as a decoy, and loses all his gear except a pistol, wallet, and knife. He bikes toward Zurich and calls Fitzroy, who admits revealing the Guarda location. Gentry considers Fitzroy an enemy. He boards a train to Geneva but is taken into police custody at an unscheduled stop near Marnand. Eight masked Venezuelan attackers in green panel trucks assault the station, killing several Swiss police officers. Gentry frees himself, takes an officer's Beretta, and kills four of the attackers in a firefight on the platform.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Gentry reaches Geneva and locates Maurice, an elderly former CIA instructor who trained him at Harvey Point. Maurice treats Gentry's wounds, gives him a satellite phone, and reveals he knows Lloyd from Langley. A six-man South African hit team attacks Maurice's house, tortures him, and shoots him dead with a shotgun; the house explodes and burns, killing all six attackers. Gentry survives hidden in the attic. He finds Maurice's garage and takes a black Mercedes S-class with a full weapons cache in the trunk. Armed and mobile, he drives toward Normandy. At Château Laurent, Phillip Fitzroy is shot dead on the lawn and Claire is captured by a Belarusian guard. Riegel arrives from Paris and takes on-site control at the chateau. Lloyd shoots a guard named Leary in the head. Gentry is injured in a crash near a farmhouse and is treated by a veterinary assistant named Justine, who drives with him toward Bayeux.",
+            "through": {
+              "chapter": 30
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Gentry scales the wall at Château Laurent and kills four Kazakh gunmen in hand-to-hand combat before advancing on the house through the apple orchard. He assaults the château, suppresses a Belarusian sniper in the tower, and uses a Cameroonian butler named Felix as a human shield at the double doors; Felix is killed and the grenade explodes. Inside, Gentry disarms Riegel and Lloyd, but Lloyd shoots Riegel in the chest and flees. Gentry burns the stolen CIA SAD files in the fireplace and knocks out the Tech. Sir Donald, Claire, Kate, and an unconscious Elise escape in a BMW, while Sir Donald kills a Belarusian guard. Gentry is shot on the gravel and collapses. Lloyd pursues him, shoots him in the back, and prepares to kill him, but Riegel, wounded in a shattered third-floor window, shoots Lloyd multiple times, killing him, then dies of his own chest wound. A LaurentGroup Sikorsky lands with Marc Laurent, medics, and men in suits. Laurent takes Gentry into custody and offers him a contract to kill Julius Abubaker in Madrid. Gentry accepts and departs under Laurent's supervision, insisting he controls the time and location of the kill. Four days before Christmas, Gentry meets Claire Fitzroy on a Hyde Park bench in London, shows her he is alive, and declines to confirm whether he killed her father's killers. He then leaves for Madrid with Laurent's men.",
+            "through": {
+              "chapter": 37
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B003UNYZ7I",
+            "type": "community"
+          }
+        ],
+        "work": "the-gray-man"
       }
     },
     "the-great-alone": {
