@@ -3294,6 +3294,64 @@
         "work": "accidental-astronaut"
       }
     },
+    "accidental-astronaut-2": {
+      "recaps": {
+        "ending": "Draven has escaped through the wormhole to Corvus and is received there by Empress Thessaline V, ruler descended from Corvin's line. Jack followed Draven through the wormhole and is stranded on an alien world, where he sees a city across a lake and is stalked by raptor-like Saurians. Lisa, Mannheim, Selvik, Haelgen, Rangel, and Valen remain on Dravos after the bomb destroys the World Reaver control room; their post-climax fates are unresolved. Jack and Lisa are engaged but separated by the wormhole event. Draven's survival and Lucian's exiled army remain open threads for the sequel.",
+        "in_short": "Jack Schaefer, Lisa Cantrell, and Eric Mannheim arrive at King Ravenna's court on the alien world Dravos seeking military aid for Mageira against Draven. Draven is alive and conspiring with Baron Tiberian to assassinate the king and capture the Earth group. Jack kills Tiberian's war master, Rangel kills Tiberian in a duel, and Seraphine is gravely wounded before the army marches on Mageira. Jack pursues Draven to Murdu but is trapped in a crash, returns to Dravos, and follows Draven through a wormhole to an alien world where he is stranded and stalked by Saurians, while Draven is received by Empress Thessaline V on Corvus. Lisa, Mannheim, Haelgen, Valen, Rangel, and Seraphine remain on Dravos after the World Reaver control room is destroyed.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Jack Schaefer, Lisa Cantrell, and Eric Mannheim are Earth guests at King Ravenna's court on the alien world Dravos, seeking military aid for Mageira against Draven. Draven recently beat Jack and vanished after a wormhole event, but is believed still alive. Countess Janna draws Mannheim's interest, while Prince Rangel escorts the Earth guests and declares his love for Seraphine.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: King Ravenna's court is divided by hostile nobles led by Baron Tiberian, who demands Seraphine's execution. Jack proves himself in unarmed combat against the prince. Mannheim gets lost during the Great Hunt and overhears Draven ordering Tiberian's war master to kill Rangel and Ravenna, capture the Earth people alive, and capture Draven's daughter. Mannheim is knocked unconscious before he can warn anyone.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Lisa rescues Mannheim from Tiberian's tent, and they warn King Ravenna of the assassination plot. Rangel kills Baron Tiberian in a sword duel. Seraphine is gravely wounded by an energy spear, and Ravenna affirms her betrothal to Rangel while carrying her back to camp. Jack and Lisa deepen their commitment during the battle. Ravenna orders the army to march on Mageira against Draven's forces.",
+            "through": {
+              "chapter": 16
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Haelgen unites the lion men and Gormangani in Mageira while Jack and Lisa fight androids in urban combat. Jack interrogates captive Avex pilot Mateer, who reveals Draven is going to Murdu to retrieve his son Lucian's army. Jack and Lisa become engaged. The group flies to Murdu in a spaceship but is ambushed by five enemy ships and crashes in a canyon; all survive but are stranded with no way off-planet.",
+            "through": {
+              "chapter": 21
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far: Jack's group returns to Dravos and crashes in the city as the android army arrives. Draven reactivates the World Reaver to open a wormhole to his father Corvin's world, planting a demolition charge on the control panel. Jack's team descends into the palace; Draven steps through the wormhole and Jack follows. The bomb explodes and destroys the control room; Lisa survives and believes Jack went through the wormhole after Draven. The androids break off their assault on the palace.",
+            "through": {
+              "chapter": 29
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Ending: Draven arrives on Corvus through the wormhole and is received by Empress Thessaline V, ruler descended from Corvin's line. Jack falls through the wormhole into a river on an alien world, swims to shore, sees a city across a lake, and is stalked by raptor-like Saurians. Lisa, Mannheim, Selvik, Haelgen, Rangel, and Seraphine remain on Dravos after the World Reaver control room is destroyed; their fates are unresolved. Jack and Lisa remain engaged but separated by the wormhole event.",
+            "through": {
+              "chapter": 31
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B0GNTKPGZR",
+            "type": "community"
+          }
+        ],
+        "work": "accidental-astronaut-2"
+      }
+    },
     "act-of-treason": {
       "recaps": {
         "ending": "Rapp identifies Mark Ross as the man behind the bombing of Josh Alexander's motorcade. Ross arranged the attack to secure an election victory and eliminate Alexander's wife. Rapp kills Cy Green after obtaining access through banker Joseph Speyer. Kennedy separately ensures that Ross cannot expose the CIA's actions by poisoning him during a meeting in the Oval Office. Ross dies, while his assistant Stu Garrett remains an outstanding target. Kennedy promises Rapp that he will eventually be allowed to deal with Garrett.",
