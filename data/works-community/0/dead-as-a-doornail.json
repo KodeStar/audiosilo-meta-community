@@ -798,7 +798,7 @@
         "recaps": [
           {
             "scope": "series",
-            "text": "Previously: Court Gentry is an American assassin and former CIA operative on the run from his former employers for five years under a shoot-on-sight order. He survived earlier missions against Russian mobster Gregor Sidorenko and other enemies while hunted by CIA Director Denny Carmichael. He is a skilled marksman and field operator known as the Gray Man, Sierra Six, and Violator, with a history of working through the CIA's AADP program before his team turned against him.",
+            "text": "Previously: Court Gentry is an American assassin and former CIA operative on the run from his former employers for five years under a shoot-on-sight order. He survived earlier missions against enemies while hunted by CIA Director Denny Carmichael. He is a skilled marksman and field operator known as the Gray Man, Sierra Six, and Violator, with a history of working through the CIA's AADP program before his team turned against him.",
             "through": {
               "chapter": 0
             }
@@ -812,7 +812,7 @@
           },
           {
             "scope": "book",
-            "text": "Whitlock saves Court Gentry from the Trestle assault on his Tallinn hotel room, killing the first operator, then treats his own gunshot wound with Court's help. The two men share whiskey at a closed pub before parting as uneasy allies, with Whitlock offering a secure contact method. Court escapes Tallinn by ferry to Stockholm, traveling without identification after a ferry trader buys him a ticket. Whitlock pursues separately, heading to Vilnius to catch a plane.",
+            "text": "Whitlock saves Court Gentry from the Trestle assault on his Tallinn hotel room, killing the first operator. The two men share whiskey before parting as uneasy allies, with Whitlock offering a secure contact method. Court escapes Tallinn by ferry to Stockholm. Whitlock pursues separately, heading to Vilnius to catch a plane.",
             "through": {
               "chapter": 20
             }
@@ -833,14 +833,14 @@
           },
           {
             "scope": "book",
-            "text": "Court and Ruth Ettinger form an alliance in Helsingborg and learn Kalb is traveling to Brussels for an annual pilgrimage to a grave at Dieweg Cemetery. Whitlock flies to Brussels under a false identity, is briefly detained when Babbitt flags his passport, then is released by Carmichael so Townsend can use him to reach Gentry. Gentry and Ruth escape Travemünde by yacht and stolen motorcycle toward Hamburg. Court flies a Piper Cherokee out of Sierksdorf Airport under gunfire with Ruth. In Hamburg's St. George district, Court kills two Townsend operatives with a knife and shoots Mossad officer Yanis Alvey twice in a stairwell, bandaging his wound and leaving him alive.",
+            "text": "Court and Ruth Ettinger form an alliance in Helsingborg and learn Kalb is traveling to Brussels for an annual pilgrimage to a grave at Dieweg Cemetery. Whitlock flies to Brussels under a false identity, is briefly detained when Babbitt flags his passport, then is released by Carmichael so Townsend can use him to reach Gentry. Gentry and Ruth escape Travemünde by yacht and stolen motorcycle toward Hamburg. In Hamburg's St. George district, Court kills two Townsend operatives and shoots Mossad officer Yanis Alvey, bandaging his wound and leaving him alive.",
             "through": {
               "chapter": 50
             }
           },
           {
             "scope": "book",
-            "text": "Townsend ambushes Court at a Brussels safe house convoy; Court kills multiple operatives, breaks his left arm, and escapes in a van despite his injury. Babbitt flees and hides, unable to call for help, as Townsend's Brussels capability is destroyed. Court climbs the hill toward Dieweg Cemetery with one good arm and no weapon. Whitlock garrotes Court near an oak tree by the greenhouse; Court breaks his splint with his teeth, digs a stick into Whitlock's infected hip wound, and forces him to release the garrote. Both fall through ice into a frozen pond. Court surfaces, grabs Whitlock's Glock, and shoots him dead. The Kalb assassination is foiled. Court crawls to a nearby house where an old man and a young boy shelter him. He is severely hypothermic with a broken arm, no weapon, money, or contacts.",
+            "text": "Townsend ambushes Court at a Brussels safe house convoy; Court kills multiple operatives, breaks his left arm, and escapes. Babbitt flees and hides, unable to call for help, as Townsend's Brussels capability is destroyed. Court climbs the hill toward Dieweg Cemetery with one good arm and no weapon. Court grabs Whitlock's Glock and shoots him dead. The Kalb assassination is foiled. Court crawls to a nearby house where an old man and a young boy shelter him. He is severely hypothermic with a broken arm, no weapon, money, or contacts.",
             "through": {
               "chapter": 57
             }
