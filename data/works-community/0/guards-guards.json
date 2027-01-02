@@ -915,6 +915,76 @@
           }
         ],
         "work": "gunmetal-gray"
+      },
+      "recaps": {
+        "ending": "Court Gentry is alive but in CIA custody at Kuala Lumpur after declining handler Suzanne Brewer's offer of cash, documents, and a Frankfurt drop-off. Fan Jiang has been handed to Taiwanese intelligence and departs for Taiwan. Zoya Zakharova, wounded in the right shoulder during the Medusa rescue, is in CIA custody at the Singapore embassy infirmary and will be vetted as a singleton CIA agent under contract. Sir Donald Fitzroy survives extraction from a Phang Nga hotel and helps arrange Fan's handover. Colonel Dai is in CIA custody with his death faked to protect his family from Chinese retaliation. Zack Hightower confronts Court with a rifle as part of the SAD team that takes him into custody at Kuala Lumpur. Brewer reveals Zoya's father was a GRU head killed in Dagestan. Court's future is unresolved.",
+        "in_short": "Court Gentry, an American assassin on the run from the CIA, is sent to Hong Kong to find a defector named Fan Jiang for a Chinese colonel who holds his former handler Sir Donald Fitzroy captive. The search leads from Hong Kong to Vietnam and Cambodia, then to Bangkok, where Court teams up with a Russian SVR operative named Zoya Zakharova to break Fan out of the Chamroon Syndicate and its Medusa yacht. Along the way a domestic Washington investigation implicates CIA Director Denny Carmichael in a cover-up. Court rescues Fan and delivers him to Taiwanese intelligence in Kuala Lumpur.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Court Gentry is an American assassin on the run from the CIA under a shoot-on-sight order that has lasted five years. Denny Carmichael, the CIA Director of the National Clandestine Service, leads the hunt for him and calls him the Violator and the Gray Man. Sir Donald Fitzroy is Court's former handler, an ex-MI5 and MI6 officer who saved Court's life off the coast of Sudan. Matthew Hanley directs the CIA's Special Activities Division and is a longtime acquaintance of Court. Court now returns to active duty under a false identity.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court Gentry arrives in Hong Kong under the alias Roger Hartley on a CIA operation run by handler Suzanne Brewer. Chinese MSS officers spot him at the airport and follow him into the city. Meanwhile in Washington, Washington Post correspondent Catherine King recognizes a man named Jordan Mayes in crime-scene photos from a stash house double homicide and begins investigating, while crime reporter Andy Shoal covers the same killings.",
+            "through": {
+              "chapter": 8
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court allows himself to be kidnapped to reach Fitzroy and Dai, then is hired to locate Fan Jiang. Fan has fled Shenzhen and is hiding aboard the cargo ship Tai Chin VI, bound for Ho Chi Minh City, after arranging passage with the Wo Shing Wo Triads and the Wild Tigers gang. Court travels to Po Toi Island to investigate Fitzroy's missing British operatives and finds himself surrounded by hostile Chinese men inside a bar.",
+            "through": {
+              "chapter": 14
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court escapes the bar fight and the ship raid, learning from a wounded prisoner that Fan Jiang is in Saigon under Wild Tiger protection. He travels to Ho Chi Minh City and surveils the Wild Tigers headquarters. Zoya Zakharova operates independently in the city, captures a police lieutenant named Bui Ton Tan, and confirms Fan is with the gang. Court identifies a black BMW leaving the compound and pursues it through Saigon traffic, abandoning his Suzuki for a stolen dirt bike and heading west.",
+            "through": {
+              "chapter": 22
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court pursues a black BMW through the Mekong Delta toward Cambodia, then trails Fan Jiang's motorcade through rain-slicked Vietnamese countryside to a villa where Fan is being held. Zoya Zakharova leads an SVR Zaslon assault on the Wild Tigers compound as armed troops arrive at the property. Court takes position beside a diesel generator at the villa, watching armed men and sentries patrol the grounds.",
+            "through": {
+              "chapter": 28
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court and Fan escape into Cambodia on foot but are captured by armed Thai river pirates who take them aboard a powerboat. Court seizes a knife from a guard, leaps into the river, and cuts his bonds underwater before swimming to the far bank. He contacts Suzanne Brewer from a highway clearing and arranges extraction. Court then travels to Bangkok, where Fan Jiang is held by the Chamroon Syndicate and forced into cybercrime.",
+            "through": {
+              "chapter": 39
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court and Zoya Zakharova travel to Phuket under the married-couple aliases Chad and Whitney Waverly and check into the Trisara resort.",
+            "through": {
+              "chapter": 46
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Court and Zoya remain at the Trisara resort under the Chad and Whitney Waverly cover, conducting surveillance of the Chamroon estate. Zoya reveals she contacted the Chamroon Syndicate in Cambodia to take Fan Jiang after Court escaped across the border. Court explains Fan sent a message to Taiwanese intelligence. The two grow intimate. Major Xi and seven Chinese operatives ambush them in their suite and take them to Colonel Dai Longhai, who is in Phuket. At Dai's ranch-style home, Court reunites with Sir Donald Fitzroy, who is a captive there. Dai states Fan Jiang is inside the Chamroon property nearby. Chinese forces raid the Chamroon estate and are destroyed by Barisan Revolusi Nasional insurgents hired by the Chamroon Syndicate. Court and Zoya escape by boat toward the Medusa, a luxury yacht anchored offshore. They board the Medusa, capture an Italian engineer in the engine room, and learn Fan Jiang is held in an upper-deck stateroom. They subdue two Italian security men in the wine bar, knock out a Thai guard in the hall, and Court unlocks Fan Jiang from the last stateroom at the end of the hall. Kulap Chamroon enters the wine bar with 'Ndrangheta associates and discovers his security neutralized. Gunfire erupts in the hallway, and Court concludes they cannot exit through the hall and must use the window, which will take ten minutes to open. The chapter ends mid-action with the rescue incomplete.",
+            "through": {
+              "chapter": 56
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B01N6DLACM",
+            "type": "community"
+          }
+        ],
+        "work": "gunmetal-gray"
       }
     },
     "h-p-lovecrafts-the-shadow-over-innsmouth": {
