@@ -4449,6 +4449,85 @@
         "work": "trapped-kevin-hearne"
       }
     },
+    "trapping-zero": {
+      "recaps": {
+        "ending": "Reed Lawson is alive with his right hand shattered after fighting Awad bin Saddam on a speedboat in the East River; Awad is killed by Coast Guard gunfire and the Brotherhood is finished. Three days later, at a White House ceremony, President Pearson says straight and Reed's full memory returns. Reed accepts the Distinguished Intelligence Cross and declares he is Agent Zero and knows everything. He remembers Maria's real name is Clara and their past tryst, recalls spying on everyone around him, and knows of a Strait of Hormuz conspiracy but lacks evidence. The public credits the CIA, FBI, NYPD, and MTA while CIA involvement remains hidden.",
+        "in_short": "Reed Lawson is a Georgetown history professor and widower raising his daughters Maya and Sarah while secretly carrying the past of a former CIA operative known as Kent Steele, call sign Agent Zero. His memories were suppressed by a CIA device, and he seeks their restoration through a Swiss neurosurgeon. The Brotherhood, a Hamas offshoot, plots a jihad attack on New York City, eventually deploying three submarine drones against the Queens Midtown Tunnel. Reed learns that CIA technology supplied the drones and suspects a manufactured war plot reaching into the agency's highest levels. He assembles an off-books team and sees the Brotherhood's leader killed. At a White House ceremony three days later, a trigger word restores his full memory; he accepts an intelligence award and declares himself Agent Zero, while a conspiracy involving nineteen congressmen and three governors remains unresolved.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Reed Lawson is a former CIA operative known as Kent Steele, call sign Agent Zero, whose memories were suppressed by a CIA device. He rescued his daughters Maya and Sarah from Slovakian traffickers and shares a history with CIA field agent Maria Johansson from their time in Eastern Europe. Now he lives as a Georgetown history professor and widower, seeking to recover his suppressed past.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Maya, sixteen, is determined to pursue a CIA career through West Point despite Reed's objections. Reed keeps his true motive for the family trip secret from his daughters.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "The CIA reinstates Zero into active field duty for the embassy bombing case in Baghdad, led by Agent Strickland with rangers. Deputy Director Riker knows of a treasonous plot involving nineteen congressmen, three governors, and politicians tied to the EPA, NSA, and CIA, and views Zero's memory suppression as a vulnerability. Director Mullen orders Zero's reinstatement while keeping Deputy Director Cartwright uninformed about a plan to surveil Zero through a private organization.",
+            "through": {
+              "chapter": 12
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A man calling himself Agent Nolan, a Division operative, attacks Maya and Sarah at their hotel in Engelberg. Watson, assigned to protect the girls, rescues them from Nolan. The girls subdue Nolan with a fireplace log and a stun gun, and Watson takes them to safety.",
+            "through": {
+              "chapter": 18
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At Haifa port, Reed and Maria raid Brotherhood boats and neutralize a submersible drone with a sixty-second countdown. The captive journalist Edan Mizrahi is revealed as a Brotherhood member. The helicopter is destroyed and Strickland goes missing after the crash. Reed commits to pursuing the threat in New York.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed learns from CIA engineer Bixby that the drone guidance system used by the Brotherhood is CIA-designed technology, and concludes the agency supplied the drone to the Brotherhood. He predicts an attack on New York and shares the drone-override password with Maya. Maria reveals that the Libyan arms dealer has died. Reed suspects the government is using the Brotherhood to stage an attack on American soil.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed drives to New York with Maria, Watson, Strickland, and Bixby's equipment to stop the Brotherhood attack personally. The girls are taken to Mitch's safe house. In a parking garage near the Flatiron building, Fitzpatrick leads armed mercenaries in black tactical gear who ambush the team at gunpoint. Strickland reveals that Riker implanted him with a tracking device after his helicopter crash wound was cleaned. Reed suspects Cartwright may have been misled or is complicit in the conspiracy.",
+            "through": {
+              "chapter": 36
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Maria disables two of three submarine drones targeting the Queens Midtown Tunnel using a parasite drone and the porting sequence. Reed regains consciousness in the flooding tunnel, rescues a lost girl whose mother is dead, and revives her with CPR. He activates a damaged RF jammer before the third drone detonates and widens a crack in the tunnel wall. Reed escapes on a motorcycle as the tunnel floods. Awad bin Saddam waits on a freighter on the East River controlling the third drone.",
+            "through": {
+              "chapter": 42
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed fights Awad one-handed on the speedboat after his right hand is smashed by an anchor; Coast Guard gunfire kills Awad and the Brotherhood is finished. The Queens Midtown Tunnel is destroyed and flooded with substantial casualties, though the evacuation saves lives including the lost girl Reed revives.",
+            "through": {
+              "chapter": 47
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07SPFK9LT",
+            "type": "community"
+          }
+        ],
+        "work": "trapping-zero"
+      }
+    },
     "treasons-harbour": {
       "characters": {
         "characters": [
