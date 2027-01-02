@@ -4644,15 +4644,6 @@
             "role": "minor"
           },
           {
-            "description": "Reed's deceased former best friend. He stole the memory suppressor technology from the CIA and left Reed a letter and a bug-out bag, setting Reed on the path to recover his suppressed memories.",
-            "id": "alan-rydiger",
-            "name": "Alan Reidegger",
-            "reveal": {
-              "chapter": 2
-            },
-            "role": "minor"
-          },
-          {
             "description": "Reed's deceased wife, Kate Lawson. Reed has not told his daughters the truth about her death, which remains a withheld thread in the family's recovery.",
             "id": "kate-lawson",
             "name": "Kate Lawson",
