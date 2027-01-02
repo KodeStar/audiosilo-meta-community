@@ -1168,7 +1168,7 @@
               "Kent Steele",
               "Agent Zero"
             ],
-            "description": "A Columbia University history professor and widower raising his daughters Maya and Sarah. Secretly a former CIA operative known as Kent Steele and Agent Zero, he sets out alone to rescue his kidnapped daughters after being barred from the official investigation.",
+            "description": "A Columbia University history professor and widower raising his daughters Maya and Sarah. Secretly a former CIA operative known as Kent Steele and Agent Zero, he sets out alone to rescue his kidnapped daughters.",
             "id": "reed-lawson",
             "name": "Reed Lawson",
             "reveal": {
@@ -1213,7 +1213,7 @@
             "role": "antagonist"
           },
           {
-            "description": "A retired CIA agent and former Marine who lives next door to the Lawson family. Assigned by the CIA to watch the home, he is killed by Race during the abduction of Maya and Sarah.",
+            "description": "A retired CIA agent and former Marine who lives next door to the Lawson family.",
             "id": "mr-thompson",
             "name": "Mr. Thompson",
             "reveal": {
