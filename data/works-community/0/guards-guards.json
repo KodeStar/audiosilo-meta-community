@@ -723,6 +723,200 @@
         "work": "gullivers-travels-jonathan-swift"
       }
     },
+    "gunmetal-gray": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Roger Hartley"
+            ],
+            "description": "An American assassin on the run from the CIA under a false identity. He returns to Hong Kong under the alias Roger Hartley on a CIA operation.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "CIA Director of the National Clandestine Service who leads the hunt for Court Gentry, calling him the Violator and the Gray Man, under a five-year shoot-on-sight order.",
+            "id": "denny-carmichael",
+            "name": "Denny Carmichael",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A CIA Programs and Plans officer who serves as Court Gentry's handler on the Hong Kong operation. She is one of only three people who know about the assignment and directs Gentry from Langley.",
+            "id": "suzanne-brewer",
+            "name": "Suzanne Brewer",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA official and longtime acquaintance of Court Gentry. He is one of only three people who know about the Hong Kong operation alongside Gentry and Brewer.",
+            "id": "matthew-hanley",
+            "name": "Matthew Hanley",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Chinese Ministry of State Security intelligence officer who conducts surveillance on Court Gentry at Hong Kong International Airport and the Peninsula hotel, working with his partner Tao Man Koh under Colonel Dai's command.",
+            "id": "wang-ping-li",
+            "name": "Wang Ping Li",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Chinese Ministry of State Security intelligence officer and Wang Ping Li's partner. He watches Court Gentry at the Felix restaurant and favors using lethal force during the operation in Hong Kong.",
+            "id": "tao-man-koh",
+            "name": "Tao Man Koh",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A PLA officer under Colonel Dai's command. He is assigned to transport Court Gentry.",
+            "id": "major-xi",
+            "name": "Major Xi",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Townsend/CIA operative and former Golf Sierra team leader who served under Court Gentry.",
+            "id": "zack-hightower",
+            "name": "Zack Hightower",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A British ex-spymaster and Court Gentry's former handler who saved his life off the coast of Sudan, held in Hong Kong under mainland security protection.",
+            "id": "donald-fitzroy",
+            "name": "Sir Donald Fitzroy",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A PLA colonel commanding the Hong Kong operation against Fan Jiang. He holds Sir Donald Fitzroy captive at the Peak, knows Court Gentry's true identity as the Gray Man, and hires Gentry to find Fan Jiang.",
+            "id": "colonel-dai",
+            "name": "Colonel Dai",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The real target of Colonel Dai's Ministry of Defense operation in Hong Kong. He is a Chinese computer expert being pursued by mainland authorities.",
+            "id": "fan-jiang",
+            "name": "Fan Jiang",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Washington Post national security correspondent who recognizes Jordan Mayes in crime-scene photos from the Washington Highlands stash house double homicide and begins investigating him.",
+            "id": "catherine-king",
+            "name": "Catherine King",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Washington Post crime reporter who covers the Washington Highlands stash house double homicide alongside the national security investigation.",
+            "id": "andy-shoal",
+            "name": "Andy Shoal",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Sirena"
+            ],
+            "description": "An SVR operative who leads the Zaslon task force overwatch on the Tai Chin VI raid.",
+            "id": "zoya-zakharova",
+            "name": "Zoya Zakharova",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A man in his forties affiliated with the Wild Tigers, a Vietnamese transnational criminal gang. He takes charge of Fan Jiang's protection in Ho Chi Minh City.",
+            "id": "tu-van-duc",
+            "name": "Tu Van Duc",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A police officer seen at the Gambler pool hall in Ho Chi Minh City.",
+            "id": "bui-ton-tan",
+            "name": "Bui Ton Tan",
+            "reveal": {
+              "chapter": 19
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Present at the Black Pearl nightclub in Bangkok with bodyguards and prostitutes, he is targeted by Court Gentry during a snatch-and-grab.",
+            "id": "nattapong-chamroon",
+            "name": "Nattapong Chamroon",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Co-owner of the Chamroon Syndicate and Nattapong Chamroon's older brother; he handles the syndicate's computers.",
+            "id": "kulap-chamroon",
+            "name": "Kulap Chamroon",
+            "reveal": {
+              "chapter": 38
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Fantom"
+            ],
+            "description": "An SVR operations officer who takes command of the Zaslon task force after Zoya Zakharova is recalled. He watches the Chamroon leadership at the Black Pearl nightclub in Bangkok.",
+            "id": "oleg-utkin",
+            "name": "Oleg Utkin",
+            "reveal": {
+              "chapter": 38
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B01N6DLACM",
+            "type": "community"
+          }
+        ],
+        "work": "gunmetal-gray"
+      }
+    },
     "h-p-lovecrafts-the-shadow-over-innsmouth": {
       "characters": {
         "characters": [
