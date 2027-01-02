@@ -4500,7 +4500,7 @@
             }
           },
           {
-            "description": "A CIA deputy director and Reed's former boss from the Kent Steele years. He signs off on Reed's leave and offers him a domestic desk position, presenting himself as a supportive figure within the agency.",
+            "description": "A CIA deputy director and Reed's former boss from the Kent Steele years. He signs off on Reed's leave and offers him a domestic desk position.",
             "id": "sean-cartwright",
             "name": "Sean Cartwright",
             "reveal": {
@@ -4559,15 +4559,6 @@
             "name": "Agent Watson",
             "reveal": {
               "chapter": 14
-            },
-            "role": "supporting"
-          },
-          {
-            "description": "A CIA field agent and Reed's partner. His real name is Oliver Brown.",
-            "id": "oliver-brown",
-            "name": "Oliver Brown",
-            "reveal": {
-              "chapter": 18
             },
             "role": "supporting"
           },
