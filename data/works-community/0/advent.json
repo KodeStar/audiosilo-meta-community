@@ -2910,7 +2910,7 @@
             }
           },
           {
-            "description": "CIA Director who reveals that Morris and Rydiger carried out Zero's elimination and orders Cartwright to pull Morris off his operation and shoot Zero on sight.",
+            "description": "CIA Director who reveals that Morris carried out Zero's elimination and orders Cartwright to pull Morris off his operation and shoot Zero on sight.",
             "id": "director-mullen",
             "name": "Director Mullen",
             "reveal": {
