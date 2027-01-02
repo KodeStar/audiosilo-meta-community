@@ -2337,6 +2337,69 @@
           }
         ],
         "work": "target-zero"
+      },
+      "recaps": {
+        "ending": "Reed Lawson is alive but home alone in Alexandria after discovering Mr. Thompson beaten and stabbed to death in his foyer. His daughters Maya and Sarah have been kidnapped by Race, who sent Reed a taunting photo and message: 'Come find me.' Reed's whereabouts for his daughters are unknown. His memory restoration through Dr. Geyer remains pending. Meanwhile, CIA Director Mullen and Assistant Director Ashley Riker have ordered a contingency against Reed. Maria Johansson is alive and has departed for Kiev to meet her Ukrainian handler, tasked with capturing Race. Agent Watson survives with a shoulder wound. Dr. Edwin Barnard survives the Jade Star operation. Sean Cartwright remains alive as Deputy Director. Adrian Cheval and Claudette Minot are dead, and nine of Khalil's followers are detained at a Lebanese facility. The smallpox plot is contained, but Race's vendetta, Reed's daughters' kidnapping, and the CIA conspiracy against Reed all remain open threads for the sequel.",
+        "in_short": "CIA operative Reed Lawson, living under the alias Kent Steele as a Columbia professor and widowed father of Maya and Sarah, is pulled back into active duty when a weaponized smallpox strain is released in Barcelona. Teaming with CIA agent Maria Johansson and CDC virologist Edwin Barnard, Reed tracks the plot to Imam Khalil. Reed stops the carrier aboard ship and the virus is contained, but the assassin Race has already killed Reed's neighbor Mr. Thompson and abducted both daughters. The book ends with Reed home alone, sent a photo of his kidnapped daughters with the message 'Come find me,' while a CIA contingency order against Reed moves in the background.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Reed Lawson is a CIA operative living under the alias Kent Steele, call sign Agent Zero. A widower and Columbia European-history professor, he raises his daughters Maya and Sarah in Alexandria, Virginia while concealing his agency past. He carries a memory-suppression implant installed by Dr. Geyer. Earlier operations against the Amun network brought him into contact with CIA agent Maria Johansson, call sign Marigold, and field agent Watson, both of whom helped protect his daughters. Deputy Director Sean Cartwright oversees Reed's monitoring. The Amun threat from earlier books continues to shadow Reed's domestic life.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Reed Lawson waits for his daughters to return home, still undecided about CIA reinstatement. His neighbor Mr. Thompson watches the house. At dinner, CIA agent Maria Johansson tells Reed that an assassin named Race has escaped from a Swiss hospital and is hunting Kent Steele. Meanwhile, a mutated smallpox strain stolen from Siberia is being prepared by Adrian Cheval in Marseille under a stolen identity. Reed teaches a class on biological warfare, recovers a flashback of his late wife Kate arguing about guns in the house, and decides to contact Dr. Geyer to restore his suppressed memories.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: A Syrian boy named Omar inhales a smallpox vial in Barcelona, triggering an outbreak. The Barcelona smallpox outbreak is confirmed as a human-mutated strain of variola major. CIA Deputy Director Cartwright and Assistant Director Ashley Riker pressure Reed to return to active duty. Reed receives a letter from his former Rome teammate Alan Rydiger naming Dr. Geyer in Zurich. Reed agrees to go to Langley and accepts the Barcelona operation, though not formal reinstatement. Agent Watson, a former rescuer of Reed's daughters, is assigned as his partner. Dr. Edwin Barnard joins the team.",
+            "through": {
+              "chapter": 11
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: The team lands in Barcelona, where Maria Johansson rejoins them after a Slovenia safe-house ambush while tracking Race. Interpol identifies a young man riding the Barcelona subway as patient zero. Audio reveals he murmured 'Imam Madi,' pointing to Islamic militants. The team flies to Athens to find a Syrian registered at the Athens Grand. The suspects flee in a silver sports car after assaulting the valet. The imam has declared that today is the day, creating an unknown deadline.",
+            "through": {
+              "chapter": 17
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: In Marseille, the team splits to find the virus. Adrian Cheval is found dead in his basement lab, and Claudette Minot is revealed as the courier carrying twenty-four vials of mutated smallpox. Khalil conned both Claudette and a Syrian boy into believing they were the Imam Madi. At Marseille-Saint-Charles station, Claudette is shot dead at the freight yard; the status of the virus in her steel biohazard box is unresolved. Agent Carver disappears in the freight-yard labyrinth.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: Imam Khalil is confirmed as the real mastermind behind the smallpox plot. Agent Carver is revealed as a turncoat acting on orders, wounding Reed before fleeing. Cartwright indirectly flags Ashley Riker as a possible CIA leak. Reed and Dr. Barnard pursue the virus to Marseille-Fosport, then board the cruise ship Jade Star bound for the United States. Reed searches the ship alone for the virus carrier amid a panicked evacuation.",
+            "through": {
+              "chapter": 33
+            }
+          },
+          {
+            "scope": "book",
+            "text": "So far this book: The mutated smallpox is released aboard the Jade Star. Reed confronts the virus carrier in a ship pantry and shoots him, stopping the release, then is quarantined. WHO decontamination teams arrive and the virus is contained. Interpol has detained nine followers at a Lebanese facility. Reed is cleared from quarantine and flies home, unaware that Race has killed Mr. Thompson and abducted both Maya and Sarah. Race leaves Reed a photo of his daughters in a vehicle with the text 'Come find me.' Reed returns home to find Thompson's body in the foyer and the panic room open. The book ends with Reed home alone, sirens approaching, and his daughters still missing. Meanwhile, Director Mullen and Assistant Director Riker have ordered a contingency against Reed, and Maria Johansson has departed for Kiev to hunt Race.",
+            "through": {
+              "chapter": 40
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07P9S7F6H",
+            "type": "community"
+          }
+        ],
+        "work": "target-zero"
       }
     },
     "tarots-ninth-harbinger": {
