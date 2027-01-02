@@ -2805,6 +2805,192 @@
         "work": "agamemnon-directors-playbook-edition-annotated"
       }
     },
+    "agent-zero": {
+      "characters": {
+        "characters": [
+          {
+            "description": "Columbia University European history professor and widower living in the Bronx with his daughters Maya and Sarah. His wife Kate died two years earlier. Three armed men abduct him from his home and sedate him.",
+            "id": "reed-lawson",
+            "name": "Reed Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Reed Lawson's sixteen-year-old daughter, who skipped eighth grade and is dangerously smart with her father's dark hair. She is making dinner with her sister when armed men arrive and abduct their father.",
+            "id": "maya-lawson",
+            "name": "Maya Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's fourteen-year-old daughter, who has her late mother's looks and a fiery temper. She is making dinner with her sister when three armed men abduct their father.",
+            "id": "sarah-lawson",
+            "name": "Sarah Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reed Lawson's late wife, who died of an embolism causing an ischemic stroke two years earlier. She spent her career restoring artworks at a Smithsonian museum.",
+            "id": "kate-lawson",
+            "name": "Kate Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Kate Lawson's sister, who lives nearby in Riverdale and helps Reed Lawson care for his daughters Maya and Sarah after Kate's death from an embolism two years earlier.",
+            "id": "aunt-linda",
+            "name": "Aunt Linda",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Serbian man who meets Reed Lawson at the Filin bar in Paris and works for a boss named Otetz. He searches Reed, takes his weapons, and drives him toward Belgium to meet his boss.",
+            "id": "yuri",
+            "name": "Yuri",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Russian baritone who runs a Belgian explosives facility and is Yuri's boss. He meets Reed Lawson after Yuri presents him as Kent Steele and Agent Zero, then is taken hostage.",
+            "id": "otetz",
+            "name": "Otetz",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Agent Zero",
+              "Reed Lawson"
+            ],
+            "description": "Kent Steele, also known as Agent Zero, is the same man as Reed Lawson, whose memory was suppressed behind his left ear. A covert operative with combat skills he does not remember, he is now free in Paris and piecing together his true identity.",
+            "id": "kent-steele",
+            "name": "Kent Steele",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A deceased CIA agent and former teammate of Kent Steele. He was tortured and killed in Zurich to extract Kent's New York location, leaving a bug-out bag with a passport bearing Reed Lawson's face.",
+            "id": "alan-reidegger",
+            "name": "Alan Reidegger",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An undercover CIA agent stationed near Barcelona and a former member of Kent Steele's Rome team. He is ordered to eliminate Zero on sight, but his true loyalties remain unclear.",
+            "id": "clint-morris",
+            "name": "Clint Morris",
+            "reveal": {
+              "chapter": 12
+            }
+          },
+          {
+            "description": "CIA Deputy Director who oversaw Kent Steele's supposed elimination. Voice analysis confirms Steele is alive, and Cartwright issues a shoot-to-kill order on Agent Zero.",
+            "id": "sean-cartwright",
+            "name": "Sean Cartwright",
+            "reveal": {
+              "chapter": 12
+            }
+          },
+          {
+            "description": "CIA Director who reveals that Morris and Rydiger carried out Zero's elimination and orders Cartwright to pull Morris off his operation and shoot Zero on sight.",
+            "id": "director-mullen",
+            "name": "Director Mullen",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A blonde woman with slate-gray eyes who was Kent Steele's former teammate at the Rome safe house. She waits for Reed Lawson there, but her allegiance and loyalty are unknown.",
+            "id": "maria-johansson",
+            "name": "Maria Johansson",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A scarred Amun assassin bearing the organization's neck brand. He holds a personal vendetta against Kent Steele and disguises himself with bleached hair and blue contacts while hunting him.",
+            "id": "race",
+            "name": "Race",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "An instantly recognizable sheikh who attends an Amun meeting in Bern alongside Amun and a German doctor, speaking little and saying As Amun we endure. He serves as the organization's bankroll.",
+            "id": "sheikh-mustafa",
+            "name": "Sheikh Mustafa",
+            "reveal": {
+              "chapter": 25
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A tall African-American CIA agent in a long coat who accompanies Maria Johansson to Slovenia and Zurich, carrying a Glock 27 pistol.",
+            "id": "watson",
+            "name": "Watson",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA agent in a baseball cap who accompanies Maria Johansson to Slovenia and Zurich, carrying one of two Glock 27 pistols taken from their own supply.",
+            "id": "carver",
+            "name": "Carver",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA officer suspected by Reed Lawson of being the senior mole supplying Amun. He goes missing after going to lunch before the Davos attack, and his whereabouts remain unknown.",
+            "id": "steve-bolton",
+            "name": "Steve Bolton",
+            "reveal": {
+              "chapter": 38
+            }
+          },
+          {
+            "description": "A neurosurgeon in Zurich who installed Reed Lawson's memory suppressor and can restore his lost memories. His name is revealed in Alan Reidegger's sealed envelope.",
+            "id": "dr-geyer",
+            "name": "Dr. Geyer",
+            "reveal": {
+              "chapter": 39
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07PCSTYP3",
+            "type": "community"
+          }
+        ],
+        "work": "agent-zero"
+      }
+    },
     "agnes-grey": {
       "characters": {
         "characters": [
