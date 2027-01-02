@@ -4450,6 +4450,236 @@
       }
     },
     "trapping-zero": {
+      "characters": {
+        "characters": [
+          {
+            "description": "A Georgetown history professor and widower raising his daughters Maya and Sarah, secretly a former CIA operative known as Kent Steele, call sign Agent Zero, carrying suppressed memories of his field past.",
+            "id": "reed-lawson",
+            "name": "Reed Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Reed's elder daughter, sixteen years old, who is protective of her younger sister, Sarah. She was rescued from Slovakian traffickers shortly before the book begins and has learned that the name Kent Steele is connected to her father. She is still processing the trauma of the kidnapping.",
+            "id": "maya-lawson",
+            "name": "Maya Lawson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Squeak"
+            ],
+            "description": "Reed's younger daughter, fourteen years old, known to her family as Squeak. She has recently been discharged from the hospital after the family's ordeal and is quiet and traumatized, struggling to speak about what happened.",
+            "id": "sarah-lawson",
+            "name": "Sarah Lawson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An assassin who kidnapped Reed's daughters Maya and Sarah and killed their neighbor Dave Thompson. Reed confirms Race is dead.",
+            "id": "race",
+            "name": "Race",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A deputy director in the CIA's Special Operations Group. She meets Reed in detention and offers him a pardon together with a transfer to the CIA's National Resources Division. Reed distrusts her motives.",
+            "id": "ashley-riker",
+            "name": "Ashley Riker",
+            "reveal": {
+              "chapter": 2
+            }
+          },
+          {
+            "description": "A CIA deputy director and Reed's former boss from the Kent Steele years. He signs off on Reed's leave and offers him a domestic desk position, presenting himself as a supportive figure within the agency.",
+            "id": "sean-cartwright",
+            "name": "Sean Cartwright",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA field agent due back at Regional HQ in Zurich. She has a history with Reed in Eastern Europe. Her cover is a CPA from Baltimore, call sign Marigold.",
+            "id": "maria-johansson",
+            "name": "Maria Johansson",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The leader of the Brotherhood, a Hamas offshoot ejected from Gaza. He seizes control of the group after its previous leader dies and plots a major jihad attack on New York City, arranging an arms deal to obtain the means to carry it out.",
+            "id": "awad-bin-saddam",
+            "name": "Awad bin Saddam",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A neurosurgeon based in Zurich who implanted the memory suppressor inside Reed's brain. Reed travels to Zurich to consult him about recovering his suppressed memories.",
+            "id": "dr-geyer",
+            "name": "Dr. Geyer",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The director of the CIA. He orders Agent Zero's reinstatement into field work and is aware of Zero's history with Maria Johansson.",
+            "id": "mullen",
+            "name": "CIA Director Mullen",
+            "reveal": {
+              "chapter": 12
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA agent who escorted Reed's daughters home and reached a mutual understanding with Reed during the Eastern Europe operation.",
+            "id": "todd-strickland",
+            "name": "Todd Strickland",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA field agent and Reed's assigned partner. He is on medical leave and is assigned to protect Reed's daughters Maya and Sarah while Reed is away on the Baghdad mission.",
+            "id": "agent-watson",
+            "name": "Agent Watson",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA field agent and Reed's partner. His real name is Oliver Brown.",
+            "id": "oliver-brown",
+            "name": "Oliver Brown",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The leader of the Division, a private security force made up of heavily armed mercenaries. He operates alongside the CIA team in Iraq and directly threatens Reed's daughters.",
+            "id": "fitzpatrick",
+            "name": "Fitzpatrick",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Mossad field agent, known as the Institute, who joins Reed's team for the operation at Haifa port. She takes part in the raid on the Brotherhood's boats and helps secure the maritime threat.",
+            "id": "talia-mandel",
+            "name": "Talia Mandel",
+            "reveal": {
+              "chapter": 23
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "An eccentric tech engineer who co-invented the memory suppressor technology that was stolen from the CIA.",
+            "id": "bixby",
+            "name": "Bixby",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA asset and mechanic who owns a safe house and arranges extractions for agency personnel. Reed's team brings Maya and Sarah to his safe house on the way to New York.",
+            "id": "mitch",
+            "name": "Mitch",
+            "reveal": {
+              "chapter": 36
+            },
+            "role": "minor"
+          },
+          {
+            "description": "The President of the United States, a businessman turned politician. He meets Reed at Langley and offers him a role on the National Security Council.",
+            "id": "president-pearson",
+            "name": "President Eli Pearson",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A retired four-star general.",
+            "id": "quentin-rigby",
+            "name": "Quentin Rigby",
+            "reveal": {
+              "chapter": 47
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Brotherhood member on Awad's freighter.",
+            "id": "hassan",
+            "name": "Hassan",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Brotherhood member on Awad's freighter who operates a drone's guidance system.",
+            "id": "ahmed",
+            "name": "Ahmed",
+            "reveal": {
+              "chapter": 40
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Brotherhood member whom Awad pressures to corroborate the false claim of leadership.",
+            "id": "tarek",
+            "name": "Tarek",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reed's deceased former best friend. He stole the memory suppressor technology from the CIA and left Reed a letter and a bug-out bag, setting Reed on the path to recover his suppressed memories.",
+            "id": "alan-rydiger",
+            "name": "Alan Reidegger",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Reed's deceased wife, Kate Lawson. Reed has not told his daughters the truth about her death, which remains a withheld thread in the family's recovery.",
+            "id": "kate-lawson",
+            "name": "Kate Lawson",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07SPFK9LT",
+            "type": "community"
+          }
+        ],
+        "work": "trapping-zero"
+      },
       "recaps": {
         "ending": "Reed Lawson is alive with his right hand shattered after fighting Awad bin Saddam on a speedboat in the East River; Awad is killed by Coast Guard gunfire and the Brotherhood is finished. Three days later, at a White House ceremony, President Pearson says straight and Reed's full memory returns. Reed accepts the Distinguished Intelligence Cross and declares he is Agent Zero and knows everything. He remembers Maria's real name is Clara and their past tryst, recalls spying on everyone around him, and knows of a Strait of Hormuz conspiracy but lacks evidence. The public credits the CIA, FBI, NYPD, and MTA while CIA involvement remains hidden.",
         "in_short": "Reed Lawson is a Georgetown history professor and widower raising his daughters Maya and Sarah while secretly carrying the past of a former CIA operative known as Kent Steele, call sign Agent Zero. His memories were suppressed by a CIA device, and he seeks their restoration through a Swiss neurosurgeon. The Brotherhood, a Hamas offshoot, plots a jihad attack on New York City, eventually deploying three submarine drones against the Queens Midtown Tunnel. Reed learns that CIA technology supplied the drones and suspects a manufactured war plot reaching into the agency's highest levels. He assembles an off-books team and sees the Brotherhood's leader killed. At a White House ceremony three days later, a trigger word restores his full memory; he accepts an intelligence award and declares himself Agent Zero, while a conspiracy involving nineteen congressmen and three governors remains unresolved.",
