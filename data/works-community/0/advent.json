@@ -2805,6 +2805,203 @@
         "work": "agamemnon-directors-playbook-edition-annotated"
       }
     },
+    "agent-in-place": {
+      "characters": {
+        "characters": [
+          {
+            "description": "An American assassin on the run from the CIA under a shoot-on-sight order. He meets Dr. Tarek Halaby at Pere Lachaise cemetery in Paris and is hired through a French cutout based in Monte Carlo to handle a contract.",
+            "id": "court-gentry",
+            "name": "Court Gentry",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "A twenty-six-year-old Spanish model. She is the target of Court Gentry's Paris operation at a haute couture fashion show, attended by four bodyguards.",
+            "id": "bianca-medina",
+            "name": "Bianca Medina",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Syrian doctor and co-director of the Free Syria Exile Union in Paris. He meets an American assassin at Pere Lachaise cemetery and hires him through a French cutout based in Monte Carlo.",
+            "id": "tarek-halaby",
+            "name": "Tarek Halaby",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Tarek Halaby's wife and a Syrian exile surgeon. She is present at the Saint-Ouen safe house where Bianca Medina is held.",
+            "id": "rima-halaby",
+            "name": "Rima Halaby",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The president of Syria. He is Bianca Medina's lover and the father of her four-month-old son Jamal, who is in Damascus.",
+            "id": "ahmed-al-azzam",
+            "name": "Ahmed al-Azzam",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "The first lady of Syria, forty-seven years old and born in London to Syrian parents. She introduced Bianca Medina to Ahmed al-Azzam, learned of their affair, and wants Bianca dead because her son threatens Shakira's children's position in the palace.",
+            "id": "shakira-al-azzam",
+            "name": "Shakira al-Azzam",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A forty-three-year-old Swiss man with pale blond hair and blue-gray eyes. He is Shakira al-Azzam's lover and reports the failed ISIS attack on Bianca Medina in Paris.",
+            "id": "sebastian-drexler",
+            "name": "Sebastian Drexler",
+            "reveal": {
+              "chapter": 9
+            }
+          },
+          {
+            "description": "Bianca Medina's four-month-old son, fathered by Ahmed al-Azzam. He is in Damascus under Bianca's care and becomes central to the efforts to secure Bianca's cooperation.",
+            "id": "jamal-medina",
+            "name": "Jamal Medina",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Bianca Medina's twenty-four-year-old au pair. She cares for Jamal at Bianca's Damascus villa and agrees to help Court Gentry with the baby.",
+            "id": "yasmin-samara",
+            "name": "Yasmin Samara",
+            "reveal": {
+              "chapter": 21
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A silver-haired former French intelligence officer who now works as a private consultant in Europe. He is connected to the Halabys.",
+            "id": "vincent-voland",
+            "name": "Vincent Voland",
+            "reveal": {
+              "chapter": 8
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A French Judicial Police captain who leads a four-man Paris cell of corrupt police officers working for Sebastian Drexler. He reports on Bianca Medina's abduction and is pressured by Drexler to keep cooperating.",
+            "id": "henri-sauvage",
+            "name": "Henri Sauvage",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Syrian immigrant and member of the Free Syria Exile Union who conducted surveillance on Bianca Medina in Paris.",
+            "id": "malik",
+            "name": "Malik",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A German owner of KWA, a private military contractor. He arranges Court Gentry's Canadian false identity and assigns him to work with the Desert Hawks Brigade, a pro-regime Syrian militia.",
+            "id": "lars-klossner",
+            "name": "Lars Klossner",
+            "reveal": {
+              "chapter": 24
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Damascus emergency room doctor and friend of the Halaby family. He agrees to shelter Yasmin Samara and baby Jamal after Court Gentry brings them to his apartment.",
+            "id": "shawkat-saddiqi",
+            "name": "Shawkat Saddiqi",
+            "reveal": {
+              "chapter": 52
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A captain commanding a Tenth Special Forces Group operational detachment in Syria. He verifies Court Gentry's identity through a CIA contact at Langley and provides weapons, a truck, and support for Court's mission near Palmyra.",
+            "id": "robert-anderson",
+            "name": "Robert Anderson",
+            "reveal": {
+              "chapter": 64
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Basset",
+              "the Terp"
+            ],
+            "description": "A young Syrian FSA interpreter from Palmyra and a former university student at Homs who fought with the Lions of the East militia. He serves as Court Gentry's interpreter on the mission to assassinate Ahmed al-Azzam.",
+            "id": "abdul-basset-rahal",
+            "name": "Abdul Basset Rahal",
+            "reveal": {
+              "chapter": 64
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Desert Hawks Brigade officer and Tiger Forces member. He is Court Gentry's contact on the convoy from Latakia to Damascus.",
+            "id": "major-walid",
+            "name": "Major Walid",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A British KWA mercenary who serves as Court Gentry's battle buddy on the convoy to Damascus.",
+            "id": "saunders",
+            "name": "Saunders",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A South African KWA team leader who commands Court Gentry's mercenary team embedded with the Desert Hawks Brigade. He posts Court at a battalion radio station near Palmyra and orders the clearance of a mosque.",
+            "id": "van-wyk",
+            "name": "Van Wyk",
+            "reveal": {
+              "chapter": 54
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A senior vascular surgeon from Tishreen Military Hospital in Damascus. He leads the fingertip graft procedure that gives Sebastian Drexler false fingerprints at Saydnaya Prison.",
+            "id": "dr-qureshi",
+            "name": "Dr. Qureshi",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B078HHFB23",
+            "type": "community"
+          }
+        ],
+        "work": "agent-in-place"
+      }
+    },
     "agent-zero": {
       "characters": {
         "characters": [
