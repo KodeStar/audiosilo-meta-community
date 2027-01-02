@@ -1160,6 +1160,216 @@
         "work": "hunted-the-iron-druid-chronicles-book-6"
       }
     },
+    "hunting-zero": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Kent Steele",
+              "Agent Zero"
+            ],
+            "description": "A Columbia University history professor and widower raising his daughters Maya and Sarah. Secretly a former CIA operative known as Kent Steele and Agent Zero, he sets out alone to rescue his kidnapped daughters.",
+            "id": "reed-lawson",
+            "name": "Reed Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Reed Lawson's elder daughter, age sixteen, kidnapped from her home alongside her younger sister. Intelligent and protective, she deliberately leaves clues including strands of hair to help her father find them.",
+            "id": "maya-lawson",
+            "name": "Maya Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's younger daughter, age fourteen, kidnapped from her home with her sister Maya. She is in shock and separated from her father, who is determined to rescue both girls.",
+            "id": "sarah-lawson",
+            "name": "Sarah Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's wife and the mother of Maya and Sarah.",
+            "id": "kate-lawson",
+            "name": "Kate Lawson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An assassin and kidnapper formerly associated with Amun. He believes it is his fate to kill Reed Lawson, whom he identifies as Kent Steele and Agent Zero. He abducts Maya and Sarah Lawson and kills their neighbor Mr. Thompson.",
+            "id": "race",
+            "name": "Race",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A retired CIA agent and former Marine who lives next door to the Lawson family.",
+            "id": "mr-thompson",
+            "name": "Mr. Thompson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "aliases": [
+              "Marigold"
+            ],
+            "description": "A CIA field agent with call sign Marigold and a Baltimore CPA cover. A former Rome teammate of Reed Lawson, she tried to restrain him during his post-Kate-death rampage across Europe.",
+            "id": "maria-johansson",
+            "name": "Maria Johansson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "CIA Deputy Director overseeing Reed Lawson's monitoring and reinstatement request. He bars Reed from joining the official operation to rescue his daughters, citing conflict of interest and emotional involvement.",
+            "id": "sean-cartwright",
+            "name": "Sean Cartwright",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's former best friend and CIA teammate. He administered the experimental memory suppressor that erased Reed's CIA past, and tried to restrain Reed during his rampage after Kate's death.",
+            "id": "alan-reidegger",
+            "name": "Alan Reidegger",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA field agent and Reed Lawson's assigned partner. Stoic and reserved, he provides intelligence and coordinates with Reed during the search for his kidnapped daughters.",
+            "id": "john-watson",
+            "name": "John Watson",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A CIA asset and mechanic who arranges extractions for Reed Lawson. Known by contact letter M on a burner phone, he provides vehicles including a water truck, quadcopter, and private aircraft.",
+            "id": "mitch",
+            "name": "Mitch",
+            "reveal": {
+              "chapter": 4
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Port Jersey shift supervisor and a trafficking accomplice who accepts bribes from the Slavs. He knows the route the kidnappers took, including the Nova Scotia cargo depot and the flight to Dubrovnik.",
+            "id": "bill",
+            "name": "Bill",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A CIA agent who arrives at the Starlight Motel in a black Huey helicopter to intercept Reed Lawson.",
+            "id": "strickland",
+            "name": "Strickland",
+            "reveal": {
+              "chapter": 10
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "CIA Deputy Director who answers Reed Lawson's call meant for John Watson. She informs Reed that he is disavowed, the FBI has been notified, and he is considered armed and dangerous.",
+            "id": "ashley-riker",
+            "name": "Ashley Riker",
+            "reveal": {
+              "chapter": 13
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "The Dubrovnik freight terminal supervisor and a trafficking accomplice. Under interrogation he reveals that the traffickers use a front company called Tekanina and that the girls were put in a van after landing.",
+            "id": "marco",
+            "name": "Marco",
+            "reveal": {
+              "chapter": 16
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young Slavic trafficker with long hair in a ponytail, captured and wounded by Reed Lawson in the Tekanina basement. He puts Reed in contact with Race by phone before Reed kills him.",
+            "id": "jakob",
+            "name": "Jakob",
+            "reveal": {
+              "chapter": 18
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A Slovakian European Commission representative who assists traffickers with flight manifests and border crossings. Reed interrogates him at a Bratislava penthouse and leaves him mutilated but alive.",
+            "id": "filip-varga",
+            "name": "Filip Varga",
+            "reveal": {
+              "chapter": 26
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "A Moldovan girl, approximately thirteen, sold to Slavic traffickers. She helps Reed Lawson escape from a Bratislava penthouse and gives him a lead to the Machika Club in Staremesto. Reed tells her to contact police or Interpol.",
+            "id": "aya",
+            "name": "Aya",
+            "reveal": {
+              "chapter": 27
+            },
+            "role": "minor"
+          },
+          {
+            "description": "A young pimp and handler who runs a basement brothel at the Machika Club in Staremesto. He sold Aya to traffickers and is killed by Reed Lawson after refusing to give information.",
+            "id": "matei",
+            "name": "Matei",
+            "reveal": {
+              "chapter": 29
+            },
+            "role": "minor"
+          },
+          {
+            "description": "An Interpol agent who has worked with Reed Lawson on two prior operations. He attempts to stop Reed in Bratislava but lets him run, believing Reed may be innocent of the charges against him.",
+            "id": "vicente-varga",
+            "name": "Vicente Varga",
+            "reveal": {
+              "chapter": 30
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "A Slovakian trafficker who leads a group met at a covered bridge. Interrogated by Maria Johansson, he reveals the girls were taken north into the Czech Republic before Maria shoots him.",
+            "id": "mirko",
+            "name": "Mirko",
+            "reveal": {
+              "chapter": 33
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07PBXR6S3",
+            "type": "community"
+          }
+        ],
+        "work": "hunting-zero"
+      }
+    },
     "i-am-legend": {
       "characters": {
         "characters": [
