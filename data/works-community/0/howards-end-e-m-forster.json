@@ -1368,6 +1368,76 @@
           }
         ],
         "work": "hunting-zero"
+      },
+      "recaps": {
+        "ending": "Reed Lawson is alive and in CIA custody at an unknown destination, with memory restoration through Dr. Geyer still pending. Both daughters are alive: Maya was rescued from a train and Sarah escaped a second train, and they are being sent to LaGuardia to stay with their aunt and will be subcutaneously microchipped. Strickland promises to personally ensure their safety. Reed does not disclose the truth about Kate Lawson's death to them. Maria Johansson was apprehended by Czech authorities and her fate remains unknown.",
+        "in_short": "CIA operative Reed Lawson, also known as Kent Steele and Agent Zero, returns home to find his neighbor Mr. Thompson dead and his daughters Maya and Sarah kidnapped by an assassin named Race who identifies Reed as a former Amun operative. Barred from the official CIA investigation, Reed goes rogue and pursues the kidnappers from the United States to Croatia, Slovakia, and the Czech Republic. Along the way he learns his wife Kate's death may have been a CIA operation rather than a stroke, and that Race is dead after a fall from a tower. Reed rescues Maya from a train and tracks Sarah to a second train bound for Poland. Sarah escapes by strangling her captor and jumping from the moving train. Reed finds her injured but alive. Both daughters reunite with Reed at a hospital in Grotkov before Reed is taken into CIA custody. The girls are sent to LaGuardia to stay with their aunt and will be microchipped for their safety.",
+        "license": "CC-BY-SA-4.0",
+        "recaps": [
+          {
+            "scope": "series",
+            "text": "Previously: Reed Lawson is a Columbia University history professor and widower raising his daughters Maya and Sarah. He is also a former CIA operative known as Kent Steele and Agent Zero, whose CIA past was erased by a memory suppressor administered by his former teammate Alan Reidegger. His wife Kate died roughly two years earlier. After her death Reed ran a rampage across Europe pursuing Amun, during which Maria Johansson tried to restrain him. Reed previously worked with Interpol agent Vicente Varga on operations securing the smallpox virus in the Mediterranean.",
+            "through": {
+              "chapter": 0
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed Lawson returns home to find his neighbor Mr. Thompson dead and his daughters Maya and Sarah kidnapped by an assassin named Race, who identifies Reed as Kent Steele and Agent Zero, a former Amun operative. The CIA, led by Deputy Director Sean Cartwright, bars Reed from the official operation. Reed recalls that Alan Reidegger administered his memory suppressor. Cut off from agency support, Reed resolves to find his daughters alone, evades police, and reaches New Jersey. Maya leaves deliberate clues including hair strands. Sarah leaves clues for her father.",
+            "through": {
+              "chapter": 6
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed reaches the Starlight Motel in New Jersey but finds it empty, recovering only Maya's hair and Sarah's note. Race has taken the girls by boat toward Dubrovnik, Croatia. Reed crosses into international pursuit with no agency backing. Ashley Riker disavows Reed and notifies the FBI. Mitch arranges a private jet and Reed parachutes into Croatia near Dubrovnik.",
+            "through": {
+              "chapter": 15
+            }
+          },
+          {
+            "scope": "book",
+            "text": "At Villa Maya, Race sends out Sarah as bait, but it is a deception. Race lures Reed to Minchetta Tower, where he claims one daughter is held with a knife to her throat. Reed throws his weapons into the Adriatic, and Race admits neither daughter was there. Reed is weaponless and stranded; both daughters remain missing and their location is unknown.",
+            "through": {
+              "chapter": 20
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Race reveals the girls never reached Dubrovnik and were handed to traffickers, then stabs Reed in the abdomen and overpowers him. Race says Amun sent him to kill Kate Lawson, who worked at a museum restorations department. Reed remembers Kate died of TTX poisoning, not a stroke, and that the CIA altered her records. Reed and Race fall together. Maya and Sarah are moved in a white cargo van; Sarah is taken by men who open the rear doors. Reed infiltrates a Bratislava penthouse and interrogates a Slovakian official about trafficker support for flight manifests and border crossings, leaving him mutilated but alive.",
+            "through": {
+              "chapter": 26
+            }
+          },
+          {
+            "scope": "book",
+            "text": "A Moldovan girl named Aya helps Reed escape the penthouse. Reed obtains a Mirko contact. Interpol agent Vicente Varga lets Reed run. Maria Johansson reappears in Mitch's muscle car and picks Reed up. Reed gives her the Mirko lead and his supplies, then jumps from the moving car to draw fire away from her.",
+            "through": {
+              "chapter": 30
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Maria interrogates the trafficker Mirko, who reveals the girls were taken north into the Czech Republic, then shoots Mirko. Reed jumps onto a moving freight train bound for the Czech Republic. He finds Maya in a passenger car held hostage by a man with a gun to her temple. Maria shoots the trafficker and rescues Maya. Maya has a message carved into her calf reading Red 23 Pola, which Reed deciphers as a red boxcar numbered 23 on a train to Poland. Maria stays behind with Maya and expects arrest by Strickland and Czech authorities. Reed flies to Poland alone.",
+            "through": {
+              "chapter": 36
+            }
+          },
+          {
+            "scope": "book",
+            "text": "Reed lands near Grotkov, Poland, and confronts Agent Strickland. Reed finds a red boxcar stenciled with number 23. Sarah has escaped by jumping from the moving train. Reed finds her injured but alive at the bottom of an embankment. Both daughters are rescued. Reed is taken into CIA custody at an unknown destination; Maria's fate is unknown.",
+            "through": {
+              "chapter": 43
+            }
+          }
+        ],
+        "sources": [
+          {
+            "ref": "audible:us:B07PBXR6S3",
+            "type": "community"
+          }
+        ],
+        "work": "hunting-zero"
       }
     },
     "i-am-legend": {
