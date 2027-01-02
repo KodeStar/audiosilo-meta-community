@@ -2120,6 +2120,225 @@
         "work": "taras-bulba"
       }
     },
+    "target-zero": {
+      "characters": {
+        "characters": [
+          {
+            "aliases": [
+              "Kent Steele",
+              "Agent Zero"
+            ],
+            "description": "Columbia European-history professor and widower raising his daughters Maya and Sarah in Alexandria, Virginia. Secretly works for the CIA under the alias Kent Steele, call sign Agent Zero. Carries concealed firearms and has a memory-suppression implant that causes headaches when suppressed memories surface. Undecided about returning to active CIA duty when his past catches up with him.",
+            "id": "reed-lawson",
+            "name": "Reed Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "protagonist"
+          },
+          {
+            "description": "Reed Lawson's 16-year-old daughter. Intelligent and suspicious of her father's secret government life. Near college age and eager for independence.",
+            "id": "maya-lawson",
+            "name": "Maya Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's 14-year-old younger daughter, nicknamed Squeak.",
+            "id": "sarah-lawson",
+            "name": "Sarah Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's late wife, who died about two years before the events of the book. Mother of Maya and Sarah.",
+            "id": "kate-lawson",
+            "name": "Kate Lawson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Retired CIA agent assigned by Deputy Director Cartwright to watch the Lawson home from next door.",
+            "id": "mr-thompson",
+            "name": "Mr. Thompson",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "CIA Deputy Director overseeing Reed Lawson's monitoring and reinstatement request.",
+            "id": "sean-cartwright",
+            "name": "Sean Cartwright",
+            "reveal": {
+              "chapter": 1
+            },
+            "role": "supporting"
+          },
+          {
+            "aliases": [
+              "Marigold"
+            ],
+            "description": "CIA field agent with call sign Marigold, working under cover as a certified public accountant from Baltimore. Blonde with slate-gray eyes. Former Rome teammate of Reed Lawson and his dinner date. Her true name is uncertain.",
+            "id": "maria-johansson",
+            "name": "Maria Johansson",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Reed Lawson's former best friend and CIA teammate from Rome. Helped coordinate Reed's memory suppression implant.",
+            "id": "alan-rydiger",
+            "name": "Alan Rydiger",
+            "reveal": {
+              "chapter": 2
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Amun assassin with a neck brand who escaped from a hospital in Sion, Switzerland after recovering from multiple stab wounds and surgery. Vows to find and kill Kent Steele.",
+            "id": "race",
+            "name": "Race",
+            "reveal": {
+              "chapter": 3
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Swiss neurosurgeon who installed Reed Lawson's memory suppression implant and may be able to restore his memories.",
+            "id": "dr-geyer",
+            "name": "Dr. Geyer",
+            "reveal": {
+              "chapter": 6
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Former Stockholm University virology student expelled for forgery and unsafe practices. Working with a mutated smallpox strain in Marseille under a stolen identity.",
+            "id": "adrian-cheval",
+            "name": "Adrian Cheval",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "antagonist"
+          },
+          {
+            "description": "Adrian Cheval's partner with fiery red hair and green eyes, supportive of his work. The two met when Cheval was drunk in an alley a year earlier.",
+            "id": "claudette-minot",
+            "name": "Claudette Minot",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Syrian religious refugee who met Adrian Cheval in Athens and told him he is the Mahdi.",
+            "id": "imam-khalil",
+            "name": "Imam Khalil",
+            "reveal": {
+              "chapter": 5
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Sixteen-year-old Syrian boy whose family was killed in a bombing. Told by Imam Khalil that he is the Mahdi, he carries and inhales a smallpox vial and becomes ill on a Barcelona subway.",
+            "id": "omar",
+            "name": "Omar",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Barcelona bystander who raised two boys. Finds Omar on the street after he collapses, helps him, and rides along in the ambulance to the hospital.",
+            "id": "maria-medellin",
+            "name": "Maria Medellin",
+            "reveal": {
+              "chapter": 7
+            },
+            "role": "minor"
+          },
+          {
+            "description": "CIA Assistant Director and interim head of Special Operations Group. Presses for Agent Zero's reinstatement.",
+            "id": "ashley-riker",
+            "name": "Ashley Riker",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "CDC virologist and bioterrorism expert cleared to accompany field agents. Joins the team investigating the Barcelona smallpox outbreak.",
+            "id": "edwin-barnard",
+            "name": "Edwin Barnard",
+            "reveal": {
+              "chapter": 9
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Tall African-American CIA field agent who once rescued Reed Lawson's daughters on a New Jersey boardwalk. Assigned as Reed's partner on the Barcelona operation. Stoic and reserved.",
+            "id": "agent-watson",
+            "name": "Agent Watson",
+            "reveal": {
+              "chapter": 11
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Greek virologist who led the Siberian research expedition. All five team members were shot dead and the camp burned.",
+            "id": "dr-cicero",
+            "name": "Konstantin Cicero",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "Murdered Stockholm University graduate student whose stolen identity was used to access the virology lab and steal equipment.",
+            "id": "bastien-renaud",
+            "name": "Bastien Renaud",
+            "reveal": {
+              "chapter": 14
+            },
+            "role": "minor"
+          },
+          {
+            "description": "CIA agent and Agent Watson's former partner who helped save Reed Lawson's daughters from Amun. Joins the Athens operation as part of the field team.",
+            "id": "agent-carver",
+            "name": "Agent Carver",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "supporting"
+          },
+          {
+            "description": "Interpol agent who previously helped Reed Lawson and Maria stop an Amun plot in Switzerland. Meets the team at the shut-down Barcelona airport.",
+            "id": "vicente-barathe",
+            "name": "Vicente Barathe",
+            "reveal": {
+              "chapter": 15
+            },
+            "role": "minor"
+          }
+        ],
+        "license": "CC-BY-SA-4.0",
+        "sources": [
+          {
+            "ref": "audible:us:B07P9S7F6H",
+            "type": "community"
+          }
+        ],
+        "work": "target-zero"
+      }
+    },
     "tarots-ninth-harbinger": {
       "characters": {
         "characters": [
